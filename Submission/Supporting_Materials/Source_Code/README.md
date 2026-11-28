@@ -7,6 +7,8 @@ This folder groups the reusable package, selected experiment entry points, input
 - `scripts/`: input preparation, figure generation, and packaging checks.
 - `tests/`: lightweight package/data-loader tests.
 
+The [H1/H2 research figure builder](scripts/build_h1_h2_remaining_figures.py) renders seven figures from archived tables. It needs no raw-data preparation. See the [figure manifest](../Figures/paper/H1_H2_update_2026-11-29/figure_manifest.md) for the run command and checked fields.
+
 Run general package commands from the `Supporting_Materials/` root and set `PYTHONPATH=Source_Code/src`. The editable package configuration points to `Source_Code/src`.
 
 ## Q3 integrated validation source

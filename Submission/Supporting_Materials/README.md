@@ -8,7 +8,7 @@ This is the support-only handoff. Q2.3 uses V2. The selected core replay uses H1
 | [Source_Code](Source_Code/README.md) | Data preparation, run instructions, figure generators and package checks |
 | [Processed_Data](Processed_Data/README.md) | Compact audit and provenance |
 | [Results](Results/README.md) | Frozen and exploratory tables, H1/H2 core replay and V2 sensitivity |
-| [Figures](Figures/README.md) | Current V2 lag figure and versioned Q1/Q2.1 appendix figures |
+| [Figures](Figures/README.md) | Current V2 lag figures, [seven H1/H2 research figures](Figures/paper/H1_H2_update_2026-11-29/README.md), and versioned Q1/Q2.1 appendix figures |
 | [configs](configs/README.md) | Data and experiment configuration |
 | [pyproject.toml](pyproject.toml) · [requirements.lock.txt](requirements.lock.txt) | Package metadata and Windows CPython 3.13 lock |
 
