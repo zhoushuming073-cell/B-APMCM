@@ -41,8 +41,14 @@ H1/H2 并行推进，不把任一假设写成已证实事实，不补造原始�
 
 ## 复现与边界
 
-原始本地复现包 Phase_B_C_Validation.zip，SHA-256: 3a6ce3925cf78657b9898fd5c4231a3c90c6b190d135d8125c68539a0bdbfa6a。包含代码、环境、日志、逐折与逐掩码结果、特征及掩码二进制文件。当前 GitHub 文本提交与完整 ZIP 的上传状态分别记录；不得将摘要视作完整原始包。原始脚本使用 float32 缓存，固定 RF、32 波段光谱、经验平均流量和累积耗氧进度收缩；未完整复用 A 的 Q2/Q3 联合预测器、未穷尽所有开放集反例、未实现非负积分样条。重复模拟不是独立炉次。无 PLC 日志或真实时间戳。
+原始本地复现包 Phase_B_C_Validation.zip，SHA-256: 3a6ce3925cf78657b9898fd5c4231a3c90c6b190d135d8125c68539a0bdbfa6a。包含代码、环境、日志、逐折与逐掩码结果、特征及掩码二进制文件。原始包全部成员内容已归档，README 原版另存为 README.original.md，随机掩码以无损 gzip 形式保存。原始脚本使用 float32 缓存，固定 RF、32 波段光谱、经验平均流量和累积耗氧进度收缩；未完整复用 A 的 Q2/Q3 联合预测器、未穷尽所有开放集反例、未实现非负积分样条。重复模拟不是独立炉次。无 PLC 日志或真实时间戳。
 
-## GitHub 上传范围
+## GitHub 归档与复现
 
-已提交复现入口 `load.py`、`run_bc.py`、`counter_diagnostics.py`、`requirements.txt` 及关键 CSV。完整 ZIP 和逐掩码输出（含 masks.npz、features.npy）尚未上传；保留原始本地包及上述 SHA-256 供后续补传。复跑时在独立工作目录复制这些脚本，将官方 Data.zip 解压至 Data/，安装 requirements.txt 后依次执行 python load.py、python run_bc.py、python counter_diagnostics.py；不要覆盖已有结果。
+原始 ZIP 的 22 个文件内容均已归档并与原始 Git blob 哈希核对：21 个保持原字节（其中旧 README 另存为 `README.original.md`）；`results/masks.npz` 因传输接口大小限制以无损 `results/masks.npz.gz` 保存。完整 ZIP 本身不重复上传。先在本目录执行以下命令恢复掩码，再读取已归档的原始结果：
+
+```bash
+python restore_masks.py
+```
+
+恢复脚本验证原始 SHA-256，保留 gzip 文件，不覆盖已有不同内容的掩码。各原始成员 SHA-256 见 `ARCHIVE_SHA256.txt`。如需复跑，在独立工作目录复制脚本和 requirements.txt，解压官方 Data.zip 至 Data/，依次运行 `python load.py`、`python run_bc.py`、`python counter_diagnostics.py`，避免覆盖归档结果。
