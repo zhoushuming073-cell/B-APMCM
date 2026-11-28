@@ -33,8 +33,11 @@ The global `requirements.lock.txt` is a Windows-resolved environment; the archiv
 
 ## Q2 complete available source archive
 
-[Q2 index](../Mathematical_Models/Q2_Model_Archive.md) covers all root Q2 experiment directories, shared modules and configs, including [V2 regime delay](experiments/q2_regime_delay_v2/) and [joint A/B/C](experiments/q2_q3_joint_reconstruction/). Original historical scripts may require explicit paths or prior derived inputs. E2/E6 full runners were absent in the source snapshot. No complete independent rerun performed.
+[Q2 index](../Mathematical_Models/Q2_Model_Archive.md) covers selected Q2 experiment directories, shared modules and configs, including [V2 regime delay](experiments/q2_regime_delay_v2/) and [joint A/B/C](experiments/q2_q3_joint_reconstruction/). Original historical scripts may require explicit paths or prior derived inputs. Original E2/E6 full runners remain absent; tested independent reimplementations and selected V2 replay are available.
 
 ## H1/H2 validation replay
 
 [delivery_validation_h1_h2](experiments/delivery_validation_h1_h2/) preserves executed source, adds a portable replay driver (syntax/CLI checked only), and includes the independently executed score/clock audit. The H2 adapter is conditional and limited to the integrated Q3 model. Original historical runners remain unchanged.
+
+
+Q2.3 uses only [V2 source](experiments/q2_regime_delay_v2/); standalone V1 experiment sources are not delivered. See [formal scope](../Mathematical_Models/Q2_3_Final_Delivery.md).

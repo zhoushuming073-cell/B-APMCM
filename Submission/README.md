@@ -94,3 +94,7 @@ Independent E2/E6 reimplementations and evidence are archived; original full run
 
 ## Support-only handoff (current priority)
 Paper and AI declaration are deferred by team direction; signed commitment is a manual team item. The selected H1/H2 core workflow and E2/E6 independent reimplementations have been executed and isolated core replay passed (see [SUPPORT_HANDOFF.md](Supporting_Materials/SUPPORT_HANDOFF.md)). Earlier statements that no H2 code or replay exists are superseded. H0 and earlier experiments remain historical, not current paper evidence. The ZIP must be rebuilt and independently verified from the complete tracked support tree; only a verified receipt certifies packaging. This does not approve the deferred paper or AI declaration.
+
+
+## Q2.3 正式交付口径
+[V2 唯一正式版本](Supporting_Materials/Mathematical_Models/Q2_3_Final_Delivery.md)；[V1 历史说明](Supporting_Materials/Mathematical_Models/Q2_3_V1_Historical_Note.md)。V1 专属独立文件移出交付副本，根研究仓库完整保留。论文、AI 声明及旧 ZIP 未修改。

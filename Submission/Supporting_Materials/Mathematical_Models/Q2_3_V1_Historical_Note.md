@@ -1,0 +1,10 @@
+# Q2.3 V1 — historical note only
+
+V2 is the sole formal Q2.3 framework. V1 is summarized here to document methodological sensitivity; its standalone source, result tables, figures and duplicate reports are removed from the submission copy. The full research archive remains in the root repository.
+
+- Historical H0, 90 s window, 2 s grid, 0–30 s search, absolute Pearson peak after detrending and AR(1) prewhitening: CO and CO2 median 14/14 s; low/mid/high CO 13/12/16 s, CO2 13/14/14 s. Historical 180 s window, 0–60 s search: medians 32/36 s. These are apparent shifts, not transport times.
+- Empirical-background semi-synthetic recovery MAE about 6–13 s; typical ±2 s hit rates 28–45%; zero-response peaks CO 14.4 s, CO2 14.8 s. The 180 s circular-shift/BH diagnostic was poorly calibrated.
+- Within-heat oxygen-progress matching: no pairs at tolerance 0.10; seven pairs per gas across five heats at 0.15. Heat-level high-minus-low CO +4 s (95% bootstrap −4 to +6), CO2 +8 s (−26 to +20); pair-level CO2 +10 s is distinct. Forty primary tests, none Holm-significant; stage-adjusted effects change sign and intervals include zero.
+- V1 did not establish a stable decreasing flow–lag relation. V2 better characterizes identification limits, but is not proven more accurate against physical truth. Shared H1/H2 core replay retains descriptive Pearson diagnostics (H1 14/14 s; H2 CO 14 s, CO2 12–14 s at 90 s) as provenance, not a second formal model. Do not transplant a V1 fixed delay into Q3.
+
+Formal evidence: [V2 delivery](Q2_3_Final_Delivery.md). Original historical provenance, not runtime dependencies: [V1 freeze](https://github.com/zhoushuming073-cell/B-APMCM/blob/54a650f35218dd09f761b418eed2f3e1bef0a3bb/reports/final/Q2_3_FINAL_VALIDATION_AND_FREEZE.md), [source](https://github.com/zhoushuming073-cell/B-APMCM/tree/54a650f35218dd09f761b418eed2f3e1bef0a3bb/experiments/q2_final_validation), [results](https://github.com/zhoushuming073-cell/B-APMCM/tree/54a650f35218dd09f761b418eed2f3e1bef0a3bb/results/q2/q2_3_final_validation_2026-11-28).

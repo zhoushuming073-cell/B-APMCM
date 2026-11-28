@@ -76,3 +76,9 @@ See [report](Supporting_Materials/Mathematical_Models/E2_E6_Reimplementation_and
 
 ## Support-only handoff (current priority)
 Paper and AI declaration are deferred by team direction; signed commitment is a manual team item. The selected H1/H2 core workflow and E2/E6 independent reimplementations have been executed and isolated core replay passed (see [SUPPORT_HANDOFF.md](Supporting_Materials/SUPPORT_HANDOFF.md)). Earlier statements that no H2 code or replay exists are superseded. H0 and earlier experiments remain historical, not current paper evidence. The ZIP must be rebuilt and independently verified from the complete tracked support tree; only a verified receipt certifies packaging. This does not approve the deferred paper or AI declaration.
+
+
+## Q2.3 V2-only curation
+- [x] Select V2 as sole formal framework; consolidate V1 into one historical Markdown note; remove standalone V1-specific delivery assets.
+- [x] Update source/result/model indexes and V2 figure entry point.
+- [ ] Execute updated verifier and V2 plot entry point, reconcile paper, rebuild and verify support ZIP. This curation is not a new scientific replay.

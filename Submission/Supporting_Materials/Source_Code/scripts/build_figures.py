@@ -110,24 +110,27 @@ def curves(path):
     save(fig,"process_curves")
 
 def lags():
-    root=RESULTS/"Q2/q2_3_final_validation_2026-11-28"
-    df=pd.read_csv(root/"actual_flow_bins_h0_90.csv")
-    sim=pd.read_csv(root/"synthetic_recovery_summary.csv")
-    fig,axs=plt.subplots(1,2,figsize=(8,3.1),layout="constrained")
-    for i,gas in enumerate(["CO","CO2"]):
-        z=df[df.gas==gas];x=np.arange(3)+(.06 if i else -.06)
-        axs[0].errorbar(x,z.lag_median_s,yerr=[z.lag_median_s-z.lag_q25_s,
-                        z.lag_q75_s-z.lag_median_s],fmt="o",capsize=4,color=COLORS[i],
-                        label=["CO","CO₂"][i])
-        z=sim[(sim.gas==gas)&(sim.window_s==90)&(sim.target_snr==1)]
-        axs[1].plot(z.true_lag_s,z.within_2s_rate*100,"o-",color=COLORS[i])
-    axs[0].set(xticks=range(3),xticklabels=["Low","Middle","High"],ylabel="Peak lag (s)",
-               xlabel="Lance flow tertile",title="A   Observed median and IQR",ylim=(0,31))
-    axs[1].set(xlabel="Injected delay (s)",ylabel="Recovery within ±2 s (%)",
-               title="B   Empirical background, SNR = 1",ylim=(0,100),xticks=[0,10,20,30])
+    """Selected V2 replay; do not re-create the superseded V1 plot."""
+    root = RESULTS / "Delivery_Validation_H1_H2_Replay/Q2_3_V2/final_check"
+    df = pd.read_csv(root / "summary.csv")
+    sim = pd.read_csv(root / "simulation_summary.csv")
+    fig, axs = plt.subplots(1, 2, figsize=(8, 3.1), layout="constrained")
+    for i, gas in enumerate(["CO", "CO2"]):
+        z = df[(df.config == "main") & (df.gas == gas)]
+        assert len(z) == 1
+        axs[0].plot(range(3), z[["low", "mid", "high"]].iloc[0].to_numpy(),
+                    "o-", color=COLORS[i], label=["CO", "CO₂"][i])
+        z = sim[(sim.gas == gas) & (sim.snr == 1)].sort_values("true")
+        axs[1].plot(z["true"], 100 * z["hit6"], "o-", color=COLORS[i])
+    axs[0].set(xticks=range(3), xticklabels=["Low", "Middle", "High"],
+               ylabel="Apparent lag (s)", xlabel="Lance flow tertile",
+               title="A   V2, 9 heats, 180 s window", ylim=(0, 90))
+    axs[1].set(xlabel="Injected delay (s)", ylabel="Recovery within ±6 s (%)",
+               title="B   V2 semisynthetic, SNR = 1", ylim=(0, 100))
     axs[0].legend(frameon=False)
-    for ax in axs:ax.grid(axis="y",alpha=.2)
-    save(fig,"lag_identification")
+    for ax in axs:
+        ax.grid(axis="y", alpha=.2)
+    save(fig, "lag_identification_v2")
 
 def folds():
     df=pd.read_csv(RESULTS/"Q3/feedback_ablation/fold_r2.csv")
@@ -149,8 +152,14 @@ def folds():
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--curves",type=Path,required=True)
+    parser.add_argument("--curves",type=Path)
+    parser.add_argument("--v2-lags-only", action="store_true", help="Build only the V2 lag figure")
     args=parser.parse_args()
+    if args.v2_lags_only:
+        lags()
+        raise SystemExit(0)
+    if args.curves is None:
+        parser.error("--curves is required for the historical non-lag figures")
     surfaces()
     repair_example()
     curves(args.curves)

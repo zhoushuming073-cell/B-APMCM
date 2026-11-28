@@ -12,3 +12,6 @@ Original source snapshot: 0d06ff058150ea87d3ba098ba341150fdb66173a. Available hi
 | `results/q2/timebase_audit/tables/oxygen_update_gap_events.csv` | 104303 | large point-level or raw-equivalent output |
 
 Images/PDF figures from results/q2 are under ../../Figures/Q2_Historical, preserving the historical relative hierarchy. Joint synthetic A/B/C outputs remain with their original runnable archive in ../../Source_Code/experiments/q2_q3_joint_reconstruction. H0 historical only; H1/H2 unified rerun pending. No full rerun in this commit.
+
+
+Q2.3 curation: standalone V1 results, source and figure directories excluded. See [historical note](../../Mathematical_Models/Q2_3_V1_Historical_Note.md) for original research archive provenance.

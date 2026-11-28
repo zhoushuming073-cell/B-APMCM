@@ -24,3 +24,6 @@ The builder packages tracked files only in a Git checkout, refuses dirty tracked
 
 ## Deferred or manual
 Paper, AI declaration, and team-signed commitment remain separate. Review Q1 physical seconds/plots and the paper's eventual consistency; use current H1/H2 tables for the revised paper. Historical figures are retained with their original labels. The signed commitment must be obtained from the team, not generated or signed by AI. Check the actual competition portal and file requirements before uploading.
+
+
+Q2.3 V2-only formal delivery: [scope](Mathematical_Models/Q2_3_Final_Delivery.md) and [V1 note](Mathematical_Models/Q2_3_V1_Historical_Note.md). Standalone V1 assets removed, shared replay and Q2.1/Q2.2 dependencies retained. Run updated verifier and rebuild ZIP from the curated tree.

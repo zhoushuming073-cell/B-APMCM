@@ -9,10 +9,6 @@ This folder contains the paper-aligned model descriptions, historical final-vali
 | `Q1_Spectral_Reconstruction.md` | Multiscale screening, conservative repair, saturation lower bounds, continuous spectral reconstruction | Native-grid morphology archived; physical-time labels require review |
 | `Q2_1_Gas_Curve_Reconstruction.md` | Oxygen-flow reconstruction, nonnegative integral spline, gas-curve smoothing and anomaly disposition | Historical H0/H1 freeze; H1/H2 timebase-sensitive outputs pending review/recalculation |
 | `Q2_2_Oxygen_Dose_Relationships.md` | Oxygen-dose relationships and stage-dependent marginal emissions | Historical H0/H1 relationships; H1/H2 recalculation pending |
-| `Q2_2_Lag_Hypothesis_Robustness.md` | Supplementary robustness checks for the high-flow/shorter-lag hypothesis | Historical exploratory supplement |
-| `Q2_3_Response_Lag_Validation.md` | Apparent response lag, flow-group comparisons, robustness and identifiability | Historical H0/H1 lag evidence; not current formal timebase result |
-| `Q2_3_Stage_Matched_Lag_Round3_Addendum.md` | Within-heat, oxygen-progress-matched flow/lag comparison | Historical exploratory supplement |
-| `Q2_3_Stage_Matched_Lag_Round4_Power_Audit.md` | Continuous adjustment, identifiability and conditional power audit | Historical exploratory supplement |
 | `Q2_3_Mechanism_Literature.md` | Mechanism discussion and literature closure | Literature record; timebase interpretation superseded where stated |
 | `q2_3_mechanism_references.bib` | Bibliography supporting the Q2.3 mechanism discussion | Reference record |
 | `Q3_Integrated_Validation.md` | Integrated online Q1–Q2–Q3 forecast protocol and independent audit | H0/H1 source included; H2 runner and H1/H2 results absent |
@@ -35,3 +31,7 @@ The Q2 supplementary audits do not replace the archived main conclusions. The Q3
 [H1_H2_Delivery_Validation.md](H1_H2_Delivery_Validation.md) records actual core replay and four conditional H2 scenarios. Historical freeze documents remain unchanged; this is not an identified H2 clock or final scientific release.
 
 - [H1/H2 independent replay and Q2.3 V2](H1_H2_Delivery_Replay_and_Q2_3_V2.md): successful core driver replay from empty output, 25 exact CSV comparisons, complete available V2 replay and conditional H1/H2 primary sensitivity. E2/E6 full runners absent.
+
+
+## Q2.3 formal delivery
+[V2 sole formal framework](Q2_3_Final_Delivery.md); [V1 historical note only](Q2_3_V1_Historical_Note.md). Latest V2 replay, H1/H2 sensitivity and E2/E6 independent reconstructions supersede pending statements.

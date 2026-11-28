@@ -29,3 +29,7 @@ Large prediction-level records and local caches are intentionally omitted where 
 
 ## Independent replay
 [Delivery_Validation_H1_H2_Replay](Delivery_Validation_H1_H2_Replay/) contains exact CSV comparison, independent QA, manifest, full available V2 replay and primary H1/H2 sensitivities. See [replay report](../Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md).
+
+
+## Q2.3 selected result scope
+Formal [V2 replay](Delivery_Validation_H1_H2_Replay/Q2_3_V2/) and [E2/E6 new evidence](E2_E6_Reimplementation/) are indexed by [V2 delivery](../Mathematical_Models/Q2_3_Final_Delivery.md). Standalone V1 results are removed; shared Q2.1/Q2.2 and core replay diagnostics remain as provenance, not a parallel formal model.

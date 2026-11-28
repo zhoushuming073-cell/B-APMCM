@@ -86,8 +86,7 @@ Run commands from this directory with `PYTHONPATH=Source_Code/src` set.
 | Q1 | `Source_Code/experiments/q1_spectral_reconstruction/run.py` | `Results/Q1/`, `Mathematical_Models/Q1_Spectral_Reconstruction.md` | Native-grid morphology is archived; physical time labels require H1/H2 review |
 | Q2.1 | `Source_Code/experiments/q2_finalization/run.py` | `Results/Q2/final_freeze_2026-11-28/` | Existing pipeline produces H0/H1, not the current H1/H2 release set |
 | Q2.2 | `Source_Code/experiments/q2_relationship_study/run.py` | `Results/Q2/relationship_study_final/` | Historical H0/H1 relationship results; recalculation pending |
-| Q2.3 | `Source_Code/experiments/q2_lag_robustness/run.py`; `Source_Code/experiments/q2_stage_matched_lag/` | `Results/Q2/q2_3_final_validation_2026-11-28/`, `Results/Q2/round4_identifiability_2026-11-28/` | Historical lag evidence; recalculation under H1/H2 pending |
-| Q2.3 archive | Restore with `Source_Code/experiments/q2_final_validation/restore_package.py`, then run the restored package's `run_q23_final_validation.py` | `Source_Code/experiments/q2_final_validation/` | Historical validation archive, not the new H1/H2 analysis |
+| Q2.3 (V2 only) | `Source_Code/experiments/q2_regime_delay_v2/` | `Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/`, `Results/E2_E6_Reimplementation/` | Available V2 replay and primary H1/H2 sensitivity complete; original E2/E6 runners unrecovered |
 | Q3 component models | `Source_Code/experiments/q3_spectral_gas_prediction/run.py`; `Source_Code/experiments/q3_curve_transfer/run.py` | `Results/Q3/spectral_gas_prediction/` and component reports | Exploratory candidates; not the final H1/H2 integrated model |
 | Q3 integrated validation | `Source_Code/experiments/q3_integrated_validation/` | `Results/Q3/integrated_validation/` | Seven source scripts are present; runner supports H0/H1 only. H2 is not implemented |
 
@@ -164,3 +163,7 @@ See [validation report](Mathematical_Models/E2_E6_Reimplementation_and_Isolated_
 
 ## Support-only handoff (current priority)
 Paper and AI declaration are deferred by team direction; signed commitment is a manual team item. The selected H1/H2 core workflow and E2/E6 independent reimplementations have been executed and isolated core replay passed (see [SUPPORT_HANDOFF.md](SUPPORT_HANDOFF.md)). Earlier statements that no H2 code or replay exists are superseded. H0 and earlier experiments remain historical, not current paper evidence. The ZIP must be rebuilt and independently verified from the complete tracked support tree; only a verified receipt certifies packaging. This does not approve the deferred paper or AI declaration.
+
+
+## Q2.3 formal delivery selection
+[V2 sole formal framework](Mathematical_Models/Q2_3_Final_Delivery.md); [V1 historical note only](Mathematical_Models/Q2_3_V1_Historical_Note.md). Standalone V1 assets removed; shared Q2.1/Q2.2 and core replay diagnostics retained. Historical manuscript/ZIP not updated by this curation.

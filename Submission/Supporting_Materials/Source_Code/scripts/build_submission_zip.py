@@ -133,7 +133,9 @@ def build(output, receipt):
     head, names = source_files()
     if not names or "README.md" not in names:
         raise ValueError("Missing package README")
-    required = ["Mathematical_Models/H1_H2_Delivery_Validation.md",
+    required = ["Mathematical_Models/Q2_3_Final_Delivery.md",
+                "Mathematical_Models/Q2_3_V1_Historical_Note.md",
+                "Mathematical_Models/H1_H2_Delivery_Validation.md",
                 "Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md",
                 "Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md",
                 "Source_Code/experiments/delivery_validation_h1_h2/run_validation.py",
@@ -159,7 +161,7 @@ def build(output, receipt):
                 z.writestr("Supporting_Materials/" + name, data)
             manifest = dict(schema=1, source_commit=head, scope="supporting materials only",
                             files=entries, paper_and_ai_deferred=True,
-                            note="H2 axes conditional; historical models retained; E2/E6 reimplemented")
+                            note="H2 axes conditional; Q2.3 V2 only, V1 note; shared historical evidence retained; E2/E6 reimplemented")
             z.writestr(MANIFEST, json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
         verify_zip(candidate)
         candidate.replace(output)

@@ -30,6 +30,44 @@ Q3_REQUIRED = [
 ]
 
 
+Q2_V2_REQUIRED = [
+    "Mathematical_Models/Q2_3_Final_Delivery.md",
+    "Mathematical_Models/Q2_3_V1_Historical_Note.md",
+    "Mathematical_Models/Q2_3_V2_FINAL_VERIFICATION_AND_FREEZE.md",
+    "Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md",
+    "Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md",
+    "Source_Code/experiments/q2_regime_delay_v2/e1.py",
+    "Source_Code/experiments/q2_regime_delay_v2/e345.py",
+    "Source_Code/experiments/q2_regime_delay_v2/final_check/run.py",
+    "Source_Code/experiments/q2_regime_delay_v2/final_check/stage.py",
+    "Source_Code/experiments/q2_regime_delay_v2/h2_sensitivity.py",
+    "Source_Code/experiments/q2_regime_delay_v2/e2_reimplemented.py",
+    "Source_Code/experiments/q2_regime_delay_v2/e6_reimplemented.py",
+    "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/final_check/summary.csv",
+    "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/direct_stage.csv",
+    "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/long_window.csv",
+    "Results/E2_E6_Reimplementation/E2/historical_event_comparison.csv",
+    "Results/E2_E6_Reimplementation/E6/historical_comparison.csv"
+]
+V1_STANDALONE_DIRS = [
+    "Results/Q2/delay_identification",
+    "Results/Q2/prewhitened_delay",
+    "Results/Q2/first_round_audit",
+    "Results/Q2/lag_hypothesis_robustness",
+    "Results/Q2/lag_round2_2026-11-28",
+    "Results/Q2/stage_matched_lag_2026-11-28",
+    "Results/Q2/round4_identifiability_2026-11-28",
+    "Results/Q2/q2_3_final_validation_2026-11-28",
+    "Source_Code/experiments/q2_delay_identification",
+    "Source_Code/experiments/q2_prewhitened_delay",
+    "Source_Code/experiments/q2_lag_robustness",
+    "Source_Code/experiments/q2_lag_round2",
+    "Source_Code/experiments/q2_stage_matched_lag",
+    "Source_Code/experiments/q2_final_validation",
+    "Figures/Q2_Historical/delay_identification"
+]
+
+
 def require(ok, message):
     if not ok:
         raise ValueError(message)
@@ -38,6 +76,11 @@ def require(ok, message):
 def main():
     for name in REQUIRED:
         require((ROOT / name).exists(), f"Missing required path: {name}")
+
+    for name in Q2_V2_REQUIRED:
+        require((ROOT / name).is_file(), f"Missing Q2.3 V2 delivery material: {name}")
+    for name in V1_STANDALONE_DIRS:
+        require(not (ROOT / name).exists(), f"Standalone V1 asset restored: {name}")
 
     for name in Q3_REQUIRED:
         require((ROOT / name).is_file(), f"Missing Q3 integrated material: {name}")
