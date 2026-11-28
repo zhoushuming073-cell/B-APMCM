@@ -1,8 +1,10 @@
 # 研究状态总账 | RESEARCH_STATUS
 
-更新日期：2026-11-28（北京时间）。本页与 main 分支当前研究状态同步；以 [main 最新提交](https://github.com/zhoushuming073-cell/B-APMCM/commits/main) 为准。本文是研究决策导航，不替代各专项报告、原始数据或冻结结果；后续有新实验时同步更新本页及 [README](README.md)。
+更新日期：2026-11-29（北京时间）。本页与 main 分支当前研究状态同步；以 [main 最新提交](https://github.com/zhoushuming073-cell/B-APMCM/commits/main) 为准。本文是研究决策导航，不替代各专项报告、原始数据或冻结结果；后续有新实验时同步更新本页及 [README](README.md)。
 
 > **最新决策（2026-11-28）：Q2.3 V2 带明确证据限制重新封存（F/H）。** E1–E6 与最终复核均已执行。九炉直接工况对照未稳健支持高流量短时滞；长窗与负对照同样未确认。停止同批数据搜参，不将14/48/24/72 s作为已识别物理时滞。Q1、Q2.1、Q2.2非时滞及历史结果不变。[V2 最终复核与重新封存](reports/final/Q2_3_V2_FINAL_VERIFICATION_AND_FREEZE.md)。
+
+> **最新决策（2026-11-29）：第五炉时基专项正式终止。** 最终 H1/H2 双口径冻结，H0 退出正式分析（非统计证伪）；受时基影响的历史模型及结果须按新口径复算并核验后才能进入论文。真实时间轴不可识别，不正式逐帧重建。[最终封存决定](reports/final/FIFTH_HEAT_TIMEBASE_CLOSURE.md)。以下旧 H0/H1 数值与主/敏感性描述仅为历史实验记录，不代表现行论文口径。
 
 ## 1. 当前决策与证据等级
 
@@ -18,7 +20,7 @@
 | Q2.2 耗氧—烟气关系（不含新版时滞） | F/H | 非时滞关系维持封存，绝对排放解释受单位冲突限制；历史时滞研究保留 | [最终研究报告](reports/final/Q2_2_FINAL_RELATIONSHIP_STUDY.md) |
 | Q2.3 工况条件时滞 V2 | F/H | 已重新封存：基本供氧工况2.41/4.84 m³/s；E1–E6与最终复核未稳健识别非递增规律及绝对物理时滞。历史结果保留；Q3提前量独立验证 | [V2 最终复核与重新封存](reports/final/Q2_3_V2_FINAL_VERIFICATION_AND_FREEZE.md) |
 | Q3 实时烟气预测 | E/H | 保留梯度提升、残差树、阶段专家作数值通道预测候选；单位未确认前，目标称烟气观测通道，不称绝对流量/排放 | [梯度提升报告](reports/working/第三问梯度提升追加实验20个R2.md) · [曲线迁移报告](reports/working/第三问异质性曲线机器学习与方差.md) |
-| 第五炉时基与缺失 | E/H | 历史冻结 H0/H1 保留；新专项 H0 退出主线（非统计证伪）、H1/H2 并行，H2 优先；时间轴与传感器同步性未识别 | [缺失机制报告](results/q2/missingness_mechanism/REPORT.md) · [新专项](experiments/q2_q3_joint_reconstruction/README.md) |
+| 第五炉时基与缺失 | F/H | 专项终止；H1/H2 双情景冻结，H2 优先机制解释；H0 仅留历史记录，论文复算待办；时间轴与传感器同步性未识别 | [缺失机制报告](results/q2/missingness_mechanism/REPORT.md) · [新专项](experiments/q2_q3_joint_reconstruction/README.md) |
 | Q2/Q3 A 阶段：完整炉次人工缺帧恢复 | E | 五炉留一、200 组模拟已执行；联合时间轴无增益，未通过正式恢复条件；目标炉未使用 | [完整报告](experiments/q2_q3_joint_reconstruction/phase_a/README.md) |
 | 竞赛论文与提交包 | P | 优先将已封存结果和未决边界整合成论文 | [论文目录](reports/submission/paper/) · [摘要页](reports/submission/summary_sheet/) · [控制页](reports/submission/control_sheet/) |
 
@@ -26,7 +28,7 @@
 
 正式数据：[Data.zip](data/raw/official/Data.zip)，SHA-256 为 `cb662ce5ea17c247d0733ec8a4245fec37abf82d823a0ddc08597b300d95a727`。10 炉、13,589 帧/行，每帧 2,047 个原生波长通道。数据以[审计表](data/metadata/audit.csv)和[校验值](data/metadata/checksums.sha256)为准。
 
-- H0：题面 0.5 s/行，全部十炉；H1：仅第五炉 6C02057 按 1 s/行，其他炉仍为 0.5 s/行。H2：不规则缺行，真实时间戳不可识别。不得改写原始数据或把 H1/H2 当成正式时间轴。
+- H0：题面 0.5 s/行，全部十炉；H1：仅第五炉 6C02057 按 1 s/行，其他炉仍为 0.5 s/行。H2：0.5 s 原始采样、不规则缺行，真实时间戳不可识别。现行正式分析仅采用 H1/H2 假设情景，不把假设当实测时间轴；H0 仅作历史记录。不得改写原始数据。
 - 第五炉 775 行，净耗氧 3536.60 m³；在对照工况可比假设下，估计保留率约 52.3%，非实测丢帧率。随机和短簇状缺失比规则降采样更匹配部分烟气和氧计数器统计；跨光谱、烟气的缺失同步性未识别。
 - 独立样本单位是炉次，不是时点；同一批十炉的多轮模型选择不构成独立验证。Q3 发布时刻只能使用此前已可获得的信息；离线双向重构、最终耗氧、整炉归一化及未来数据不能直接用于实时预测。
 - R² 区分炉均与合并，累计量与瞬时量、H0/H1、评分域、预测提前量和反馈条件不得混比。
@@ -182,7 +184,7 @@ P0：先向数据提供方核实 CO/CO₂单位、氧气列 YQXH、总烟气流�
 | Q2.1 正式封存 | [入口](experiments/q2_finalization/) | [结果](results/q2/final_freeze_2026-11-28/) |
 | Q2 瞬时流量/异质性 | [V1–V3](experiments/q2_instantaneous_flow/) · [V4（Q2.1）](experiments/q2_instantaneous_flow/v4/) | [结果](results/q2/instantaneous_flow/) |
 | Q2 缺失机制 | [入口](experiments/q2_missingness_mechanism/) | [结果](results/q2/missingness_mechanism/) |
-| Q2/Q3 联合逆向恢复 | [A 复现](experiments/q2_q3_joint_reconstruction/phase_a/) · [B 计划](experiments/q2_q3_joint_reconstruction/Phase_B_Plan.md) · [C 计划](experiments/q2_q3_joint_reconstruction/Phase_C_Plan.md) | A 已完成内部验证；B/C 未运行，C 有条件 |
+| Q2/Q3 联合逆向恢复 | [A 复现](experiments/q2_q3_joint_reconstruction/phase_a/) · [B 计划](experiments/q2_q3_joint_reconstruction/Phase_B_Plan.md) · [C 计划](experiments/q2_q3_joint_reconstruction/Phase_C_Plan.md) | A/B 已执行；C 启动门槛验证未通过，未正式恢复；专项终止 |
 | Q2 优化实验 | [入口](experiments/q2_optimized/) | [结果](results/q2/optimized/) |
 | Q2 预白化时滞 | [入口](experiments/q2_prewhitened_delay/) | [结果](results/q2/prewhitened_delay/) |
 | Q2.3 第三轮阶段匹配时滞 | [入口](experiments/q2_stage_matched_lag/v1/) | [结果](results/q2/stage_matched_lag_2026-11-28/) |
@@ -200,7 +202,7 @@ P0：先向数据提供方核实 CO/CO₂单位、氧气列 YQXH、总烟气流�
 1. P0：向数据提供方核实 CO/CO₂真实单位、氧气列 YQXH、总烟气流量及干湿基准；在核实前，Q2累计排放解释保持条件性。
 2. P0：统一 Q3 公平比较条件，决定每种气体的最终候选与退回模型，报告逐炉分数、误差和失败案例。
 3. P0：撰写竞赛论文、摘要与控制页，引用冻结表和明确的探索性结果；不将报告目录中的历史版本当作最新交付。
-4. P1：若可获得设备日志/时间戳，核验第五炉；否则保留不可识别结论及 H0/H1/H2 敏感性。不人为重建缺失原始观测。
+4. P1：第五炉专项已终止；论文前按 H1/H2 统一复算受时基影响的模型与图表，H0 不再作为正式结果。不人为重建缺失原始观测。
 5. P1：完成第二问图表、论文文字和全篇符号/单位的一致性检查；不再扩展第二问模型。
 
 ## 8. 后续提交约定
@@ -232,6 +234,6 @@ P0：先向数据提供方核实 CO/CO₂单位、氧气列 YQXH、总烟气流�
 [完整复现源码与冻结输入](experiments/q2_final_validation/) 已纳入仓库，包含原八个 Python 文件、依赖、配置及可校验恢复的 26 文件源包。不再依赖外部附件才能复跑。归档不重启模型研究，未重新执行 100 次模拟。 原始匹配表已找回：CO₂ 在 0.15 容差下的配对层中位差为 +10 s，炉次层中位差为 +8 s（炉次 Bootstrap 区间 [-26,20] s），旧精简 CSV 将配对层值误记为炉次层字段。以 [原始双统计量表](results/q2/q2_3_final_validation_2026-11-28/matching_summary_original_full.csv) 为准，原始完整表不变，旧精简表可由提交历史追溯；现行精简表已恢复两列。此前争议已澄清，无需重估，结论不变。
 
 
-## 第五炉专项进度（A/B 已执行，C 门槛验证未通过；专项开放）
+## 第五炉专项封存（A/B 已执行，C 门槛验证未通过；2026-11-29 正式终止）
 
-[专项入口](experiments/q2_q3_joint_reconstruction/README.md)。A 的原始 45 个成员文件与原 ZIP 完整归档，本次仅校验文件字节、未重跑实验。B 独立实验支持 H2 相对于 H1 的条件相容性，C 时间定位 MAE 9.384 s、位置覆盖 69.8%，未通过预登记门槛；正式目标重建未启动。保留 H1/H2 双情景，专项不封存。[B/C 报告](experiments/q2_q3_joint_reconstruction/phase_bc/README.md)。既有冻结模型、提交区及原始数据不改动。
+[专项入口](experiments/q2_q3_joint_reconstruction/README.md)。A 的原始 45 个成员文件与原 ZIP 完整归档，本次仅校验文件字节、未重跑实验。B 独立实验支持 H2 相对于 H1 的条件相容性，C 时间定位 MAE 9.384 s、位置覆盖 69.8%，未通过预登记门槛；正式目标重建未启动。最终保留 H1/H2 双情景，专项正式终止；H0 退出正式分析，论文复算尚未执行。[B/C 报告](experiments/q2_q3_joint_reconstruction/phase_bc/README.md)。既有冻结模型、提交区及原始数据不改动。
