@@ -1,6 +1,6 @@
 # Figures
 
-The `paper/` directory contains the six English PDF figures used by the archived paper snapshot. Figures using the historical H0 timebase must be reviewed against the [2026-11-29 fifth-heat closure](../../../reports/final/FIFTH_HEAT_TIMEBASE_CLOSURE.md) before final submission.
+The `paper/` directory contains the six English PDF figures used by the historical paper snapshot.
 
 | Figure | Description |
 |---|---|
@@ -10,9 +10,11 @@ The `paper/` directory contains the six English PDF figures used by the archived
 | `lag_identification.pdf` | Flow-bin lag summaries and known-delay simulation |
 | `forecast_folds.pdf` | Held-out heat forecast comparison with and without feedback |
 
-## Regeneration
+> **Release caveat (2026-11-29):** the current process, lag and forecast figures retain the historical H0 clock or H0/H1 results. H0 is no longer a formal fifth-heat scenario; H1/H2 are the current formal hypotheses. These PDFs must be regenerated or explicitly replaced after the timebase-sensitive Q2/Q3 analyses are updated. The Q1 spectral morphology can be retained where unchanged, but any physical-second labels must be reviewed.
 
-From the `Supporting_Materials/` root, after installing dependencies, setting `PYTHONPATH=Source_Code/src`, and preparing the official input archive:
+## Regeneration of the historical snapshot
+
+From the `Supporting_Materials/` root, after installing dependencies, setting `PYTHONPATH=Source_Code`, and preparing the official input archive:
 
 ```powershell
 python Source_Code/experiments/q1_spectral_reconstruction/run.py
@@ -20,4 +22,4 @@ python Source_Code/experiments/q2_finalization/run.py
 python Source_Code/scripts/build_figures.py --curves Results/Q2/final_freeze_2026-11-28/final_curves.csv
 ```
 
-The builder writes PDFs to `Figures/paper/`. It uses Q1's generated scenario arrays, the Q2.1 final curves, frozen Q2.3 validation tables, and the compact Q3 feedback-ablation table. The Q3 feedback figure is based on the archived ablation table; it does not imply that the archived integrated Q3 runner has been independently rerun.
+The builder writes PDFs to `Figures/paper/`. It uses Q1's generated scenario arrays, Q2.1 final curves, frozen Q2.3 validation tables, and the compact Q3 feedback-ablation table. This command reproduces the historical figure workflow; it does not create the missing H2 analyses or certify the current scientific release.
