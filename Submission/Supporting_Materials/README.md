@@ -161,3 +161,6 @@ The core H1/H2 driver has completed from an empty output directory, with 25 arch
 
 ## E2/E6 reimplementation and isolated environment update (2026-11-29)
 See [validation report](Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md) and [evidence](Results/E2_E6_Reimplementation/). Two independently reconstructed historical runners now execute; original code remains unavailable. The new Linux core lock pins all 11 dependencies. Offline installation into a clean venv (repacked installed distributions, not upstream wheels) passed pip check and the core H1/H2 driver; 25/25 archived CSVs were byte-identical. Online installation, full package tests, manuscript and final ZIP remain separate.
+
+## Support-only handoff (current priority)
+Paper and AI declaration are deferred by team direction; signed commitment is a manual team item. The selected H1/H2 core workflow and E2/E6 independent reimplementations have been executed and isolated core replay passed (see [SUPPORT_HANDOFF.md](SUPPORT_HANDOFF.md)). Earlier statements that no H2 code or replay exists are superseded. H0 and earlier experiments remain historical, not current paper evidence. The ZIP must be rebuilt and independently verified from the complete tracked support tree; only a verified receipt certifies packaging. This does not approve the deferred paper or AI declaration.

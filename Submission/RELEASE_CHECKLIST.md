@@ -73,3 +73,6 @@ See [replay report](Supporting_Materials/Mathematical_Models/H1_H2_Delivery_Repl
 - [x] Install pinned core dependencies into an isolated Linux venv offline, run pip check, replay the core H1/H2 driver and verify 25/25 compact CSV hashes.
 - [ ] Verify normal upstream online dependency installation on a clean machine and full supporting-materials package test/ZIP release checks. Offline repacked wheels are not original upstream artifacts.
 See [report](Supporting_Materials/Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md).
+
+## Support-only handoff (current priority)
+Paper and AI declaration are deferred by team direction; signed commitment is a manual team item. The selected H1/H2 core workflow and E2/E6 independent reimplementations have been executed and isolated core replay passed (see [SUPPORT_HANDOFF.md](Supporting_Materials/SUPPORT_HANDOFF.md)). Earlier statements that no H2 code or replay exists are superseded. H0 and earlier experiments remain historical, not current paper evidence. The ZIP must be rebuilt and independently verified from the complete tracked support tree; only a verified receipt certifies packaging. This does not approve the deferred paper or AI declaration.

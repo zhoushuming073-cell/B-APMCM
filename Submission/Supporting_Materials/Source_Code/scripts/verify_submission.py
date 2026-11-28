@@ -64,11 +64,16 @@ def main():
     require((ROOT / "Source_Code/src/apmcm").is_dir(), "Python package source is missing")
     require((ROOT / "Source_Code/scripts/build_submission_zip.py").is_file(),
             "ZIP builder is missing")
-    require((ROOT.parent / "RELEASE_CHECKLIST.md").is_file(),
-            "Submission release checklist is missing")
+    if not (ROOT.parent / "RELEASE_CHECKLIST.md").is_file():
+        print("Standalone package: external competition release checklist is not bundled.")
 
     print(f"Supporting-material structure passed; inspected {checked} packaged files.")
-    print("Q3 integrated source and compact evidence are present (historical H0/H1 only).")
+    for name in ["Source_Code/experiments/delivery_validation_h1_h2/run_validation.py",
+                 "Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md",
+                 "Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md",
+                 "Results/E2_E6_Reimplementation/isolated_core_comparison.csv"]:
+        require((ROOT / name).is_file(), f"Missing current H1/H2 evidence: {name}")
+    print("Historical H0/H1 source and current H1/H2 replay evidence are present.")
     print("This check does not rerun models or certify H1/H2 scientific release readiness.")
     print(f"See: {ROOT.parent / 'RELEASE_CHECKLIST.md'}")
 

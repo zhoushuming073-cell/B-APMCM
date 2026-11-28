@@ -91,3 +91,6 @@ The core H1/H2 driver now completes from empty output and all 25 checked archive
 
 ## E2/E6 and isolated environment update (2026-11-29)
 Independent E2/E6 reimplementations and evidence are archived; original full runners remain unrecovered. 20/20 E2 event lags, 36/36 E2 median comparisons and 10/10 E6 historical compact results match. A newly installed offline Linux venv completed the core H1/H2 replay, 25/25 CSVs byte-identical; online pip installation was blocked. [Detailed report](Supporting_Materials/Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md). The manuscript and final ZIP are not updated.
+
+## Support-only handoff (current priority)
+Paper and AI declaration are deferred by team direction; signed commitment is a manual team item. The selected H1/H2 core workflow and E2/E6 independent reimplementations have been executed and isolated core replay passed (see [SUPPORT_HANDOFF.md](Supporting_Materials/SUPPORT_HANDOFF.md)). Earlier statements that no H2 code or replay exists are superseded. H0 and earlier experiments remain historical, not current paper evidence. The ZIP must be rebuilt and independently verified from the complete tracked support tree; only a verified receipt certifies packaging. This does not approve the deferred paper or AI declaration.
