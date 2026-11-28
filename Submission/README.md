@@ -1,65 +1,78 @@
 # Final Submission | 最终赛事交付
 
-2026 APMCM B 题比赛交付准备区。**当前为待核验版本，尚非最终上传版本。** 本目录与实验开发、研究记录及历史归档分离。
+本目录是 2026 APMCM B 题的正式交付准备区。**目录中存在文件，不代表这些文件已经达到最终上传状态。** 当前版本仍有研究口径更新和支撑材料重建工作，具体以 [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md) 为准。
 
-更新日期：2026-11-29（北京时间）。
+## 当前文件
+
+- [英文论文（含 Summary Sheet）](Bapmcm26314736.pdf)
+- [15 页阅读版](Reading_copy.pdf)
+- [LaTeX 源稿](Paper_source.zip)
+- [论文图件](Figures/)
+- [AI 使用说明](AI工具使用详情.pdf)
+- [支撑材料 ZIP](Bapmcm26314736fj.zip)
+
+论文 PDF、阅读版和 LaTeX 源稿目前均存在，但它们依据研究快照 `7eb12ef` 生成，早于 2026-11-29 的第五炉时基最终决策。受时基影响的结果完成 H1/H2 复算并更新全文之前，不应将当前论文认定为最终可上传版本。
 
 ## 赛氪上传清单
 
-截止时间：2026-11-30 09:00（北京时间，具体要求以实际提交页面为准）。
+以实际提交页面和赛事正式通知为准。仓库记录的截止时间：**2026-11-30 09:00（北京时间）**。
 
-| 交付物 | 正式文件名 | 大小上限 | 当前状态 |
+| 交付项 | 规定命名 | 仓库当前文件 | 当前状态 |
 | --- | --- | --- | --- |
-| 英文论文（含 Summary Sheet） | [Bapmcm26314736.pdf](Bapmcm26314736.pdf) | 50 MB | 已生成；待核查最新研究口径及匿名性 |
-| 全员签字承诺书 | Bapmcm26314736cns.pdf | 20 MB | 待队员签署并单独提交，不在仓库公开个人信息 |
-| AI 使用说明 | Bapmcm26314736ai.pdf | 20 MB | [现有说明](AI工具使用详情.pdf)待补齐实际使用记录并按要求命名 |
-| 支撑材料 | Bapmcm26314736fj.zip | 200 MB | [旧 ZIP](Bapmcm26314736fj.zip)已存在；须从最终确认的目录重新构建 |
+| 英文论文（含 Summary Sheet） | `Bapmcm26314736.pdf` | 同名 PDF | 文件存在；须完成 H1/H2 复算、论文更新和队员审定 |
+| 承诺书 | `Bapmcm26314736cns.pdf` | 未存入仓库 | 必交；打印后由全体队员手写签名，单独上传 |
+| AI 使用说明 | `Bapmcm26314736ai.pdf` | `AI工具使用详情.pdf` | 文件存在；须核对实际使用记录，并按规定文件名另存/上传 |
+| 支撑材料 | `Bapmcm26314736fj.zip` | 同名 ZIP | 旧版压缩包；须在材料更新后重新构建，当前版本不得直接上传 |
 
-其他归档材料：[15 页阅读版](Reading_copy.pdf) · [LaTeX 源稿](Paper_source.zip) · [论文图件](Figures/)。
+队伍编号为 `apmcm26314736`。承诺书包含队员签名及个人信息，不建议放入 Git 仓库；由队员自行保管并通过赛事系统提交。
 
-论文现有快照依据研究版本 `7eb12ef`，不能仅凭文件存在判定已符合最新研究决策。GitHub 归档与报名系统上传是两个独立状态。
-
-## 支撑材料目录
+## 支撑材料结构
 
 ```text
 Supporting_Materials/
 ├── README.md
-├── Mathematical_Models/   # 模型、验证报告和文献
-├── Source_Code/           # 核心代码、实验入口、测试及打包脚本
-├── Processed_Data/        # 紧凑数据审计与来源校验
-├── Results/               # 实验结果、逐炉指标与 QA
-├── Figures/               # 论文图件
-├── configs/               # 数据及模型配置
+├── Mathematical_Models/
+├── Source_Code/
+├── Processed_Data/
+├── Results/
+├── Figures/
+├── configs/
 ├── pyproject.toml
 └── requirements.lock.txt
 ```
 
-详见[支撑材料复现指南](Supporting_Materials/README.md)。
+当前目录已包含 Q1/Q2 模型说明、Q1/Q2/Q3 代码、紧凑结果、数据审计元数据、图件、配置和依赖文件。Q3 集成实验的七个核心 Python 脚本已经纳入 `Source_Code/experiments/q3_integrated_validation/`；当前实现支持 H0/H1，尚未实现 H2。
 
-| 研究部分 | 已归档材料 | 尚需核验 |
-| --- | --- | --- |
-| Q1 | 光谱重构模型、源码、十炉结果、图件 | 涉及第五炉物理时间轴的图表与统计 |
-| Q2 | 六类曲线重构、耗氧关系、历史时滞及稳健性验证代码和结果 | Q2.3 V2 收尾证据是否已纳入交付；统一时基及单位解释 |
-| Q3 | 集成验证报告、紧凑结果、七个原始 Python 脚本及部分候选实验 | 全流程独立复跑、最终模型确认及 H1/H2 口径复算 |
+## 当前科学交付阻断项
 
-Q3 集成源码位于 [q3_integrated_validation](Supporting_Materials/Source_Code/experiments/q3_integrated_validation/)。七个脚本（extract、prepare、prepare_h1、prepare_raw_baseline、run、model_core、verify）均已核查存在。原始数据、生成缓存和完整逐点预测未全部随包保存；历史运行可按原说明重建，但本次文档更新未执行全量复算。
+2026-11-29 的 [第五炉时基最终封存决定](../reports/final/FIFTH_HEAT_TIMEBASE_CLOSURE.md) 优先于此前报告中的 H0/H1 口径：
 
-## 最新研究口径
+- H0（第五炉 0.5 s/行、连续完整）退出正式分析，仅保留历史记录。
+- H1（第五炉约 1 s/行）与 H2（原始约 0.5 s 采样、存在不规则缺帧）是正式分析的两个假设情景；H2 是优先机制解释，不是已经确认的真实时间轴。
+- 受时基影响的 Q1 物理时间标注、Q2 瞬时流量/积分/关系/时滞、Q3 时间特征/预测提前量/留炉评分，必须按最终决策复核或复算。不能把旧 H0 结果直接改名为 H2。
+- 当前支撑材料中的 Q2/Q3 数值表和图件仍是旧版 H0/H1 结果；Q3 集成 runner 仅支持 H0/H1。
+- 当前论文 PDF 和 LaTeX 源稿尚未根据上述决策完成更新。
 
-- [第五炉时基封存决定](../reports/final/FIFTH_HEAT_TIMEBASE_CLOSURE.md)：H0 仅保留历史记录，H1/H2 为正式双假设；受第五炉时间轴影响的结果尚待复算核验。不得把 H0 结果改标签冒充 H2，不能编造缺失帧或真实时间戳。
-- [Q2.3 V2 最终封存](../reports/final/Q2_3_V2_FINAL_VERIFICATION_AND_FREEZE.md)：未稳健识别高流量对应更短时滞，不将互相关峰位认定为物理输运时间。
-- CO/CO₂ 通道单位尚存在解释冲突；绝对排放量解释须保留条件，不能将未经确认的通道数值当成真实体积流量。
-- Q3 历史集成验证为同一批十炉的回顾性嵌套留炉评估，不是外部工业验证。
+因此，当前 ZIP 即使通过结构检查，也不代表科学内容已达到最终提交标准。
 
-## 最终提交前核验
+## 原始数据与支撑包
 
-- [ ] 论文、摘要页、图表、模型及数值结果按最新研究口径统一。
-- [ ] 检查 Q2.3 V2 证据与 H1/H2 复算结果的交付覆盖；无法识别的项目明确说明。
-- [ ] 在干净工作副本中完成必要复现与结果对照，记录实际执行情况。
-- [ ] 运行 `Supporting_Materials/Source_Code/scripts/verify_submission.py`，再使用 `build_submission_zip.py` 重新生成正式 ZIP；检查完整性、文件大小及内容。
-- [ ] 核查论文匿名性、PDF 可读性、AI 使用记录、承诺书及四项正式文件命名。
-- [ ] 队员完成报名系统上传，并核对提交确认状态。
+官方更正版 `Data.zip` 的 SHA-256：
 
-支撑 ZIP 不应包含官方原始 Data.zip、XLSB 工作簿、Git LFS 指针、临时缓存、虚拟环境或无关历史实验。仅保留与交付有关的模型、源码、必要结果及复现说明。
+```text
+cb662ce5ea17c247d0733ec8a4245fec37abf82d823a0ddc08597b300d95a727
+```
 
-研究决策见 [RESEARCH_STATUS.md](../RESEARCH_STATUS.md)。
+原始 ZIP 和十个 XLSB 工作簿应由队员单独保存，不应复制进支撑材料 ZIP。支撑材料只保留必要的数据来源、炉次映射、审计和校验元数据。
+
+当前 `Bapmcm26314736fj.zip` 是旧快照。待模型、报告、图件和复现说明更新后，从 `Supporting_Materials/` 执行：
+
+```powershell
+python -m pytest Source_Code/tests -q
+python Source_Code/scripts/verify_submission.py
+python Source_Code/scripts/build_submission_zip.py
+```
+
+构建后还须检查 ZIP 完整性、内容清单和 200 MB 大小限制，并确认没有原始数据或缓存文件。
+
+**完整放行条件见 [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md)。**
