@@ -7,12 +7,13 @@ from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
+MAX_SIZE_BYTES = 200 * 1024 * 1024
 EXCLUDED_DIRS = {
     ".git", ".venv", "venv", "__pycache__", ".pytest_cache",
     ".mypy_cache", ".ruff_cache",
 }
 EXCLUDED_SUFFIXES = {".xlsb", ".npz", ".pyc"}
-EXCLUDED_NAMES = {".ds_store", "data.zip"}
+EXCLUDED_NAMES = {".ds_store", "data.zip", "process.csv"}
 
 
 def should_skip(path: Path) -> bool:
@@ -58,6 +59,7 @@ def build(output: Path) -> None:
             name for name in names
             if name.lower().endswith((".xlsb", ".npz", ".pyc"))
             or name.lower().endswith("/data.zip")
+            or name.lower().endswith("/process.csv")
             or "/data/raw/" in name.lower()
             or "/data/interim/extracted/" in name.lower()
         ]
@@ -65,10 +67,21 @@ def build(output: Path) -> None:
             raise ValueError(f"Prohibited archive members: {forbidden[:10]}")
         if not any(name.endswith("README.md") for name in names):
             raise ValueError("README.md is missing from the archive")
+        bad_member = archive.testzip()
+        if bad_member is not None:
+            raise ValueError(f"ZIP integrity test failed at: {bad_member}")
+
+    size = output.stat().st_size
+    if size > MAX_SIZE_BYTES:
+        raise ValueError(
+            f"Supporting ZIP exceeds the 200 MB competition limit: {size:,} bytes"
+        )
 
     print(f"Created: {output}")
-    print(f"Files: {len(files):,} | Size: {output.stat().st_size:,} bytes")
+    print(f"Files: {len(files):,} | Size: {size:,} bytes")
     print(f"SHA-256: {sha256(output)}")
+    print("Packaging check passed; scientific H1/H2 release readiness is separate.")
+    print(f"Review: {ROOT.parent / 'RELEASE_CHECKLIST.md'}")
 
 
 if __name__ == "__main__":
