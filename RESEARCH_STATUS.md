@@ -18,7 +18,7 @@
 | Q2.2 耗氧—烟气关系（不含新版时滞） | F/H | 非时滞关系维持封存，绝对排放解释受单位冲突限制；历史时滞研究保留 | [最终研究报告](reports/final/Q2_2_FINAL_RELATIONSHIP_STUDY.md) |
 | Q2.3 工况条件时滞 V2 | E/H | E1 已执行，九炉基本供氧工况约 2.41/4.84 m³/s；27 个候选变点，21 个通过初步输入激励筛选；E1–E5 已执行，CO 48/24 s 是探索候选、CO₂ 方向相反；无样本外优势，待研究审查；历史冻结结果不变 | [Q2.3 V2 解封决定与实验协议](reports/working/Q2_3_REGIME_DELAY_V2_PLAN.md) · [历史最终验证](reports/final/Q2_3_FINAL_VALIDATION_AND_FREEZE.md) |
 | Q3 实时烟气预测 | E/H | 保留梯度提升、残差树、阶段专家作数值通道预测候选；单位未确认前，目标称烟气观测通道，不称绝对流量/排放 | [梯度提升报告](reports/working/第三问梯度提升追加实验20个R2.md) · [曲线迁移报告](reports/working/第三问异质性曲线机器学习与方差.md) |
-| 第五炉时基与缺失 | E/H | 历史冻结 H0/H1 保留；新专项 H0 退出、H1 备用、H2 待检验，时间轴与传感器同步性未识别 | [缺失机制报告](results/q2/missingness_mechanism/REPORT.md) · [新专项](experiments/q2_q3_joint_reconstruction/README.md) |
+| 第五炉时基与缺失 | E/H | 历史冻结 H0/H1 保留；新专项 H0 退出主线（非统计证伪）、H1/H2 并行，H2 优先；时间轴与传感器同步性未识别 | [缺失机制报告](results/q2/missingness_mechanism/REPORT.md) · [新专项](experiments/q2_q3_joint_reconstruction/README.md) |
 | Q2/Q3 A 阶段：完整炉次人工缺帧恢复 | E | 五炉留一、200 组模拟已执行；联合时间轴无增益，未通过正式恢复条件；目标炉未使用 | [完整报告](experiments/q2_q3_joint_reconstruction/phase_a/README.md) |
 | 竞赛论文与提交包 | P | 优先将已封存结果和未决边界整合成论文 | [论文目录](reports/submission/paper/) · [摘要页](reports/submission/summary_sheet/) · [控制页](reports/submission/control_sheet/) |
 
@@ -224,6 +224,6 @@ P0：先向数据提供方核实 CO/CO₂单位、氧气列 YQXH、总烟气流�
 [完整复现源码与冻结输入](experiments/q2_final_validation/) 已纳入仓库，包含原八个 Python 文件、依赖、配置及可校验恢复的 26 文件源包。不再依赖外部附件才能复跑。归档不重启模型研究，未重新执行 100 次模拟。 原始匹配表已找回：CO₂ 在 0.15 容差下的配对层中位差为 +10 s，炉次层中位差为 +8 s（炉次 Bootstrap 区间 [-26,20] s），旧精简 CSV 将配对层值误记为炉次层字段。以 [原始双统计量表](results/q2/q2_3_final_validation_2026-11-28/matching_summary_original_full.csv) 为准，原始完整表不变，旧精简表可由提交历史追溯；现行精简表已恢复两列。此前争议已澄清，无需重估，结论不变。
 
 
-## 第五炉专项进度（A 已执行，B/C 仅计划）
+## 第五炉专项进度（A/B 已执行，C 门槛验证未通过；专项开放）
 
-[专项入口](experiments/q2_q3_joint_reconstruction/README.md)。A 的原始 45 个成员文件与原 ZIP 完整归档，本次仅校验文件字节、未重跑实验。B 优先机制辨析和完整长度识别，须冻结阈值后再评估第五炉；C 只有 B 验证与不确定性门槛通过才启动。既有冻结模型、提交区及原始数据不改动。
+[专项入口](experiments/q2_q3_joint_reconstruction/README.md)。A 的原始 45 个成员文件与原 ZIP 完整归档，本次仅校验文件字节、未重跑实验。B 独立实验支持 H2 相对于 H1 的条件相容性，C 时间定位 MAE 9.384 s、位置覆盖 69.8%，未通过预登记门槛；正式目标重建未启动。保留 H1/H2 双情景，专项不封存。[B/C 报告](experiments/q2_q3_joint_reconstruction/phase_bc/README.md)。既有冻结模型、提交区及原始数据不改动。
