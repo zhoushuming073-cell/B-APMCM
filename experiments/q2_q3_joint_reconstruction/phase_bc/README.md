@@ -42,3 +42,7 @@ H1/H2 并行推进，不把任一假设写成已证实事实，不补造原始�
 ## 复现与边界
 
 原始本地复现包 Phase_B_C_Validation.zip，SHA-256: 3a6ce3925cf78657b9898fd5c4231a3c90c6b190d135d8125c68539a0bdbfa6a。包含代码、环境、日志、逐折与逐掩码结果、特征及掩码二进制文件。当前 GitHub 文本提交与完整 ZIP 的上传状态分别记录；不得将摘要视作完整原始包。原始脚本使用 float32 缓存，固定 RF、32 波段光谱、经验平均流量和累积耗氧进度收缩；未完整复用 A 的 Q2/Q3 联合预测器、未穷尽所有开放集反例、未实现非负积分样条。重复模拟不是独立炉次。无 PLC 日志或真实时间戳。
+
+## GitHub 上传范围
+
+已提交复现入口 `load.py`、`run_bc.py`、`counter_diagnostics.py`、`requirements.txt` 及关键 CSV。完整 ZIP 和逐掩码输出（含 masks.npz、features.npy）尚未上传；保留原始本地包及上述 SHA-256 供后续补传。复跑时在独立工作目录复制这些脚本，将官方 Data.zip 解压至 Data/，安装 requirements.txt 后依次执行 python load.py、python run_bc.py、python counter_diagnostics.py；不要覆盖已有结果。
