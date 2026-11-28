@@ -182,8 +182,8 @@ def summarize_matches(pairs, scenario, window, metric, quantiles, caliper):
 
 def main():
     ap=argparse.ArgumentParser()
-    ap.add_argument("--input",type=Path,default=Path("Results/q2/final_freeze_2026-11-28/final_curves.csv"))
-    ap.add_argument("--output",type=Path,default=Path("results/q2/stage_matched_lag_2026-11-28"))
+    ap.add_argument("--input",type=Path,default=Path("Results/Q2/final_freeze_2026-11-28/final_curves.csv"))
+    ap.add_argument("--output",type=Path,default=Path("Results/Q2/stage_matched_lag_2026-11-28"))
     args=ap.parse_args()
     args.output.mkdir(parents=True,exist_ok=True)
     raw=args.input.read_bytes()

@@ -104,8 +104,8 @@ def summarize(w):
 
 def main():
     ap=argparse.ArgumentParser()
-    ap.add_argument("--input",type=Path,default=Path("Results/q2/final_freeze_2026-11-28/final_curves.csv"))
-    ap.add_argument("--output",type=Path,default=Path("results/q2/lag_hypothesis_robustness"))
+    ap.add_argument("--input",type=Path,default=Path("Results/Q2/final_freeze_2026-11-28/final_curves.csv"))
+    ap.add_argument("--output",type=Path,default=Path("Results/Q2/lag_hypothesis_robustness"))
     a=ap.parse_args(); a.output.mkdir(parents=True,exist_ok=True)
     raw=a.input.read_bytes(); d=pd.read_csv(a.input)
     required=["scenario","heat","time_s","oxygen_cumulative_raw_m3","oxygen_cumulative_fit_m3",

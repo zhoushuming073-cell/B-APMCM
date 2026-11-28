@@ -94,6 +94,6 @@ def run(out):
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--output",type=Path,default=RESULTS/"q3/curve_transfer/rerun")
+    p.add_argument("--output",type=Path,default=RESULTS/"Q3/curve_transfer/rerun")
     with threadpool_limits(1):
         run(p.parse_args().output)

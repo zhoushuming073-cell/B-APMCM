@@ -1,5 +1,5 @@
-published_scenarios: data/processed/scenarios
-rerun_output: Results/q1/rerun/finalization
+published_scenarios: Results/Q1/rerun/finalization/scenarios
+rerun_output: Results/Q1/rerun/finalization
 display_stride: 10
 display_time_stride: 10
 display_wavelength_stride: 1

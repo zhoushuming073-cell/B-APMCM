@@ -324,8 +324,8 @@ def power_simulation(g, degree, matched, n_sim, seed):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--input", type=Path, default=Path("Results/q2/final_freeze_2026-11-28/final_curves.csv"))
-    ap.add_argument("--output", type=Path, default=Path("results/q2/round4_identifiability_2026-11-28"))
+    ap.add_argument("--input", type=Path, default=Path("Results/Q2/final_freeze_2026-11-28/final_curves.csv"))
+    ap.add_argument("--output", type=Path, default=Path("Results/Q2/round4_identifiability_2026-11-28"))
     ap.add_argument("--simulations", type=int, default=N_SIM)
     ap.add_argument("--source-data-zip", type=Path, default=Path("data/raw/official/Data.zip"))
     args = ap.parse_args()

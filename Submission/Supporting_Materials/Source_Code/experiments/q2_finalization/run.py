@@ -165,6 +165,6 @@ def run(input_path: Path, out: Path):
 if __name__ == "__main__":
     parser=argparse.ArgumentParser(description="Reproduce frozen Q2.1 six-curve outputs and QA")
     parser.add_argument("--input",type=Path,default=ROOT/"data/interim/extracted/process.csv")
-    parser.add_argument("--out",type=Path,default=ROOT/"Results/q2/final_freeze_2026-11-28")
+    parser.add_argument("--out",type=Path,default=ROOT/"Results/Q2/final_freeze_2026-11-28")
     args=parser.parse_args()
     run(args.input,args.out)

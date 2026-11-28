@@ -404,6 +404,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     root = Path(__file__).resolve().parents[4]
     parser.add_argument("--input", type=Path, default=root / "data/interim/extracted/process.csv")
-    parser.add_argument("--out", type=Path, default=root / "Results/q2/anomaly_review/v1")
+    parser.add_argument("--out", type=Path, default=root / "Results/Q2/anomaly_review/v1")
     args = parser.parse_args()
     run(args.input, args.out)

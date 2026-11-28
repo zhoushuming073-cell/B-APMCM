@@ -182,8 +182,8 @@ def synthetic_check():
 
 def main():
     ap=argparse.ArgumentParser()
-    ap.add_argument('--input',type=Path,default=Path('Results/q2/final_freeze_2026-11-28/final_curves.csv'))
-    ap.add_argument('--output',type=Path,default=Path('results/q2/relationship_study_final'))
+    ap.add_argument('--input',type=Path,default=Path('Results/Q2/final_freeze_2026-11-28/final_curves.csv'))
+    ap.add_argument('--output',type=Path,default=Path('Results/Q2/relationship_study_final'))
     a=ap.parse_args(); a.output.mkdir(parents=True,exist_ok=True); d=pd.read_csv(a.input)
     required=['scenario','heat','time_s','oxygen_cumulative_fit_m3','oxygen_flow_analytic_m3_s',
       'CO2_flow_k2_m3_s','CO_flow_k2_m3_s','CO2_cumulative_k2_m3','CO_cumulative_k2_m3']
