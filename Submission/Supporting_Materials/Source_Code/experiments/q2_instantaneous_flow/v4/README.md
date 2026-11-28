@@ -59,7 +59,7 @@ There is no independent ground truth for instantaneous oxygen flow between count
 From the repository root:
 
 ```bash
-python experiments/q2_instantaneous_flow/v4/run.py \
+python Source_Code/experiments/q2_instantaneous_flow/v4/run.py \
   --input data/interim/extracted/process.csv \
-  --out results/q2/instantaneous_flow/v4
+  --out Results/Q2/instantaneous_flow/v4
 ```

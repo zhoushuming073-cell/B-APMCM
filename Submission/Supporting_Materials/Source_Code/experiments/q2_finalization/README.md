@@ -5,11 +5,11 @@ This is the single reproduction entry point for the frozen Q2.1 outputs. It call
 From the repository root:
 
 ```bash
-python experiments/q2_finalization/run.py
+python Source_Code/experiments/q2_finalization/run.py
 ```
 
 Default input: `data/interim/extracted/process.csv`.
-Default output: `results/q2/final_freeze_2026-11-28/`.
+Default output: `Results/Q2/final_freeze_2026-11-28/`.
 
 The generated `final_curves.csv` contains 27,178 rows (13,589 source rows under each timebase scenario) and retains raw oxygen/CO2/CO observations alongside fitted curves. It is generated locally rather than versioned in Git because it is a multi-megabyte derived table. Compact summaries and QA tables are committed.
 

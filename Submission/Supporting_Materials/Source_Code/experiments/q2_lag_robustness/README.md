@@ -7,11 +7,11 @@ This is the final supplementary verification for the Q2.2 hypothesis that higher
 From the repository root, after regenerating the frozen Q2.1 curves:
 
 ```bash
-python experiments/q2_finalization/run.py
-python experiments/q2_lag_robustness/run.py
+python Source_Code/experiments/q2_finalization/run.py
+python Source_Code/experiments/q2_lag_robustness/run.py
 ```
 
-The script reads results/q2/final_freeze_2026-11-28/final_curves.csv and writes full actual and synthetic per-window tables, compact summaries, and a manifest.
+The script reads Results/Q2/final_freeze_2026-11-28/final_curves.csv and writes full actual and synthetic per-window tables, compact summaries, and a manifest.
 
 ## Checks
 

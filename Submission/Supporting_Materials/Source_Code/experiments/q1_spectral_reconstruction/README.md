@@ -7,18 +7,18 @@
 在仓库根目录执行：
 
 ```bash
-python scripts/verify_data.py --rebuild-cache
-python experiments/q1_spectral_reconstruction/run.py
-python scripts/verify_q1_outputs.py
+python Source_Code/scripts/verify_data.py --rebuild-cache
+python Source_Code/experiments/q1_spectral_reconstruction/run.py
+python Source_Code/scripts/verify_q1_outputs.py
 python -m pytest tests/test_q1.py -q
 ```
 
-默认输出至 `results/q1/rerun/finalization/`，不会覆盖 `results/q1/diagnostics/` 中的冻结实验表。也可使用 `--output PATH` 指定其他目录。
+默认输出至 `Results/Q1/rerun/finalization/`，不会覆盖 `Results/Q1/diagnostics/` 中的冻结实验表。也可使用 `--output PATH` 指定其他目录。
 
 指定炉次复算示例：
 
 ```bash
-python experiments/q1_spectral_reconstruction/run.py --heat 6B03205 --heat 6C02057
+python Source_Code/experiments/q1_spectral_reconstruction/run.py --heat 6B03205 --heat 6C02057
 ```
 
 ## 输出解释
@@ -43,7 +43,7 @@ python experiments/q1_spectral_reconstruction/run.py --heat 6B03205 --heat 6C020
 需要展示未施加硬截顶下界的邻帧模板敏感性图时：
 
 ```bash
-python experiments/q1_spectral_reconstruction/run.py --template-sensitivity
+python Source_Code/experiments/q1_spectral_reconstruction/run.py --template-sensitivity
 ```
 
 单炉绘图只处理命令行指定的炉次，不会误将目录中其他炉次的旧情景混入所选 PDF。
@@ -53,10 +53,10 @@ python experiments/q1_spectral_reconstruction/run.py --template-sensitivity
 以下命令在同一入口下运行峰形/注入诊断、七通道峰遮挡指标复核和饱和结构/人工截顶模拟：
 
 ```bash
-python experiments/q1_spectral_reconstruction/run.py --diagnostics
+python Source_Code/experiments/q1_spectral_reconstruction/run.py --diagnostics
 ```
 
-其中 `peak_study.py` 和 `peak_fit_metrics.py` 使用既有诊断协议；`saturation_study.py` 已从历史 `/mnt/data` 绝对路径脚本迁移为项目内模块，输入统一来自 `data/interim/extracted/spectra/`，输出写入 `results/q1/rerun/saturation_study/`。
+其中 `peak_study.py` 和 `peak_fit_metrics.py` 使用既有诊断协议；`saturation_study.py` 已从历史 `/mnt/data` 绝对路径脚本迁移为项目内模块，输入统一来自 `data/interim/extracted/spectra/`，输出写入 `Results/Q1/rerun/saturation_study/`。
 
 ## 证据边界
 
@@ -66,4 +66,4 @@ python experiments/q1_spectral_reconstruction/run.py --diagnostics
 - 双向邻帧使用属于离线回顾性重构，不是实时预测流程。
 - 连续曲面按原生节点做双线性张量积插值，节点之间的数值不是新增观测。
 
-详见[第一问封存记录](../../reports/final/q1/第一问封存记录.md)。
+详见[第一问封存记录](../../../Mathematical_Models/Q1_Spectral_Reconstruction.md)。

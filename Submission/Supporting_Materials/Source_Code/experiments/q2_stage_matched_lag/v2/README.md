@@ -7,8 +7,8 @@ This completed supplement evaluates whether the existing ten-heat design can det
 From the repository root:
 
 ```bash
-python experiments/q2_finalization/run.py
-python experiments/q2_stage_matched_lag/v2/power_identifiability.py
+python Source_Code/experiments/q2_finalization/run.py
+python Source_Code/experiments/q2_stage_matched_lag/v2/power_identifiability.py
 ```
 
 Dependencies are the repository's existing NumPy, pandas and SciPy stack. No additional package is required.
@@ -27,4 +27,4 @@ See `reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND4_POWER_AUDIT.md` for interpretat
 
 ## Output policy
 
-The script generates the full `lag_windows.csv` locally. It is intentionally not committed as a bulk intermediate; compact matching, regression, power, design-diagnostic, QA and manifest files are committed under `results/q2/round4_identifiability_2026-11-28/`.
+The script generates the full `lag_windows.csv` locally. It is intentionally not committed as a bulk intermediate; compact matching, regression, power, design-diagnostic, QA and manifest files are committed under `Results/Q2/round4_identifiability_2026-11-28/`.

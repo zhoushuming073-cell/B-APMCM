@@ -68,7 +68,7 @@ Detection is performed in row space because all supplied records are evenly row-
 From the repository root:
 
 ```bash
-python experiments/q2_anomaly_review/v1/run.py \
+python Source_Code/experiments/q2_anomaly_review/v1/run.py \
   --input data/interim/extracted/process.csv \
-  --out results/q2/anomaly_review/v1
+  --out Results/Q2/anomaly_review/v1
 ```

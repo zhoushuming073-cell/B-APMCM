@@ -6,10 +6,10 @@ This workflow studies the relationships requested in Problem B Question 2. It is
 
 From the repository root:
 
-    python experiments/q2_finalization/run.py
-    python experiments/q2_relationship_study/run.py
+    python Source_Code/experiments/q2_finalization/run.py
+    python Source_Code/experiments/q2_relationship_study/run.py
 
-The second command reads the frozen Q2.1 final_curves.csv and writes compact and full-resolution CSV tables to results/q2/relationship_study_final/.
+The second command reads the frozen Q2.1 final_curves.csv and writes compact and full-resolution CSV tables to Results/Q2/relationship_study_final/.
 
 ## Scope
 
@@ -29,4 +29,4 @@ The analysis does not find robust evidence that higher lance flow produces short
 
 Q2.2, including the lag-characterisation work formerly tracked as Q2.3, was formally archived on 2026-11-28. No further model search is planned. The final supplementary lag-hypothesis robustness checks are documented in reports/final/Q2_2_LAG_HYPOTHESIS_ROBUSTNESS.md and can be reproduced with:
 
-    python experiments/q2_lag_robustness/run.py
+    python Source_Code/experiments/q2_lag_robustness/run.py

@@ -7,21 +7,21 @@ This completed post-freeze supplement tests whether higher oxygen-lance flow is 
 From the repository root, ensure the frozen Q2.1 curves exist. If needed:
 
 \`\`\`bash
-python experiments/q2_finalization/run.py
+python Source_Code/experiments/q2_finalization/run.py
 \`\`\`
 
 Then run:
 
 \`\`\`bash
-python experiments/q2_stage_matched_lag/v1/run.py
+python Source_Code/experiments/q2_stage_matched_lag/v1/run.py
 \`\`\`
 
 Optional explicit paths:
 
 \`\`\`bash
-python experiments/q2_stage_matched_lag/v1/run.py \\
-  --input results/q2/final_freeze_2026-11-28/final_curves.csv \\
-  --output results/q2/stage_matched_lag_2026-11-28
+python Source_Code/experiments/q2_stage_matched_lag/v1/run.py \\
+  --input Results/Q2/final_freeze_2026-11-28/final_curves.csv \\
+  --output Results/Q2/stage_matched_lag_2026-11-28
 \`\`\`
 
 Dependencies: numpy, pandas, scipy.
@@ -35,7 +35,7 @@ The script writes:
 - \`matching_summary.csv\`: cluster-bootstrap intervals, exact sign tests and sensitivity checks.
 - \`manifest.json\`: input fingerprint and experiment settings.
 
-A committed snapshot of the complete outputs and input-reconstruction QA is stored under \`results/q2/stage_matched_lag_2026-11-28/\`.
+A committed snapshot of the complete outputs and input-reconstruction QA is stored under \`Results/Q2/stage_matched_lag_2026-11-28/\`.
 
 ## Matching and inference
 
