@@ -1,0 +1,20 @@
+# Local-only input data and derived caches
+/data/raw/
+/data/interim/extracted/
+*.npz
+*.xlsb
+Data.zip
+
+# Python environments and generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Re-runs are local working outputs; frozen paper evidence stays tracked
+Results/**/rerun/
+Results/rebuilt_figures/

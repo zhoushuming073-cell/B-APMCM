@@ -2,7 +2,7 @@
 
 This directory follows the submission layout specified in `Submission/README.md`. It contains the mathematical descriptions, source code, compact processed-data metadata, frozen results, paper figures, configuration, and Python environment specification.
 
-> **Packaging status:** Q1 and Q2 frozen materials are organized. Q3 integrated-validation reports and compact QA/results are included, together with the Q3 component source currently present in the repository. However, the executable package used for the 2026-11-28 integrated Q1–Q2–Q3 run (`run.py`, `model_core.py`, preprocessing scripts, caches and the `integrated_90` run directory) is not present in the tracked repository snapshot. Therefore Q3's reported integrated results are archived, but that exact integrated run is **not yet independently reproducible from this directory**. Do not describe the package as fully reproducible until those missing files are restored.
+> **Packaging status:** Q1 and Q2 frozen materials are organized. The Q2 supplementary lag-robustness, stage-matched round-3, and round-4 power-audit reports and their mechanism bibliography are also retained. Q3 integrated-validation reports and compact QA/results are included, together with the Q3 component source currently present in the repository. However, the executable package used for the 2026-11-28 integrated Q1–Q2–Q3 run (`run.py`, `model_core.py`, preprocessing scripts, caches and the `integrated_90` run directory) is not present in the tracked repository snapshot. Therefore Q3's reported integrated results are archived, but that exact integrated run is **not yet independently reproducible from this directory**. Do not describe the package as fully reproducible until those missing files are restored.
 
 ## Directory map
 
@@ -90,4 +90,4 @@ The ZIP builder writes `Bapmcm26314736fj.zip` to the parent `Submission/` direct
 
 ## Remaining release blocker
 
-Restore the exact Q3 integrated-validation source bundle and its configuration/cache manifest. The report names the missing core files and run outputs; compact summary tables alone are not a substitute for the executable model. After restoring them, update `Source_Code/`, this README, the source manifest if one is added, and regenerate the ZIP. Do not reverse-engineer or fabricate a replacement runner merely to make the directory appear complete.
+Restore the exact Q3 integrated-validation source bundle and its configuration/cache manifest. The report names the missing core files and run outputs; compact summary tables alone are not a substitute for the executable model. The historical source inventory is preserved at `Processed_Data/metadata/SOURCE_MANIFEST_original.tsv`; its paths describe the pre-reorganization layout. After restoring the Q3 bundle, update `Source_Code/`, this README, and the source inventory, then regenerate the ZIP. Do not reverse-engineer or fabricate a replacement runner merely to make the directory appear complete.
