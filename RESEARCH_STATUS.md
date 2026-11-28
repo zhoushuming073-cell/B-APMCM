@@ -2,6 +2,8 @@
 
 更新日期：2026-11-28（北京时间）。本页与 main 分支当前研究状态同步；以 [main 最新提交](https://github.com/zhoushuming073-cell/B-APMCM/commits/main) 为准。本文是研究决策导航，不替代各专项报告、原始数据或冻结结果；后续有新实验时同步更新本页及 [README](README.md)。
 
+> **最新决策（2026-11-28）：Q2.3 时滞研究重新开放（P/H）。** [Q2.3 V2 解封决定与实验协议](reports/working/Q2_3_REGIME_DELAY_V2_PLAN.md) 仅替代旧时滞研究的停止决定；Q1、Q2.1、Q2.2 非时滞关系及历史冻结数据不变。V2 尚未执行，14 s 仅为历史表观峰位，48 s 为待验证候选。
+
 ## 1. 当前决策与证据等级
 
 - **F（已封存）**：已有明确冻结决定、模型及归档验证结果；不意味着物理真值已独立确认。
@@ -13,8 +15,8 @@
 | --- | --- | --- | --- |
 | Q1 光谱连续重构 | F | 主算法、参数、情景及绘图口径已封存 | [封存记录](reports/final/q1/第一问封存记录.md) |
 | Q2.1 六类过程曲线 | F/H | 数值曲线拟合与异常标记已冻结；但 CO/CO₂是否为 m³/s 尚有题面/表头冲突，累计排放的绝对物理解释待数据字典确认 | [封存报告](reports/final/Q2_1_FINAL_FREEZE.md) · [单位审计](reports/working/Q3_PHYSICAL_CHEMISTRY_AUDIT_V2.md) |
-| Q2.2 耗氧—烟气关系与时滞研究 | F/H | 2026-11-28 正式封存；第二轮稳健性检验、第三轮匹配及第四轮功效审计均未稳健验证高流量短时滞；不重开冻结研究 | [最终研究报告](reports/final/Q2_2_FINAL_RELATIONSHIP_STUDY.md) · [第二轮稳健性检验](reports/final/Q2_2_LAG_HYPOTHESIS_ROBUSTNESS.md) · [第三轮 addendum](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND3_ADDENDUM.md) · [第四轮审计](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND4_POWER_AUDIT.md) |
-| Q2.3 有效响应时滞（含第三/四轮补充审计） | F/H + E（封存后补充） | 第三轮 CO/CO₂ 炉次中位时滞差 +4/+8 s；第四轮连续调整点估计接近零且对阶段函数形式敏感；条件功效 MDE 约 4–6 s/炉内残差流量 SD，匹配法约 8–12 s；不作因果解释 | [第二轮稳健性检验](reports/final/Q2_2_LAG_HYPOTHESIS_ROBUSTNESS.md) · [第三轮 addendum](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND3_ADDENDUM.md) · [第四轮审计](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND4_POWER_AUDIT.md) |
+| Q2.2 耗氧—烟气关系（不含新版时滞） | F/H | 非时滞关系维持封存，绝对排放解释受单位冲突限制；历史时滞研究保留 | [最终研究报告](reports/final/Q2_2_FINAL_RELATIONSHIP_STUDY.md) |
+| Q2.3 工况条件时滞 V2 | P/H | 重新开放；先识别供氧工况与事件，再统一估计并比较无约束/非递增先验；旧四轮及最终验证归档不变 | [Q2.3 V2 解封决定与实验协议](reports/working/Q2_3_REGIME_DELAY_V2_PLAN.md) · [历史最终验证](reports/final/Q2_3_FINAL_VALIDATION_AND_FREEZE.md) |
 | Q3 实时烟气预测 | E/H | 保留梯度提升、残差树、阶段专家作数值通道预测候选；单位未确认前，目标称烟气观测通道，不称绝对流量/排放 | [梯度提升报告](reports/working/第三问梯度提升追加实验20个R2.md) · [曲线迁移报告](reports/working/第三问异质性曲线机器学习与方差.md) |
 | 第五炉时基与缺失 | E/H | 历史冻结 H0/H1 保留；新专项 H0 退出、H1 备用、H2 待检验，时间轴与传感器同步性未识别 | [缺失机制报告](results/q2/missingness_mechanism/REPORT.md) · [新专项](experiments/q2_q3_joint_reconstruction/README.md) |
 | Q2/Q3 A 阶段：完整炉次人工缺帧恢复 | E | 五炉留一、200 组模拟已执行；联合时间轴无增益，未通过正式恢复条件；目标炉未使用 | [完整报告](experiments/q2_q3_joint_reconstruction/phase_a/README.md) |
@@ -51,9 +53,9 @@
 
 [正式冻结报告](reports/final/Q2_1_FINAL_FREEZE.md) · [复算入口](experiments/q2_finalization/) · [冻结 QA 与汇总](results/q2/final_freeze_2026-11-28/) · [重构验证](results/q2/validation_2026-11-28/) · [解析流量 V4](experiments/q2_instantaneous_flow/v4/) · [异常检测](experiments/q2_anomaly_review/v1/)。
 
-### Q2.2 已完成最终关系研究并正式封存（不做预测）
+### Q2.2 非时滞关系维持封存（不做预测）
 
-本轮使用 Q2.1 冻结的十炉六类过程曲线，研究累计耗氧—CO/CO₂ 瞬时流量、累计排放、阶段边际排放及流量条件有效时滞。**Q2.2 于 2026-11-28 正式封存，不再开展新一轮模型搜索或实验。**
+本轮使用 Q2.1 冻结的十炉六类过程曲线，研究累计耗氧—CO/CO₂ 瞬时流量、累计排放、阶段边际排放及流量条件有效时滞。**非时滞关系维持 2026-11-28 封存；时滞部分按 V2 协议重新开放。以下时滞描述为历史 V1 证据。**
 
 - 四阶段剂量关系显示 CO 流量由约 3.46 升至 43.18 m³/s 后趋于平台；CO₂ 流量在第二阶段约 18.34 m³/s 达到较高水平，随后下降。
 - 单位耗氧边际排放随阶段变化：H0 下 CO 约 0.835、5.956、8.362、8.734；CO₂ 约 2.594、3.713、2.769、2.437 m³/m³。H1 仅作第五炉时基敏感性分析。
@@ -61,7 +63,7 @@
 - 补充时滞检验改变窗口起点、流量估计口径，并进行已知 20 s 固定时滞注入。180 s CO₂ 的负向信号只在部分口径下出现；40 项主比较无一通过 Holm 校正。合成检验还显示中心差分流量可能制造虚假的负向关系。
 - 因此，“高流量对应更短有效时滞”保留为未证实的物理假说，不宣布成立，也不宣布不存在。H0 为主情景，H1 为敏感性；不训练预测模型。
 
-### Q2.3 有效响应时滞（已并入 Q2.2 并随之封存）
+### Q2.3 V1 有效响应时滞（历史封存结果；V2 已重新开放）
 
 - 90 s 窗口下 CO、CO₂ 的有效时滞中位数均约 14 s；180 s 窗口下分别约 32 s、36 s。
 - H0 180 s CO₂ 高低流量时滞中位差为 −33.5 s，H1 为 −33.0 s，但分别只有 4/5 炉能够形成炉内对比；窗口平移后没有足够窗口形成有效对比。
@@ -84,7 +86,7 @@
 - 连续阶段调整使用全部 10 炉；线性与二次进度控制下，CO/CO₂ 点估计接近零且符号会变化，所有全窗口主分析 95% 炉次聚类区间跨零。排除 30 s 搜索边界窗口后也未出现稳定负向关系。
 - 条件功效模拟每个效应量 1,200 次：连续调整达到 80% 功效所需负向效应约 4–6 s/炉内残差流量 SD；第三轮匹配法约 8–12 s。小效应仍难以排除。该模拟在窗口级时滞估计上注入效应，不是原始信号层面的物理仿真。
 - 原始 Data.zip 指纹一致；本地重建曲线与仓库冻结曲线字节哈希不同，报告明确限定为关键数值级复现，不声称字节级复现。
-- 决策：第三/四轮均不改变 Q2.2 冻结结论；停止在同一批十炉上继续搜索时滞函数。只有新增 PLC 时间戳、独立高频流量真值或高频烟气响应后才重启识别。
+- 历史决策：第三/四轮未改变 V1 冻结结论。V2 重启的是跨工况有效响应时滞识别，不是重复搜索独立流量效应；物理输运时间及独立因果效应仍受独立观测缺失限制。
 
 [第四轮报告](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND4_POWER_AUDIT.md) · [复算入口](experiments/q2_stage_matched_lag/v2/) · [匹配、回归、功效与 QA](results/q2/round4_identifiability_2026-11-28/)。
 
