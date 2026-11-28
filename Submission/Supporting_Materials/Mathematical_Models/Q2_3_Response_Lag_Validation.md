@@ -1,3 +1,5 @@
+> **Supersession notice (2026-11-29):** The lag estimates and H0/H1 scenario labels below are historical. The current fifth-heat policy makes H1/H2 the formal hypotheses and retains H0 for historical reproduction only. This validation has not been recomputed under H1/H2. Its apparent-lag and identifiability limitations remain relevant, but its H0 numerical summaries must not be presented as current final-paper estimates.
+
 # Q2.3 最终验证与封存报告
 
 **审稿结论：带明确限制封存。** 本轮完成预先规定的算法验证、流量效应识别审计、代码修复和复现核对。停止 Q2.3 模型搜索，不启动第五轮。
