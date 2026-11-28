@@ -7,10 +7,10 @@
 在仓库根目录执行：
 
 ```bash
-python Source_Code/scripts/verify_data.py --rebuild-cache
+python Source_Code/scripts/prepare_data.py C:\\path\\to\\Data.zip\npython Source_Code/scripts/verify_data.py
 python Source_Code/experiments/q1_spectral_reconstruction/run.py
 python Source_Code/scripts/verify_q1_outputs.py
-python -m pytest tests/test_q1.py -q
+python -m pytest Source_Code/tests/test_q1.py -q
 ```
 
 默认输出至 `Results/Q1/rerun/finalization/`，不会覆盖 `Results/Q1/diagnostics/` 中的冻结实验表。也可使用 `--output PATH` 指定其他目录。
@@ -34,7 +34,7 @@ python Source_Code/experiments/q1_spectral_reconstruction/run.py --heat 6B03205 
 
 历史字段 `scenario` 保留为 `scenario_template` 的兼容别名。它不是硬截顶下界情景。不能将邻帧模板估值表述为实测峰顶。
 
-`tables/q1_full_reconstruction_summary.csv` 是十炉总账；`tables/q1_saturation_audit.csv` 逐点记录上限观测、模板估值和条件下界。 `scripts/verify_q1_outputs.py` 会重新检查掩码关系、数据哈希、输出形状及三种情景之间的值来源，并从 NPZ 文件重建这两张汇总表。
+`tables/q1_full_reconstruction_summary.csv` 是十炉总账；`tables/q1_saturation_audit.csv` 逐点记录上限观测、模板估值和条件下界。 `Source_Code/scripts/verify_q1_outputs.py` 会重新检查掩码关系、数据哈希、输出形状及三种情景之间的值来源，并从 NPZ 文件重建这两张汇总表。
 
 ## 三维图
 

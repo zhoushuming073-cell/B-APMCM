@@ -12,5 +12,6 @@ This folder contains the paper-aligned model descriptions and final validation r
 | `Q3_Integrated_Validation.md` | Integrated online Q1–Q2–Q3 forecast protocol and independent audit | Results archived; exact runner missing |
 | `Q3_Spectral_Gas_Model_Candidate.md` | Earlier ten-heat spectral/process candidate comparison | Exploratory candidate |
 | `Q3_Physical_Chemistry_Audit_V2.md` | Measurement semantics and physical-chemistry limitations | Exploratory audit |
+| `Q3_V5_Causal_Spectral_Report.md` | Earlier real-time spectral/feedback candidate and nested ten-heat validation | Exploratory candidate |
 
 The Q3 documents deliberately preserve the distinction between the integrated validation and earlier candidate studies. Do not combine their scores as if they shared the same information set, lead, or scoring domain.

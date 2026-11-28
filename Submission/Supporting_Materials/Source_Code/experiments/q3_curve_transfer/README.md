@@ -8,4 +8,4 @@
 
 七种模型、三个情景、两种气体，共 420 个逐炉评分。模型超参数固定，主情景提前量在训练炉内选择。每个外层测试炉完整留出。独立炉次数为十。
 
-[研究报告](../../../Mathematical_Models/Q3_Spectral_Gas_Model_Candidate.md) · [完整预测](../../Results/Q3/curve_transfer/predictions.csv.gz) · [方差汇总](../../Results/Q3/curve_transfer/variance.csv)
+[研究报告](../../../Mathematical_Models/Q3_Spectral_Gas_Model_Candidate.md)。完整逐点预测与方差表未纳入本提交包；这里只保留紧凑结果与方法说明。
