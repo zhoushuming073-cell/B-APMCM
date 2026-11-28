@@ -1,3 +1,5 @@
+> **Supersession notice (2026-11-29):** The numerical tables and H0/H1 labels in this report are historical. The current fifth-heat policy makes H1/H2 the formal hypotheses and retains H0 for historical reproduction only. This report has not been recomputed under H1/H2. Do not cite its H0 values as current final-paper results until the affected time-dependent curves, integrals and figures are reviewed or recomputed.
+
 # Q2.1 Final Freeze — 2026-11-28
 
 ## Scope and source
