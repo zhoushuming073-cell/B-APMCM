@@ -17,7 +17,7 @@
 | 英文论文（含 Summary Sheet） | B{TeamNumber}.pdf | PDF | 50 MB | 已生成，待队员审定 |
 | 承诺书（打印后全员手写签名） | B{TeamNumber}cns.pdf | PDF（亦支持图片） | 20 MB | 必交，待完成 |
 | AI 使用说明 | B{TeamNumber}ai.pdf | PDF | 20 MB | 已生成，待队员补齐实际使用记录 |
-| 支撑材料 | B{TeamNumber}fj.zip | ZIP（亦支持 RAR/7z/PDF） | 200 MB | 已打包，E2、E6 和 Q3 集成源码待补 |
+| 支撑材料 | B{TeamNumber}fj.zip | ZIP（亦支持 RAR/7z/PDF） | 200 MB | 目录已重组；ZIP 待重建，Q3 集成源码待补 |
 
 TeamNumber 为完整参赛队号（含 apmcm 前缀）。本次按队伍要求归档带队号的论文；签名承诺书由队员单独办理。
 
@@ -45,4 +45,4 @@ Supporting_Materials/
 
 ## 状态
 
-[Supporting_Materials](Supporting_Materials/) 已归档 Q1、Q2 冻结模型、源码、紧凑结果、最终验证及复现包（已排除直接原始数据副本）。Q3 待正式封存。本版论文、图件及 ZIP 已归档；队员仍需核验 AI 说明、补齐源码并签署承诺书。既有研究资料见 [reports](../reports/) 与 [RESEARCH_STATUS.md](../RESEARCH_STATUS.md)。
+[Supporting_Materials](Supporting_Materials/) 已按指定结构重组，纳入 Q1、Q2 冻结模型、源码、紧凑结果、图件及现有 Q3 组件材料，并排除直接原始数据副本。Q3 集成验证报告与紧凑结果已归档，但对应的完整 runner、model_core、预处理脚本及运行缓存尚未进入仓库。新 ZIP 构建脚本已加入 Supporting_Materials；当前 Bapmcm26314736fj.zip 仍是旧版，不应直接上传。请先恢复 Q3 集成源码、完成复现核验，再运行 build_submission_zip.py 生成正式支撑材料包。既有研究资料见 [reports](../reports/) 与 [RESEARCH_STATUS.md](../RESEARCH_STATUS.md)。

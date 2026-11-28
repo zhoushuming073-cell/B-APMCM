@@ -1,3 +1,5 @@
+# Historical Q2 timebase-audit configuration.
+# The referenced superseded-run archive and run_all.py are not included in this submission.
 frozen_source: archive/superseded_runs/专题实验/第五炉时间尺度问题/source
-rerun_output: results/q2/timebase_audit/rerun
+rerun_output: Results/Q2/timebase_audit/rerun
 scripts: [run_all.py]

@@ -1,66 +1,93 @@
-# Supporting Materials — Q1 & Q2 (staging snapshot)
+# Supporting Materials | 2026 APMCM Problem B
 
-**Source commit:** `bc570d7dea0ff1ccc14449b9cf3b986c1510eeff`. Q1 and Q2 are frozen on 2026-11-28. Q3 is intentionally excluded until formally frozen. This is a staging area, not yet the final ZIP or a completed submission.
+This directory follows the submission layout specified in `Submission/README.md`. It contains the mathematical descriptions, source code, compact processed-data metadata, frozen results, paper figures, configuration, and Python environment specification.
 
-## Model and evidence index
+> **Packaging status:** Q1 and Q2 frozen materials are organized. The Q2 supplementary lag-robustness, stage-matched round-3, and round-4 power-audit reports and their mechanism bibliography are also retained. Q3 integrated-validation reports and compact QA/results are included, together with the Q3 component source currently present in the repository. However, the executable package used for the 2026-11-28 integrated Q1–Q2–Q3 run (`run.py`, `model_core.py`, preprocessing scripts, caches and the `integrated_90` run directory) is not present in the tracked repository snapshot. Therefore Q3's reported integrated results are archived, but that exact integrated run is **not yet independently reproducible from this directory**. Do not describe the package as fully reproducible until those missing files are restored.
 
-| Part | Frozen model and entry point | Evidence |
-|---|---|---|
-| Q1 | Multiscale screening, conservative two-sided repair, conditional hard-clipping lower bound, bilinear continuous reconstruction: `experiments/q1_spectral_reconstruction/run.py` | `reports/final/q1/第一问封存记录.md`, `results/q1/finalization/` |
-| Q2.1 | Nonnegative integral cubic B-spline; 2-second local means + PCHIP and analytic integration: `experiments/q2_finalization/run.py` (calls V4 oxygen flow and V1 anomaly screening) | `reports/final/Q2_1_FINAL_FREEZE.md`, `results/q2/final_freeze_2026-11-28/`, validation tables |
-| Q2.2 | Oxygen-dose relationships and stage-dependent marginal emissions: `experiments/q2_relationship_study/run.py` | `reports/final/Q2_2_FINAL_RELATIONSHIP_STUDY.md`, `results/q2/relationship_study_final/` |
-| Q2.3 | Apparent correlation peak, flow groups, robustness and identifiability checks: relationship-study, lag-robustness and stage-matched-lag scripts | `reports/final/Q2_3_FINAL_VALIDATION_AND_FREEZE.md`, `reports/final/Q2_3_MECHANISM_LITERATURE_AND_CLOSURE.md`, `results/q2/q2_3_final_validation_2026-11-28/` |
+## Directory map
 
-H0 is the primary timebase; H1 is a sensitivity scenario only. Q2.3 reports an apparent response lag, not a verified physical transport delay. No monotonic decrease with flow is established. The matching aggregation audit resolved the apparent +8/+10 s CO2 discrepancy. The primary heat-level median is +8 s (95% heat-bootstrap interval [-26, 20] s); +10 s is the pair-level descriptive median. CO heat-level median is +4 s ([-4, 6] s). Use heat-level results in the paper.
+```text
+Supporting_Materials/
+├── README.md
+├── Mathematical_Models/
+├── Source_Code/
+├── Processed_Data/
+├── Results/
+├── Figures/
+├── configs/
+├── pyproject.toml
+└── requirements.lock.txt
+```
 
-## Reproduction (from this directory, in a clean local copy)
+## Data provenance and exclusion
 
-The layout intentionally preserves the source repository's relative paths to avoid changing model code. Install the original Windows/Python 3.13 lock (see requirements.lock.txt), then install this local package. Use the official corrected competition Data.zip, supplied separately by the organizers. Original data and extracted raw-equivalent caches are not part of the submission.
+The official corrected ten-workbook archive is supplied separately by the competition. Its SHA-256 is:
 
-```bash
+```text
+cb662ce5ea17c247d0733ec8a4245fec37abf82d823a0ddc08597b300d95a727
+```
+
+The uploaded `Data.zip` was checked against this digest and its ZIP members passed integrity testing. The archive, the ten XLSB workbooks, extracted spectral arrays, and raw-equivalent caches are deliberately **not included** in this submission package. Keep them outside the final ZIP. `Processed_Data/metadata/` contains compact audit and provenance tables only.
+
+## Environment
+
+The lock file is resolved for CPython 3.13 on Windows. From this directory:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.lock.txt
 python -m pip install --no-deps -e .
-python scripts/prepare_data.py /path/to/official/Data.zip
-python scripts/verify_data.py
-python -m pytest tests/test_q1.py tests/test_data_loader.py -q
-python experiments/q1_spectral_reconstruction/run.py
-python scripts/verify_q1_outputs.py
-python experiments/q2_finalization/run.py
-python experiments/q2_relationship_study/run.py
-python experiments/q2_lag_robustness/run.py
-python experiments/q2_stage_matched_lag/v1/run.py
-python experiments/q2_stage_matched_lag/v2/power_identifiability.py
+$env:PYTHONPATH = "$PWD\Source_Code"
 ```
 
-Run in a disposable working copy because some original Q2 scripts write into frozen-result directory names. Preserve the committed tables as references. The data-preparation script is new packaging glue, not a modified research model; its end-to-end reproduction and CSV byte equality have not yet been independently verified.
+Do not commit or package the virtual environment.
 
-## Q2.3 complete archived reproduction
+## Prepare local inputs
 
-The original eight Python files, environment, compact tables and frozen derived inputs are included under `experiments/q2_final_validation/`. The submission-specific archive preserves 25 original members' compressed payloads and omits only the direct extracted raw-equivalent `inputs/process.csv`. The original entry point extracts this table from externally supplied official Data.zip. Frozen derived curve references retain observation columns necessary for historical comparisons; they are not standalone copies of the original workbooks.
+Use the official archive supplied separately:
 
-```bash
-python experiments/q2_final_validation/restore_package.py --out q23_reproduction
-python -m pip install -r q23_reproduction/requirements.txt
-python q23_reproduction/run_q23_final_validation.py --data-zip /path/to/official/Data.zip --out q23_final_output --simulations 100 --seed 20261128
+```powershell
+python Source_Code/scripts/prepare_data.py C:\path\to\Data.zip
+python Source_Code/scripts/verify_data.py
 ```
 
-Keep restored work directories and generated raw inputs outside the final ZIP. The filtered archive was structurally rebuilt from the verified upstream ZIP without modifying retained member payloads. The restore script verifies the new archive and original retained member SHA-256 values. A fresh Python restoration and full 100-replicate execution have not been performed in this staging session.
+These commands create local working directories under `data/raw/` and `data/interim/`, and refresh compact metadata under `Processed_Data/metadata/`. The local `data/` working directory is excluded by the ZIP builder and must not be copied into the submission archive.
 
-## Packaging integrity check
+## Reproduction entry points
 
-Before preparing any local raw inputs or creating the final ZIP, run from this directory:
+Run from this directory with `PYTHONPATH=Source_Code` set.
 
-```bash
-python scripts/verify_submission.py
+| Part | Entry point | Frozen evidence |
+|---|---|---|
+| Q1 | `Source_Code/experiments/q1_spectral_reconstruction/run.py` | `Results/Q1/`, `Mathematical_Models/Q1_Spectral_Reconstruction.md` |
+| Q2.1 | `Source_Code/experiments/q2_finalization/run.py` | `Results/Q2/final_freeze_2026-11-28/` |
+| Q2.2 | `Source_Code/experiments/q2_relationship_study/run.py` | `Results/Q2/relationship_study_final/` |
+| Q2.3 | `Source_Code/experiments/q2_lag_robustness/run.py`; `Source_Code/experiments/q2_stage_matched_lag/` | `Results/Q2/q2_3_final_validation_2026-11-28/`, `Results/Q2/round4_identifiability_2026-11-28/` |
+| Q2.3 archive | Restore with `Source_Code/experiments/q2_final_validation/restore_package.py`, then run the restored package's `run_q23_final_validation.py` | `Source_Code/experiments/q2_final_validation/` |
+| Q3 component models | `Source_Code/experiments/q3_spectral_gas_prediction/run.py`; `Source_Code/experiments/q3_curve_transfer/run.py` | `Results/Q3/spectral_gas_prediction/` and component reports |
+| Q3 integrated validation | **Runner package missing from tracked source** | `Results/Q3/integrated_validation/` and `Mathematical_Models/Q3_Integrated_Validation.md` |
+
+The commands above are entry points, not a claim that every run was freshly executed during packaging. Consult each experiment README for required arguments, expected runtime, and output paths. Run experiments in a disposable working copy; several historical scripts write to their frozen output names.
+
+## Interpretation guardrails
+
+- Q2's detected response lag is an *apparent/effective response shift*, not a verified physical gas-transport delay.
+- Q2.3 does not establish a monotonic decrease in response lag with increasing oxygen flow.
+- Q3's integrated evaluation is retrospective nested leave-one-heat-out validation on the same ten heats, not independent external confirmation or hardware validation.
+- The integrated Q3 model forecasts a future analyzer reading at an effective lead. It does not establish an exactly known delay to current bath chemistry.
+- H0 is the primary 0.5 s timebase. H1 is a sensitivity scenario only.
+
+## Checks and ZIP creation
+
+```powershell
+python -m pytest Source_Code/tests -q
+python Source_Code/scripts/verify_submission.py
+python Source_Code/scripts/build_submission_zip.py
 ```
 
-This standard-library-only check verifies all source-copy Git blob hashes against SOURCE_MANIFEST.tsv, the reconstructed Q2.3 archive and all retained member hashes, and the absence of direct official inputs/raw caches/LFS pointers. It does not rerun the research. For the current staging snapshot, the remote Git tree and all 162 source manifest rows were cross-checked; local archive decompression and full model execution remain untested by this audit. Run the check again on the clean final staging copy before submission; update the source manifest when Q3 is added.
+The ZIP builder writes `Bapmcm26314736fj.zip` to the parent `Submission/` directory. It excludes local `data/` inputs/caches, virtual environments, Git metadata, bytecode, XLSB workbooks, and NPZ caches. Inspect the generated archive and its size before uploading.
 
-## Outstanding before final ZIP
+## Remaining release blocker
 
-- Add the actual final Q1 hard-clip 10-heat figures, generated NPZ/processed outputs if needed and within the size budget (do not include raw-equivalent caches or original observations solely as copies), and final Q2 figures/curves consistent with the frozen models. The newer Q1 figures are git-ignored rerun products, not the older tracked figures. Filter regenerated material to comply with original-data exclusion.
-- Verify regenerated results against archived summaries and record any differences. No fresh experiment run has been performed by this staging operation.
-- Add Q3 after freeze; reconcile final paper figure/table references and AI disclosure separately.
-- Final supporting file: `B{TeamNumber}fj.zip`, up to 200 MB, optional on the competition upload page. Do not include raw Data.zip, XLSB workbooks, raw spectral caches, Git LFS pointers, .git, virtual environments or superseded research archive. Check anonymity and remove identifying metadata and source repository links from the final submitted copy where appropriate. Actual submission must remain private during the competition.
-
-`SOURCE_MANIFEST.tsv` records each verbatim copied source blob, path and byte count. Some copied historical robustness reports link to omitted source artifacts; the authoritative model/evidence index above and final README should be used for navigation. The filtered archive and submission README/manifest are packaging-only changes. No original model or result files have been edited.
+Restore the exact Q3 integrated-validation source bundle and its configuration/cache manifest. The report names the missing core files and run outputs; compact summary tables alone are not a substitute for the executable model. The historical source inventory is preserved at `Processed_Data/metadata/SOURCE_MANIFEST_original.tsv`; its paths describe the pre-reorganization layout. After restoring the Q3 bundle, update `Source_Code/`, this README, and the source inventory, then regenerate the ZIP. Do not reverse-engineer or fabricate a replacement runner merely to make the directory appear complete.
