@@ -7,7 +7,8 @@
 在仓库根目录执行：
 
 ```bash
-python Source_Code/scripts/prepare_data.py C:\\path\\to\\Data.zip\npython Source_Code/scripts/verify_data.py
+python Source_Code/scripts/prepare_data.py C:\\path\\to\\Data.zip
+python Source_Code/scripts/verify_data.py
 python Source_Code/experiments/q1_spectral_reconstruction/run.py
 python Source_Code/scripts/verify_q1_outputs.py
 python -m pytest Source_Code/tests/test_q1.py -q

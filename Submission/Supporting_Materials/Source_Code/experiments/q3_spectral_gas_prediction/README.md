@@ -2,9 +2,8 @@
 
 以更正版原始十炉数据直接执行嵌套留一炉验证；H0 为主，H1 为第五炉时基敏感性情景。所有模型仅使用发布时刻及以前的光谱和累计耗氧，无在线烟气输入。
 
-仓库根目录：
+Supporting_Materials 根目录：
 
-    git lfs pull
     python -m pip install -r requirements.lock.txt
     python -m pip install --no-deps -e .
     python Source_Code/experiments/q3_spectral_gas_prediction/run.py
