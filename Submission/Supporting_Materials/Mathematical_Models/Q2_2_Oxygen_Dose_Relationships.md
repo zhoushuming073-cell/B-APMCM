@@ -1,3 +1,5 @@
+> **Supersession notice (2026-11-29):** The numerical tables and H0/H1 labels in this report are historical. The current fifth-heat policy makes H1/H2 the formal hypotheses and retains H0 for historical reproduction only. This report has not been recomputed under H1/H2. Do not cite the existing time-integrated emissions, dose relationships or lag results as current final-paper results until the affected analyses are recomputed or their sensitivity bounds are explicitly reported.
+
 # 第二问关系研究最终实验与封存报告
 
 **日期：2026-11-28**  
