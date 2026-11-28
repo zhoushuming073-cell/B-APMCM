@@ -1,3 +1,5 @@
+> **Timebase scope note (2026-11-29):** The native frame/wavelength reconstruction and its morphology are archived on the original row grid. The fifth-heat H0 physical-second labels are no longer a formal analysis timebase. Any duration, time derivative, physical-time plot or cross-heat time comparison must be reviewed under H1/H2 before final paper use. This note does not change the archived native-grid reconstruction values.
+
 # 第一问封存记录｜2026-11-28
 
 **状态：模型与参数冻结；十炉全量复算、输出核验和新版曲面已完成。** 本记录冻结的是可由现有数据支持的重构情景，不将人工注入或模板估值冒充真实异常标签和未截顶峰顶。
