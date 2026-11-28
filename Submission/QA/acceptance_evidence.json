@@ -1,0 +1,19 @@
+{
+  "scope": "Submission only",
+  "environment": "Fresh Windows CPython 3.13.7 venv from locked requirements",
+  "pip_check": "pass",
+  "standalone_whitelist_and_links": "pass",
+  "official_archive_verified": true,
+  "official_workbooks_verified": 10,
+  "source_rows": 13589,
+  "automated_tests_passed": 17,
+  "automated_tests_failed": 0,
+  "figure_files_byte_identical": 22,
+  "result_register_rows_verified": 576,
+  "figure_register_rows_verified": 10,
+  "q3_fold_scores_checked": 1400,
+  "q2_core_tables_compared": 4,
+  "largest_q2_numeric_difference": 6.5574212726460246e-12,
+  "v2_e1_execution": "pass",
+  "competition_state": "BLOCKED_PENDING_HUMAN_INPUT"
+}
