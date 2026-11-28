@@ -4,7 +4,7 @@
 
 正式分析使用更正版十个炉次，共 **13,589 行、每行 2,047 个原生光谱通道**。研究结论、证据等级和未决事项以 [研究状态总账](RESEARCH_STATUS.md) 为准；赛事支撑材料的当前执行范围以 [SUPPORT_HANDOFF](Submission/Supporting_Materials/SUPPORT_HANDOFF.md) 和 [放行清单](Submission/RELEASE_CHECKLIST.md) 为准。
 
-> **当前交付状态（2026-11-29）：仅推进支撑材料交接，尚未达到最终赛事上传条件。** 现有论文 PDF、阅读版、LaTeX 源稿和支撑 ZIP 均来自较早研究快照，不应直接视为最终版本或上传文件。
+> **当前交付状态（2026-11-29）** 支撑包已完成验收。Q2.3 正式交付采用 V2。现有论文、阅读版和 LaTeX 源稿仍对应较早的研究快照，赛事整套材料待放行。
 
 ## 当前研究状态
 
@@ -16,7 +16,7 @@
 | 第二问 2.3：工况条件时滞 V2 | **F/H · 重新封存** | 最终复核未稳健识别“高流量对应更短时滞”，也未识别绝对物理输运时滞。互相关峰位仅表示表观/有效响应偏移，不能当作管道运输时间。V1 仅保留历史说明。 |
 | 第三问：烟气通道预测 | **E/H · 探索性** | 已比较光谱融合、曲线迁移、残差树、神经网络、梯度提升和阶段专家。CO 梯度提升、CO₂ 残差树及阶段专家仍是候选，不是最终模型；十炉反复探索不构成独立外部验证。 |
 | 第五炉时基与缺失机制 | **F/H · 专项终止** | H0 退出正式分析，仅留历史记录；H1/H2 为当前双情景。H2 是证据相对更强的机制解释，不是已确认的真实时间轴。C 阶段未通过预登记门槛，不进行逐帧时间轴恢复。 |
-| H1/H2 支撑验证 | **阶段性完成** | 已完成选定核心流程复跑、主要结果核验及 E2/E6 独立重实现；这不等于所有历史候选均已重跑，也不代表最终支撑 ZIP 或论文已放行。 |
+| H1/H2 支撑验证 | **阶段性完成** | 已完成选定核心流程复跑、主要结果核验及 E2/E6 独立重实现；支撑包已验收，全部历史候选复算和论文更新另行记录。 |
 
 **证据等级：** F = 已封存；E = 探索性实证；H = 待验证假设；P = 待完成。封存表示研究决策和版本被冻结，不代表物理真值已被独立确认。
 
@@ -24,25 +24,25 @@
 
 ## 数据与可复现环境
 
-官方更正版数据位于 \`data/raw/official/Data.zip\`，由 Git LFS 管理。SHA-256：
+官方更正版数据位于 `data/raw/official/Data.zip`，由 Git LFS 管理。SHA-256：
 
-\`\`\`text
+```text
 cb662ce5ea17c247d0733ec8a4245fec37abf82d823a0ddc08597b300d95a727
-\`\`\`
+```
 
 以下命令在仓库根目录运行。依赖锁文件针对 Windows / CPython 3.13 环境解析：
 
-\`\`\`powershell
+```powershell
 git lfs pull
 python -m pip install -r requirements.lock.txt
 python -m pip install --no-deps -e .
 python scripts/verify_data.py
 python -m pytest
-\`\`\`
+```
 
 如果只需运行已封存的主要专项，可使用：
 
-\`\`\`powershell
+```powershell
 python experiments/q1_spectral_reconstruction/run.py
 python scripts/verify_q1_outputs.py
 python experiments/q2_finalization/run.py
@@ -50,25 +50,25 @@ python experiments/q2_relationship_study/run.py
 python experiments/q2_lag_robustness/run.py
 python experiments/q2_stage_matched_lag/v1/run.py
 python experiments/q2_stage_matched_lag/v2/power_identifiability.py
-\`\`\`
+```
 
 Q2.3 V2 的 E1 供氧工况审计：
 
-\`\`\`powershell
+```powershell
 python experiments/q2_regime_delay_v2/e1.py
-\`\`\`
+```
 
 批量入口仅覆盖脚本显式注册的专项，不代表仓库内全部实验：
 
-\`\`\`powershell
+```powershell
 python scripts/run_all.py --help
 python scripts/run_all.py q2_optimized
 python scripts/run_all.py q3_spectral_gas_prediction
 python scripts/run_all.py
 python scripts/build_figures.py
-\`\`\`
+```
 
-批量复算写入各实验的 \`rerun/\` 目录；重绘图形写入 \`results/rebuilt_figures/\`，不会覆盖已冻结结果。未独立复核的探索性实验不会自动加入默认批量运行。各专项的完整输入、参数、输出和限制，以对应实验 README 与报告为准。
+批量复算写入各实验的 `rerun/` 目录；重绘图形写入 `results/rebuilt_figures/`，不会覆盖已冻结结果。未独立复核的探索性实验不会自动加入默认批量运行。各专项的完整输入、参数、输出和限制，以对应实验 README 与报告为准。
 
 ## 研究导航
 
@@ -89,36 +89,27 @@ python scripts/build_figures.py
 
 ## 交付状态与使用边界
 
-当前 \`Submission/\` 是支撑材料交接区。按现行团队安排，本阶段只处理支撑材料；论文、AI 使用说明暂缓，承诺书需要队员自行签署。支撑材料核心流程虽已完成选定 H1/H2 复跑，E2/E6 也有独立重实现，但原始 E2/E6 完整 runner 未恢复，独立重实现不能冒充原始源码复现。
-
-**当前仍不得标记为“最终可上传”：**
-
-- 现有论文 PDF、阅读版和 LaTeX 源稿基于较早研究快照，尚未按第五炉 H1/H2 决策完成全文更新。
-- 现有支撑 ZIP 是旧快照；需要从完整、经核验的支撑材料树重新构建，并检查文件清单、CRC、哈希和 200 MB 限制。
-- 离线隔离环境中的核心复跑已通过，但正常上游依赖安装、完整支撑包测试及最终 ZIP 验收仍是独立事项。
-- H2 候选轴是预先设定的敏感性情景，不是恢复出的真实采样时间戳；任何结果均须保留条件性表述。
-
-因此，**[Submission/RELEASE_CHECKLIST.md](Submission/RELEASE_CHECKLIST.md) 当前结论为 NOT READY FOR FINAL UPLOAD**。结构校验或 ZIP 构建成功，只能证明相应打包检查通过，不能替代科学复核、论文一致性审查或赛事系统最终确认。
+支撑材料包含 H1/H2 核心复跑、Q2.3 V2、E2/E6 独立重实现及 Q1/Q2.1 附图。H2 是条件敏感性情景。Q3 历史结果和选定集成模型的 H1/H2 复算分别索引。原论文的研究快照仍待更新。验收范围见[交付目录](Submission/README.md)和[放行清单](Submission/RELEASE_CHECKLIST.md)。
 
 ## 目录结构
 
 | 目录 | 职责 |
 | --- | --- |
-| \`configs/\` | 数据位置、模型参数、实验输入与复算配置 |
-| \`docs/\` | 赛题资料、官方规范、方法与验证协议 |
-| \`data/\` | 原始附件、提取数据、处理数据及审计 |
-| \`src/apmcm/\` | 数据读取和 Q1–Q3 核心代码 |
-| \`experiments/\` | 各专项的独立运行入口与说明 |
-| \`results/\` | 实验输出、冻结表格和图形 |
-| \`reports/\` | 工作报告、最终报告和论文材料占位目录 |
-| \`Submission/\` | 竞赛论文历史快照、支撑材料交接区与放行清单 |
-| \`archive/\` | 迁移前交付包、被替代实验及历史材料 |
-| \`scripts/\` | 数据校验、批量运行和图形构建脚本 |
-| \`tests/\` | 自动化测试 |
+| `configs/` | 数据位置、模型参数、实验输入与复算配置 |
+| `docs/` | 赛题资料、官方规范、方法与验证协议 |
+| `data/` | 原始附件、提取数据、处理数据及审计 |
+| `src/apmcm/` | 数据读取和 Q1–Q3 核心代码 |
+| `experiments/` | 各专项的独立运行入口与说明 |
+| `results/` | 实验输出、冻结表格和图形 |
+| `reports/` | 工作报告、最终报告和论文材料占位目录 |
+| `Submission/` | 竞赛论文历史快照、支撑材料交接区与放行清单 |
+| `archive/` | 迁移前交付包、被替代实验及历史材料 |
+| `scripts/` | 数据校验、批量运行和图形构建脚本 |
+| `tests/` | 自动化测试 |
 
 ## 研究与 Git 协作约定
 
-- \`main\` 是长期维护和集成分支；有明确隔离需求时再建立短期专项分支。
+- `main` 是长期维护和集成分支；有明确隔离需求时再建立短期专项分支。
 - 新实验必须记录数据版本、信息集、验证协议、运行入口、输出路径、证据等级和复跑状态。
 - 已封存结果不直接覆盖；模型或口径变更时建立新版本并说明原因。
 - 严格区分冻结结论、探索性结果、待验证假设和历史对照；同一批十炉上的多轮调参不能包装成独立验证。

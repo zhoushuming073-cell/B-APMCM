@@ -1,6 +1,6 @@
 # Results
 
-Only compact archived paper-snapshot results and QA summaries are included. Full raw observations and large raw-equivalent caches are excluded.
+Compact current and historical results, logs and QA summaries are included. Full raw observations and large raw-equivalent caches are excluded.
 
 - `Q1/`: reconstruction summaries, diagnostics, and peak/saturation audits.
 - `Q2/`: historical Q2.1, relationship, response-lag, robustness, and identifiability tables.
@@ -11,7 +11,7 @@ Only compact archived paper-snapshot results and QA summaries are included. Full
 
 ## Timebase status
 
-The Q2/Q3 numerical tables currently stored here reflect the earlier H0/H1 workflow. The 2026-11-29 closure makes H1/H2 the formal fifth-heat hypotheses and retains H0 only as historical evidence. **No H2 result set is currently included.** The compact Q3 integrated-validation tables are archived results, not a fresh H1/H2 run. Do not cite historical H0 figures as final paper results until the affected analyses are recomputed or their sensitivity bounds are explicitly reported.
+The historical Q2 and Q3 tables use H0/H1. The selected H1 and four conditional H2 core runs are indexed below. Under the fifth-heat decision, H0 remains historical. Q2.3 formal evidence uses V2.
 
 Large prediction-level records and local caches are intentionally omitted where the reproduction scripts can regenerate them from the official archive. Their absence should be stated; compact summaries are not a substitute for the executable workflow.
 
@@ -21,7 +21,7 @@ Large prediction-level records and local caches are intentionally omitted where 
 
 ## Q2 expanded archive
 
-[Q2 index](../Mathematical_Models/Q2_Model_Archive.md) links the expanded historical tables, V2 final-check summaries and fifth-heat experiments. See [excluded large/point-level tables](Q2/ARCHIVE_EXCLUSIONS.md). Historical figures are in ../Figures/Q2_Historical/. No new H1/H2 result set.
+[Q2 index](../Mathematical_Models/Q2_Model_Archive.md) links the expanded historical tables, V2 final-check summaries and fifth-heat experiments. See [excluded large/point-level tables](Q2/ARCHIVE_EXCLUSIONS.md). Historical figures are in [Q2_Historical](../Figures/Q2_Historical/).
 
 ## H1/H2 executed validation results
 

@@ -125,6 +125,26 @@ def verify_zip(path):
     return manifest
 
 
+def verify_receipt(path, receipt):
+    manifest = verify_zip(path)
+    report = json.loads(receipt.read_text(encoding="utf-8"))
+    expected = {
+        "archive": path.name,
+        "source_commit": manifest["source_commit"],
+        "bytes": path.stat().st_size,
+        "sha256": digest(path.read_bytes()),
+        "source_files": len(manifest["files"]),
+        "zip_members": len(manifest["files"]) + 1,
+        "crc_and_manifest_verified": True,
+        "nested_archives_checked": True,
+        "scope": manifest["scope"],
+    }
+    for key, value in expected.items():
+        if report.get(key) != value:
+            raise ValueError(f"ZIP receipt mismatch: {key}")
+    return manifest
+
+
 def build(output, receipt):
     output = output.resolve()
     receipt = receipt.resolve()
@@ -147,22 +167,44 @@ def build(output, receipt):
     output.parent.mkdir(parents=True, exist_ok=True)
     receipt.parent.mkdir(parents=True, exist_ok=True)
     entries = []
+    committed = {}
+    if head != "standalone":
+        # Read Git blobs to avoid checkout-time line ending or export transformations.
+        top = subprocess.check_output(
+            ["git", "-C", str(ROOT), "rev-parse", "--show-toplevel"]
+        ).decode("utf-8").strip()
+        tree_path = ROOT.relative_to(Path(top)).as_posix()
+        queries = "".join(f"{head}:{tree_path}/{name}\n" for name in names)
+        response = subprocess.check_output(
+            ["git", "-C", str(ROOT), "cat-file", "--batch"], input=queries.encode("utf-8")
+        )
+        with io.BytesIO(response) as blobs:
+            for name in names:
+                header = blobs.readline().split()
+                if len(header) != 3 or header[1] != b"blob":
+                    raise ValueError(f"Invalid Git blob: {name}")
+                committed[name] = blobs.read(int(header[2]))
+                if blobs.read(1) != b"\n":
+                    raise ValueError(f"Incomplete Git blob: {name}")
     with tempfile.TemporaryDirectory(dir=output.parent) as tmp:
         candidate = Path(tmp) / output.name
-        with zipfile.ZipFile(candidate, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        with zipfile.ZipFile(candidate, "w") as z:
             for name in names:
                 safe_name(name)
                 f = ROOT / name
                 if f.is_symlink() or not f.is_file():
                     raise ValueError(f"Unexpected source file: {name}")
-                data = f.read_bytes()
+                data = committed[name] if head != "standalone" else f.read_bytes()
                 inspect(name, data)
                 entries.append(dict(path=name, bytes=len(data), sha256=digest(data)))
-                z.writestr("Supporting_Materials/" + name, data)
+                member = zipfile.ZipInfo("Supporting_Materials/" + name)
+                z.writestr(member, data, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
             manifest = dict(schema=1, source_commit=head, scope="supporting materials only",
                             files=entries, paper_and_ai_deferred=True,
                             note="H2 axes conditional; Q2.3 V2 only, V1 note; shared historical evidence retained; E2/E6 reimplemented")
-            z.writestr(MANIFEST, json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
+            z.writestr(zipfile.ZipInfo(MANIFEST),
+                       json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+                       compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
         verify_zip(candidate)
         candidate.replace(output)
     report = dict(source_commit=head, archive=output.name, bytes=output.stat().st_size,
@@ -177,11 +219,15 @@ def build(output, receipt):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT.parent / "Bapmcm26314736fj.zip")
-    parser.add_argument("--receipt", type=Path, default=ROOT.parent / "SUPPORT_PACKAGE_RECEIPT.json")
+    parser.add_argument("--receipt", type=Path, help="Receipt to write, or to check with --verify-only")
     parser.add_argument("--verify-only", type=Path)
     args = parser.parse_args()
     if args.verify_only:
-        m = verify_zip(args.verify_only)
+        if args.receipt:
+            m = verify_receipt(args.verify_only, args.receipt)
+            print(f"Receipt and SHA-256 verified: {args.receipt}")
+        else:
+            m = verify_zip(args.verify_only)
         print(f"Verified {len(m['files'])} files from {m['source_commit']}")
     else:
-        build(args.output, args.receipt)
+        build(args.output, args.receipt or ROOT.parent / "SUPPORT_PACKAGE_RECEIPT.json")

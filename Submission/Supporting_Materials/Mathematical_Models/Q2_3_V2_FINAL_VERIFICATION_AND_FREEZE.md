@@ -38,7 +38,7 @@ E1输入 profiles.csv SHA256 73920168fbf378fcbea363e64f6de56c0daf0d68a32e6e489f2
 3. Q3的预测提前量在训练炉内独立选取并明确评分域，不能直接移植Q2未识别的秒数。第五炉H1仍仅敏感性；原始单位争议未解决。无新独立时间锚点或真实工艺信息，不继续搜参；后续仅论文整合、代码与数据归档维护。解封须团队重新决策。
 4. 本轮完整复现包 Q2_Final_Delay_Verification.zip（SHA256 bba471b1fcaec109f15b492fb69f9fdb232bc4fb91fc95eabb84d7bfa07e04a0），含run.py、stage.py、逐窗/逐炉/模拟CSV及日志；最终收尾已归档两张原始紧凑表：[工况对照](../Results/Q2/regime_delay_v2/final_check/stage_summary.csv)、[已知时滞恢复](../Results/Q2/regime_delay_v2/final_check/simulation_summary.csv)；完整重复记录仍在交付包。各配置同一批十炉反复研究，无独立新炉确认。
 
-历史：[V1 historical note](Q2_3_V1_Historical_Note.md) · [E1](../working/Q2_3_REGIME_DELAY_V2_E1_REPORT.md) · [E2](../working/Q2_3_REGIME_DELAY_V2_E2_REPORT.md) · [E3–E5](../working/Q2_3_REGIME_DELAY_V2_E345_REPORT.md) · [E6](../working/Q2_3_JOINT_TRANSPORT_REVIEW.md)。
+历史：[V1 historical note](Q2_3_V1_Historical_Note.md) · [E1](Q2_Archive/working/Q2_3_REGIME_DELAY_V2_E1_REPORT.md) · [E2](Q2_Archive/working/Q2_3_REGIME_DELAY_V2_E2_REPORT.md) · [E3–E5](Q2_Archive/working/Q2_3_REGIME_DELAY_V2_E345_REPORT.md) · [E6](Q2_Archive/working/Q2_3_JOINT_TRANSPORT_REVIEW.md)。
 
 
 **交付更新：** [V2 最终交付索引](Q2_3_Final_Delivery.md) 统一最新 H1/H2 复跑及 E2/E6 独立重实现证据。原始结果保留；现行第五炉 H1/H2 口径优先于本文旧 H1 敏感性描述。

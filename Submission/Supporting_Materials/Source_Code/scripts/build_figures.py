@@ -11,7 +11,6 @@ from matplotlib.cm import ScalarMappable
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "Figures" / "paper"
-OUT.mkdir(parents=True, exist_ok=True)
 RESULTS = ROOT / "Results"
 COLORS = ["#176b85", "#b44a24"]
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9,
@@ -20,8 +19,9 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9,
                      "axes.titlelocation": "left", "axes.titleweight": "bold"})
 
 def save(fig, name):
+    OUT.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUT / (name + ".pdf"), bbox_inches="tight", pad_inches=.14,
-                metadata={"Creator": "Matplotlib", "Author": ""})
+                metadata={"Creator": "Matplotlib", "Author": "", "CreationDate": None})
     plt.close(fig)
 
 def surfaces():
@@ -154,7 +154,12 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--curves",type=Path)
     parser.add_argument("--v2-lags-only", action="store_true", help="Build only the V2 lag figure")
-    args=parser.parse_args()
+    parser.add_argument("--output-dir", type=Path)
+    args = parser.parse_args()
+    if args.output_dir is not None:
+        OUT = args.output_dir
+    elif args.v2_lags_only:
+        OUT = ROOT / "Figures" / "Q2_3_V2"
     if args.v2_lags_only:
         lags()
         raise SystemExit(0)

@@ -43,7 +43,12 @@ Q2_V2_REQUIRED = [
     "Source_Code/experiments/q2_regime_delay_v2/h2_sensitivity.py",
     "Source_Code/experiments/q2_regime_delay_v2/e2_reimplemented.py",
     "Source_Code/experiments/q2_regime_delay_v2/e6_reimplemented.py",
+    "Figures/Q2_3_V2/lag_identification_v2.pdf",
     "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/final_check/summary.csv",
+    "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/final_check/simulation_summary.csv",
+    "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/final_check/stage_summary.csv",
+    "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/protocol.json",
+    "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/common650.csv",
     "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/direct_stage.csv",
     "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/long_window.csv",
     "Results/E2_E6_Reimplementation/E2/historical_event_comparison.csv",
@@ -64,7 +69,8 @@ V1_STANDALONE_DIRS = [
     "Source_Code/experiments/q2_lag_round2",
     "Source_Code/experiments/q2_stage_matched_lag",
     "Source_Code/experiments/q2_final_validation",
-    "Figures/Q2_Historical/delay_identification"
+    "Figures/Q2_Historical/delay_identification",
+    "Figures/paper/lag_identification.pdf"
 ]
 
 
@@ -110,12 +116,14 @@ def main():
     if not (ROOT.parent / "RELEASE_CHECKLIST.md").is_file():
         print("Standalone package: external competition release checklist is not bundled.")
 
-    print(f"Supporting-material structure passed; inspected {checked} packaged files.")
     for name in ["Source_Code/experiments/delivery_validation_h1_h2/run_validation.py",
                  "Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md",
                  "Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md",
-                 "Results/E2_E6_Reimplementation/isolated_core_comparison.csv"]:
+                 "Results/E2_E6_Reimplementation/isolated_core_comparison.csv",
+                 "Figures/appendix/H1_H2_update_2026-11-29/q1_anomaly_saturation_summary.pdf",
+                 "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_all_heats.pdf"]:
         require((ROOT / name).is_file(), f"Missing current H1/H2 evidence: {name}")
+    print(f"Supporting-material structure passed; inspected {checked} packaged files.")
     print("Historical H0/H1 source and current H1/H2 replay evidence are present.")
     print("This check does not rerun models or certify H1/H2 scientific release readiness.")
     print(f"See: {ROOT.parent / 'RELEASE_CHECKLIST.md'}")

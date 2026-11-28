@@ -8,6 +8,7 @@ Nine undisputed heats, positive Pearson main setting (180 s window, 60 s detrend
 H1, H2 random 711/740/763 s and short-cluster 740 s: direct-stage paired low-minus-high CO −5.5/+3/−5.5/−1/−5.5 s, CO2 −15/−15/−17/−16/−15 s. None of the five primary long-window comparisons exhibits a nonincreasing low/mid/high pattern in either gas. No robust decreasing flow–lag relation or unique physical delay is identified; the conditional mechanism is not falsified. Historical 14/48/24/72 s are not physical truth; Q3 leads selected independently in training folds.
 
 ## Formal materials
+- [V2 lag figure and source tables](../Figures/Q2_3_V2/README.md)
 - [V2 final freeze](Q2_3_V2_FINAL_VERIFICATION_AND_FREEZE.md)
 - [Actual V2 replay and primary H1/H2 sensitivity](H1_H2_Delivery_Replay_and_Q2_3_V2.md)
 - [E2/E6 independent reimplementations and isolated validation](E2_E6_Reimplementation_and_Isolated_Validation.md)
@@ -17,4 +18,4 @@ H1, H2 random 711/740/763 s and short-cluster 740 s: direct-stage paired low-min
 - [E2/E6 new evidence](../Results/E2_E6_Reimplementation/)
 - [Physical mechanism and references](Q2_3_Mechanism_Literature.md)
 
-Available E1/E345/final-check/stage scripts replayed. E2/E6 original full runners remain absent; tested independent reimplementations are not original code. H2 axes are conditional, not recovered timestamps; the entire historical grid was not rerun on each H2 axis. Selected core replay and isolated offline installation completed. Final manuscript/figures, package checks and ZIP reconciliation remain separate. No further model search.
+Available E1/E345/final-check/stage scripts replayed. E2/E6 original full runners remain absent; tested independent reimplementations are not original code. H2 axes are conditional, not recovered timestamps; the entire historical grid was not rerun on each H2 axis. Selected core replay and isolated offline installation completed. Package verification is described in the [handoff](../SUPPORT_HANDOFF.md). The manuscript is pending.

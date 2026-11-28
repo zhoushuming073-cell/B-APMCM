@@ -23,7 +23,7 @@ The integrated Q3 source is present under `experiments/q3_integrated_validation/
 
 The source README and `ARCHIVE_NOTE.md` describe the archived experiment and its reproduction commands. Large raw-derived caches, full prediction records and run directories are not committed; they can be regenerated from the official `Data.zip`.
 
-**Important limitation:** the integrated runner currently exposes H0/H1 only. The 2026-11-29 fifth-heat closure makes H1/H2 the formal analysis hypotheses and retains H0 only as historical evidence. No H2 integrated runner or H2 result set is included here. The current Q3 source therefore establishes the archived H0/H1 workflow, not the final H1/H2 submission model.
+**Integrated runners:** The seven original scripts implement the historical H0/H1 workflow. The separate [core replay](experiments/delivery_validation_h1_h2/README.md) adds the integrated-model adapter for the four conditional H2 axes and has been executed. Historical candidates outside that replay remain separate.
 
 The global `requirements.lock.txt` is a Windows-resolved environment; the archived integrated Q3 run records a Linux/fork environment with different NumPy, pandas, SciPy and scikit-learn versions. See `Supporting_Materials/README.md` before claiming exact numerical reproduction.
 
@@ -37,7 +37,7 @@ The global `requirements.lock.txt` is a Windows-resolved environment; the archiv
 
 ## H1/H2 validation replay
 
-[delivery_validation_h1_h2](experiments/delivery_validation_h1_h2/) preserves executed source, adds a portable replay driver (syntax/CLI checked only), and includes the independently executed score/clock audit. The H2 adapter is conditional and limited to the integrated Q3 model. Original historical runners remain unchanged.
+[delivery_validation_h1_h2](experiments/delivery_validation_h1_h2/) preserves executed source, includes the portable replay driver executed from an empty workspace, and includes the independently executed score/clock audit. The H2 adapter is conditional and limited to the integrated Q3 model. Original historical runners remain unchanged.
 
 
 Q2.3 uses only [V2 source](experiments/q2_regime_delay_v2/); standalone V1 experiment sources are not delivered. See [formal scope](../Mathematical_Models/Q2_3_Final_Delivery.md).

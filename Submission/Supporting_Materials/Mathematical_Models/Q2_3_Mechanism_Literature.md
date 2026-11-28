@@ -8,7 +8,7 @@
 
 ## 1. 题意与解释原则
 
-[官方题目](../../docs/competition/problem_statement/problem_source.txt)提出较高氧枪流量对应较短烟气时滞，并要求计算不同流量下的时滞。英文原文未规定线性函数。将单调递减关系视为题设方向性工艺预期，不把它当成在任意实际工况下必然成立的边际统计规律。
+[官方题目](https://github.com/zhoushuming073-cell/B-APMCM/blob/0f5e0307f21e11957c880766659f8a068773dc03/docs/competition/problem_statement/problem_source.txt)提出较高氧枪流量对应较短烟气时滞，并要求计算不同流量下的时滞。英文原文未规定线性函数。将单调递减关系视为题设方向性工艺预期，不把它当成在任意实际工况下必然成立的边际统计规律。
 
 应区分：
 - 物理输运时间：烟气从生成位置到检测位置的传播时间；
