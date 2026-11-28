@@ -1,6 +1,6 @@
 # Results
 
-Only compact paper-aligned results and QA summaries are included. Full raw observations and large raw-equivalent caches are excluded.
+Only compact archived paper-snapshot results and QA summaries are included. Full raw observations and large raw-equivalent caches are excluded.
 
 - `Q1/`: frozen reconstruction summaries, diagnostics, and peak/saturation audits.
 - `Q2/`: frozen Q2.1, relationship, response-lag, robustness, and identifiability tables.
@@ -10,3 +10,5 @@ Only compact paper-aligned results and QA summaries are included. Full raw obser
 - `Q3/physical_chemistry_v2/`: measurement-semantics and tail-composition audit.
 
 Q3 integrated outputs are archived evidence, not an independently rerun result in this packaging operation.
+
+The historical H0/H1 tables preserve their original provenance. The latest H1/H2 fifth-heat decision and Q2.3 V2 closure require reconciliation before these tables are used as final paper evidence. No new numerical experiment is implied by this documentation update.
