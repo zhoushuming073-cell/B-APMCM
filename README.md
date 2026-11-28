@@ -9,7 +9,7 @@
 - **第一问：已封存。** 十炉全量复算，保守异常修复、饱和情景和双线性连续重构已冻结；模板值不是真实峰顶。
 - **第二问 2.1：数值曲线已封存，绝对流量/排放解释待核实。** 非负积分 B 样条估计供氧通道，k2/PCHIP 重构烟气通道；51 个异常候选仅标记，原始数据不修改。Q3 V2 的条件氧平衡审计发现，若 CO/CO₂按同基准 m³/s 解释，COx 氧当量为累计氧枪供氧的 2.93–6.53 倍；单位冲突未解决前，累计 CO/CO₂只能称为通道积分，不能宣称绝对排放量。
 - **第二问非时滞关系研究：维持封存（2026-11-28）。** 累计耗氧—烟气通道、通道积分与阶段边际关系保留原结果及单位限制；历史时滞四轮及最终验证保留，见[原最终报告](reports/final/Q2_2_FINAL_RELATIONSHIP_STUDY.md)。
-- **第二问 Q2.3 时滞 V2：重新开放（待实验）。** 按供氧工况和输入事件重新定义有效响应时滞，统一估计、验证识别能力并比较非递增先验。14 s 为历史表观峰位，48 s 为待验证候选。[V2 解封决定与实验协议](reports/working/Q2_3_REGIME_DELAY_V2_PLAN.md)。
+- **第二问 Q2.3 时滞 V2：E1 已执行，E2 待实验。** E1 仅基于供氧信号识别工况与输入事件；九个非争议炉的首段流量跨炉中位数为 2.412 m³/s，首段终点中位数为 72 s，最长分段流量中位数为 4.840 m³/s。27 个候选变点中 21 个通过初步输入激励筛选。E1 不估计烟气响应时滞，也不证明流量—时滞方向性；14 s 仍为 V1 历史表观峰位，48 s 为待验证候选。[V2 协议](reports/working/Q2_3_REGIME_DELAY_V2_PLAN.md) · [E1 执行报告](reports/working/Q2_3_REGIME_DELAY_V2_E1_REPORT.md)。
 - **第三问：探索性。** 已完成光谱融合、曲线迁移、残差树、神经网络、梯度提升和物理过程实验；CO 梯度提升与 CO₂ 残差树为当前候选，非最终模型。光谱增量须按相同信息集及评分域审查。
 - **第三问阶段与单位审计。** 阶段专家 V1 在共同支持域下将 CO₂宏平均 R²由 0.134 提升至 0.569，CO 提升有限；但光谱尚未证明额外阶段识别能力，CO₂尾部反转仍未解决。新增物理化学审计 V2：同基准 m³/s 解释不通过条件氧平衡，十炉 COx 氧当量/氧枪累计供氧为 2.93–6.53 倍；尾段 CO₂通道上升、CO下降、COx通道和下降、表观 CO₂份额上升均为 10/10。由于通道单位未确认，撤回“总碳气体流量下降”的解释，不把通道和当作排放量。
 - **第五炉：未决。** 既有冻结结果保留 H0/H1 原口径；新 Q2/Q3 逆向恢复专项将 H0 退出主线，H1 为备选，H2 随机/不规则缺失待检验，真实时间轴与同步性未识别。
@@ -39,6 +39,14 @@ python experiments/q2_stage_matched_lag/v1/run.py
 python experiments/q2_stage_matched_lag/v2/power_identifiability.py
 ```
 
+Q2.3 V2 的 E1 供氧工况审计可单独复算（探索性，不估计烟气时滞）：
+
+```powershell
+python experiments/q2_regime_delay_v2/e1.py
+```
+
+默认读取 `data/interim/extracted/process.csv` 和 `results/q2/instantaneous_flow/v4/flow_summary.csv`，输出到 `results/q2/regime_delay_v2/e1/rerun/`，不覆盖冻结结果。方法与证据边界见 [E1 执行报告](reports/working/Q2_3_REGIME_DELAY_V2_E1_REPORT.md)。
+
 查看既有批量实验入口（仅覆盖脚本注册的专项，不含全部新增实验）：
 
 ```powershell
@@ -65,7 +73,7 @@ python experiments/q2_prewhitened_delay/run.py
 | 第一问：光谱重构 | [封存记录](reports/final/q1/第一问封存记录.md) · [复算入口](experiments/q1_spectral_reconstruction/README.md) | [十炉复算总账](results/q1/finalization/q1_full_reconstruction_summary.csv) · [窄峰遮挡指标](results/q1/tables/q1_peak_mask_fit_metrics.csv) |
 | 第二问 2.1：正式封存 | [封存报告](reports/final/Q2_1_FINAL_FREEZE.md) · [复算入口](experiments/q2_finalization/) | [冻结 QA](results/q2/final_freeze_2026-11-28/) · [重构验证](results/q2/validation_2026-11-28/) |
 | 第二问关系与历史时滞 V1：原结果保留 | [最终研究报告](reports/final/Q2_2_FINAL_RELATIONSHIP_STUDY.md) · [补充稳健性检验](reports/final/Q2_2_LAG_HYPOTHESIS_ROBUSTNESS.md) · [复算入口](experiments/q2_relationship_study/) | [关系结果](results/q2/relationship_study_final/) |
-| 第二问 Q2.3 工况条件时滞 V2：重新开放 | [V2 解封决定与实验协议](reports/working/Q2_3_REGIME_DELAY_V2_PLAN.md) | 待实验，不覆盖历史结果 |
+| 第二问 Q2.3 工况条件时滞 V2：E1 已执行，E2 待实验 | [V2 协议](reports/working/Q2_3_REGIME_DELAY_V2_PLAN.md) · [E1 执行报告](reports/working/Q2_3_REGIME_DELAY_V2_E1_REPORT.md) · [E1 复算脚本](experiments/q2_regime_delay_v2/e1.py) | [E1 探索性结果与证据边界](reports/working/Q2_3_REGIME_DELAY_V2_E1_REPORT.md)；尚无冻结时滞结论 |
 | 第二问高流量—短时滞假说检验 | [实验入口](experiments/q2_lag_robustness/) · [检验报告](reports/final/Q2_2_LAG_HYPOTHESIS_ROBUSTNESS.md) | [紧凑结果](results/q2/lag_hypothesis_robustness/) |
 | 第二问第三轮：同炉同耗氧进度匹配（封存后补充） | [实验入口](experiments/q2_stage_matched_lag/v1/) · [第三轮报告](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND3_ADDENDUM.md) | [紧凑结果与 QA](results/q2/stage_matched_lag_2026-11-28/) |
 | 第二问第四轮：流量—时滞可识别性与功效审计 | [实验入口](experiments/q2_stage_matched_lag/v2/) · [第四轮报告](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND4_POWER_AUDIT.md) | [匹配、回归、功效与 QA](results/q2/round4_identifiability_2026-11-28/) |
