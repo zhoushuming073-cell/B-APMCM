@@ -1,0 +1,12 @@
+__pycache__/
+raw/
+cache/
+cache_h1/
+baseline_cache/
+integrated_90/
+integrated_180/
+integrated_90_H1/
+raw_90/
+preprocess_qa*.csv
+q2_lag_windows*.csv
+independent_qa.csv
