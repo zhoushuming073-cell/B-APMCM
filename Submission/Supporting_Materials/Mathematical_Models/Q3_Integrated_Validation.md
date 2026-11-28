@@ -1,3 +1,5 @@
+> **Supersession notice (2026-11-29):** This report documents the archived H0/H1 integrated run. H0 is now historical only; H1/H2 are the formal fifth-heat hypotheses. The included runner supports H0/H1 but does not implement H2, and the reported scores have not been recomputed under H1/H2. Treat all numerical scores below as historical validation evidence, not as the current final-paper Q3 result.
+
 # Integrated Q1-Q2-Q3 causal validation (2026-11-28)
 
 ## Scope
