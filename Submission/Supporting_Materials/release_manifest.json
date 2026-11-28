@@ -1,0 +1,1979 @@
+{
+  "files": [
+    {
+      "bytes": 350,
+      "evidence": "review candidate",
+      "path": ".gitignore",
+      "question": "shared",
+      "sha256": "1556365059d69a7072a275273ac60521f912cef1e3a10b4f124381a91f41f14a",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "review navigation or runtime"
+    },
+    {
+      "bytes": 1071,
+      "evidence": "review candidate",
+      "path": "DATA_ACCESS.md",
+      "question": "shared",
+      "sha256": "82cf594aa00cb1510b773a284b1144a133aff54bf05f15d7eaf7e565714f7acc",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "review navigation or runtime"
+    },
+    {
+      "bytes": 1934,
+      "evidence": "review candidate",
+      "path": "Environment/README.md",
+      "question": "shared",
+      "sha256": "309d0a0abd2cf9b829b2e827f5b352484eff3045a216edce266ee2713040daf7",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "review navigation or runtime"
+    },
+    {
+      "bytes": 296291,
+      "evidence": "review candidate",
+      "path": "FINAL_RESULTS_REGISTER.csv",
+      "question": "shared",
+      "sha256": "d92a2ed03186a1fcd79010e68d5f0c90e9e019d2c96143e5381b30fd9f09bbf8",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "review navigation or runtime"
+    },
+    {
+      "bytes": 5415,
+      "evidence": "review candidate",
+      "path": "Figures/FIGURE_MANIFEST.csv",
+      "question": "shared",
+      "sha256": "ce8b2e5de67bed9329ad91ff86bc42448448169e548282b08430a8eba6a0f8d0",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 690,
+      "evidence": "review candidate",
+      "path": "Figures/Q2_3_V2/README.md",
+      "question": "Q2.3",
+      "sha256": "079add0917dce4a74c27ba714583f6712813e0e00e3c72e88067eb705a3886e6",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 29293,
+      "evidence": "review candidate",
+      "path": "Figures/Q2_3_V2/lag_identification_v2.pdf",
+      "question": "Q2.3",
+      "sha256": "c2059de71640ff4fe20989a0be51e082a877a8d80b72cbb50f1370c89806a328",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 676,
+      "evidence": "review candidate",
+      "path": "Figures/README.md",
+      "question": "shared",
+      "sha256": "36ce4fe3b8e6aa010c6480fb0311ff732e04cc7c1f40f48a80bca90c31864f41",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 1868,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/README.md",
+      "question": "shared",
+      "sha256": "c7f3159d5a481230fd9f3d8e8f5da35034797f12299f77332d6ef3a83fcedc44",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 11373,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/build_q1_q2_1_figures.py",
+      "question": "Q1",
+      "sha256": "c3df4d0524db163e8853c32cc3d1e17dfa52fc81abe472cb800ed6cc398f3d4c",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 1714,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/figure_manifest.md",
+      "question": "shared",
+      "sha256": "16bd92cb2c15a9de86703f8e9c174f1d3fe9b1485310b754274f663fa6c246d1",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 28237,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q1_anomaly_saturation_summary.pdf",
+      "question": "Q1",
+      "sha256": "554888fb7457ee0b889fa6a453009adcd88fd7ce9d5e6a7174fa89fe9e68adfc",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 122210,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q1_anomaly_saturation_summary.svg",
+      "question": "Q1",
+      "sha256": "5828c77e2c252e1101a4a531f20eea5957b946ac1db5d951dba87ec00784c9e2",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 423,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q1_audit_counts.csv",
+      "question": "Q1",
+      "sha256": "955dc770810dec3e68f0947673bd0444181ee12f4030f2a96a68c68dd3b38577",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 158839,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6B03205.svg",
+      "question": "Q2.1",
+      "sha256": "e73e1551342e5eeb6a35cc0d3fe5467055369108b983b9ed44adeb54e9c5f3ef",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 159289,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6B03206.svg",
+      "question": "Q2.1",
+      "sha256": "740b496748a00b7306758c1b9d93e886b9af72d737f2a01005cb9807f52c424e",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 163353,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6B03270.svg",
+      "question": "Q2.1",
+      "sha256": "a089b60a93bdf18b840a240f45df60c952a52644b480d92217a4dc0153b89492",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 163782,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6B03271.svg",
+      "question": "Q2.1",
+      "sha256": "383441c56aac77fce46b70acc0822bd4c6ea2b312879ed669fd6aa20f9b18452",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 172533,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6C02057_H1.svg",
+      "question": "Q2.1",
+      "sha256": "ef9227d97d37cc50c467c1481a73523d9464ed3ffbf98af04e5af40f1607e5c7",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 168842,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6C02057_H2.svg",
+      "question": "Q2.1",
+      "sha256": "395f07de551bdfe9317f086b7f1c575cdae6f6bc95129e68312637c0820b22dd",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 162365,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6C02058.svg",
+      "question": "Q2.1",
+      "sha256": "ebba66778da3c9a671a2fa69b7dda7e290fe99300f4106dc004b858b408bb0a2",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 160323,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6C02059.svg",
+      "question": "Q2.1",
+      "sha256": "8f094bd14609b31a35b8351916be7f1d8075b7189f48bbb0c365bcb3e9d51db4",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 160633,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6C02060.svg",
+      "question": "Q2.1",
+      "sha256": "6ec781dea2fd4f92d1e6b26a01d6cfae45d48271a0cf78353fe64c62458d784c",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 158538,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6C02107.svg",
+      "question": "Q2.1",
+      "sha256": "b17624b7f1946f79b816e0ae5ee877963b61c9ad4e864c01f8f2f131f8bbfac5",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 158615,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6C02108.svg",
+      "question": "Q2.1",
+      "sha256": "868af389b09ca0ea7783fa2048a0798ae96ebe74f82a446b12f7ef7611f1e671",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 251140,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_all_heats.pdf",
+      "question": "Q2.1",
+      "sha256": "b149dd17f43c312514017eef4423271e12b868bb0d4098fe4f4708884a6e3789",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 951,
+      "evidence": "review candidate",
+      "path": "Figures/appendix/README.md",
+      "question": "shared",
+      "sha256": "b8f8f3168d4798df14e68165c2c8059813e2423a661a86e5372c17bc39c59c85",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 1785,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/README.md",
+      "question": "shared",
+      "sha256": "af478c9bc0bfa3787ff146186024da45108e667ea31ee4a5c6602b2608b52250",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 7539,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/figure_manifest.md",
+      "question": "shared",
+      "sha256": "3a17e645363e6f346fe5014f46fedc69cac2288d87d33445857ae3373a4af481",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 3493,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/legacy_figure_audit.md",
+      "question": "shared",
+      "sha256": "0da183fcd3f3df83a17a29675e71b4f374790d86b8a68cdb120d3b2cc45c150a",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 29796,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q2_2_oxygen_dose_response.pdf",
+      "question": "Q2.2",
+      "sha256": "6d2660e5012490c82569ae7d15710eab82555064f8a8f4ccbf0708ca34b0f40c",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 179256,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q2_2_oxygen_dose_response.png",
+      "question": "Q2.2",
+      "sha256": "5ac1a9dc7583b00e7505dabc56d7772dd8b134fda8b7296284340cb5e025eaab",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 25061,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q2_2_oxygen_dose_response.svg",
+      "question": "Q2.2",
+      "sha256": "fa23e2f6ab2a22d142e4404de75b794ae389454c3681af3e79c462f455f97ced",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 30445,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q2_2_stage_integral_per_oxygen.pdf",
+      "question": "Q2.2",
+      "sha256": "ab702ca6a0777e76e7032bb56a738b47bec3cba4673c70de8ac90f3c7ae5ca53",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 192047,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q2_2_stage_integral_per_oxygen.png",
+      "question": "Q2.2",
+      "sha256": "4ab15ff3c805fa61dec3514316f4ec4c849b886b16f61947501f16a1ce66cfc8",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 27114,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q2_2_stage_integral_per_oxygen.svg",
+      "question": "Q2.2",
+      "sha256": "294c580e0229a79de1f66997833205909fc28e36c637844bb81cbb13a7a07828",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 35944,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q2_3_v2_lag_sensitivity.pdf",
+      "question": "Q2.3",
+      "sha256": "6203fe05f18b6c67a5bd77bf7055b155779beda429098d086576dfe7d65f448d",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 388718,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q2_3_v2_lag_sensitivity.png",
+      "question": "Q2.3",
+      "sha256": "8884dfd0cfb777e1c33bed61c2db110b841d508774e9832172a2e559eb22cd39",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 65632,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q2_3_v2_lag_sensitivity.svg",
+      "question": "Q2.3",
+      "sha256": "9964dbd5b7cc3eb4bd969e40039b11d88eb876018d4e1a00f8b41ba2d560f6c7",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 29546,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q3_component_comparison.pdf",
+      "question": "Q3",
+      "sha256": "f4418c9b95e90632fc384817d6665df0108a4f44f7727ccc3760777df904074f",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 145908,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q3_component_comparison.png",
+      "question": "Q3",
+      "sha256": "3deeaf91eabbe48e6b7e2a7fea2d5b6d8246f7d472dee2848fca904183c9036d",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 28381,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q3_component_comparison.svg",
+      "question": "Q3",
+      "sha256": "57f64dadd749e7db02a01557fcb95290678f7e9e8280269fe6a148039701614e",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 34628,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q3_feedback_sensitivity.pdf",
+      "question": "Q3",
+      "sha256": "0fff2d49a33cfadbfbd9f38833930b7437016b2278c641c3a1154cc63a32e38e",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 346368,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q3_feedback_sensitivity.png",
+      "question": "Q3",
+      "sha256": "49dd162df7226cb98d872e9528119aa8b007351485b06cfeacdde651af625ddb",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 47553,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q3_feedback_sensitivity.svg",
+      "question": "Q3",
+      "sha256": "f65bd165893d60e420fb5faf4bc8857941379c7facb2c72d79aeeb5166df1b63",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 30888,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q3_heldout_performance.pdf",
+      "question": "Q3",
+      "sha256": "87763b25a40780e7a2c6f6fcb1bce540a41b284aceb5311a17286ef90356c39f",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 203698,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q3_heldout_performance.png",
+      "question": "Q3",
+      "sha256": "26f109d429d96c13d6e2aab38c5a2210451b257a16dc07c1532d9e1c40cbdcab",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 40590,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q3_heldout_performance.svg",
+      "question": "Q3",
+      "sha256": "fd925bad40ac430937b0351d7eead002c25e94503f500b80bb6d7d79883dc8f4",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 32918,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q3_model_framework.pdf",
+      "question": "Q3",
+      "sha256": "5ded7a8787b4874b7b4657b7cfcc51a520c01797ff22b0ff71d870428283c37c",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 447173,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q3_model_framework.png",
+      "question": "Q3",
+      "sha256": "be3084bd13073af6fa9aee50541387495c19f6ee9e541ddfae7992f9b9c1e119",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 20709,
+      "evidence": "review candidate",
+      "path": "Figures/paper/H1_H2_update_2026-11-29/q3_model_framework.svg",
+      "question": "Q3",
+      "sha256": "e9f3c0258f340094e30bff03089c72f399707ff9d63a06014b954b1464a69461",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "figure or generation metadata"
+    },
+    {
+      "bytes": 5030,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md",
+      "question": "shared",
+      "sha256": "06e0e06a40f7760f3ba859d23400f844ff2e335af57a40807d82407ba3dc009e",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 4022,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/FIFTH_HEAT_TIMEBASE_CLOSURE.md",
+      "question": "shared",
+      "sha256": "7a5b08b4a13d3f9c3cbb66be70adc3ab4b4b7c26d4c69411819485dfcd242ead",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 8922,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/FINAL_MODEL_REGISTER.md",
+      "question": "shared",
+      "sha256": "4e44cb84b62471541057cc921baead147414b87a5ea86d0f7ffff23bc58825ca",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 5283,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md",
+      "question": "Q2.3",
+      "sha256": "5b5619427153c017836bd458a88040f4dbe6378ad35b33088e99125175f48105",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 5491,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/H1_H2_Delivery_Validation.md",
+      "question": "shared",
+      "sha256": "58d4a10ad3c73795f14736ad3dc8f38c8c37501091b36d91f3cf7ef8b0bcb18e",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 6723,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/Q1_Spectral_Reconstruction.md",
+      "question": "Q1",
+      "sha256": "98cf2ec3f891866726ca449855d289ad28fde1ac6c44956204ab40264bb6c8f7",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 5021,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/Q2_1_Gas_Curve_Reconstruction.md",
+      "question": "Q2.1",
+      "sha256": "d1b78bf4000561429fa345d223067e9c9f32b158f5c4cfc5a8d33e0c230f2fe1",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 10863,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/Q2_2_Oxygen_Dose_Relationships.md",
+      "question": "Q2.2",
+      "sha256": "9ef49dfab05395e01f514573e28d7c6bf69c6585b8af77ff7d526938c29f95ea",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 2464,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/Q2_3_Final_Delivery.md",
+      "question": "Q2.3",
+      "sha256": "3e769f4afd398cdcd728df859d5822c2447554912d064c5399d5e8c2aab7a106",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 8930,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/Q2_3_Mechanism_Literature.md",
+      "question": "Q2.3",
+      "sha256": "7ad14dbdbf62fe9d3f4a6212f12db4a41e413772d1da32731b77f3e890f1c0d8",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 2071,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/Q2_3_V1_Historical_Note.md",
+      "question": "Q2.3",
+      "sha256": "cff5988a7d4ba20e542c6848996008f90a10c7831d0e75852fce767d7aebdd67",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 6962,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/Q2_3_V2_FINAL_VERIFICATION_AND_FREEZE.md",
+      "question": "Q2.3",
+      "sha256": "a9834495b06a22eed3ad64d451a300cf6db8c4dbe4e4d7a3afb1ffb17a28fb0f",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 7566,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/Q3_Integrated_Validation.md",
+      "question": "Q3",
+      "sha256": "e7c85b5a2630fa346f4a1e146aa781d63975d85398343e784efc7ea11799711f",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 11463,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/Q3_Physical_Chemistry_Audit_V2.md",
+      "question": "Q3",
+      "sha256": "0cddc429f21db03009ec24dce28fd3ac124cc4fa2655b85753677d1181377a85",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 5081,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/README.md",
+      "question": "shared",
+      "sha256": "836799030b0c9d23c09742948e9b0597163a236928420fa735c9568f5d4658e2",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 2285,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/SYMBOLS_AND_UNITS.md",
+      "question": "shared",
+      "sha256": "3aecc8d044550cf6581f03aa36322d61c8db8f5a2efeac78bebdfdc0d152dba0",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 2023,
+      "evidence": "review candidate",
+      "path": "Mathematical_Models/q2_3_mechanism_references.bib",
+      "question": "Q2.3",
+      "sha256": "060c6e1a116057513bf0a03155af0f6aae211dfa266453faa6b22d8b4e87e424",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "model or method evidence"
+    },
+    {
+      "bytes": 722,
+      "evidence": "review candidate",
+      "path": "Processed_Data/README.md",
+      "question": "shared",
+      "sha256": "b7a7ca1e0a024196e83540433c7587f1e978bf407fd5986341cc16d7554290ed",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "data provenance"
+    },
+    {
+      "bytes": 1342,
+      "evidence": "review candidate",
+      "path": "Processed_Data/metadata/audit.csv",
+      "question": "shared",
+      "sha256": "bdfcc09aa1404ba174c61a495d302df94921a0af46d7b0b1a65de192f37e4eeb",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "data provenance"
+    },
+    {
+      "bytes": 1394,
+      "evidence": "review candidate",
+      "path": "Processed_Data/metadata/checksums.sha256",
+      "question": "shared",
+      "sha256": "137df9e850b28c1a8b5764b8958d6605472d77afd903c12ee7340b33b370bae9",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "data provenance"
+    },
+    {
+      "bytes": 3472,
+      "evidence": "review candidate",
+      "path": "Processed_Data/metadata/distributions.csv",
+      "question": "shared",
+      "sha256": "25fb49219f73090dff6bf075a3c3fdb380f82f35505be222b2072822fa9de571",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "data provenance"
+    },
+    {
+      "bytes": 1925,
+      "evidence": "review candidate",
+      "path": "Processed_Data/metadata/manifest.csv",
+      "question": "shared",
+      "sha256": "1fb458ba531e354ecdcac2db7d9a21246dd7405e3f6d35086f229b1d3facbb7f",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "data provenance"
+    },
+    {
+      "bytes": 6807,
+      "evidence": "review candidate",
+      "path": "Processed_Data/metadata/problem_source.txt",
+      "question": "shared",
+      "sha256": "f9df1fbcf02c596849ddf863edef8fee285beac10a498434f6c4079deee1f870",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "data provenance"
+    },
+    {
+      "bytes": 2021,
+      "evidence": "review candidate",
+      "path": "Processed_Data/metadata/q2_source_workbooks.csv",
+      "question": "Q2",
+      "sha256": "80e7bffe8ba947e9692f78c93b401a376fa5f24b75c05273b0864ed73ab0fabf",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "data provenance"
+    },
+    {
+      "bytes": 1267,
+      "evidence": "review candidate",
+      "path": "README.md",
+      "question": "shared",
+      "sha256": "c65c77af6072ef4691c1e0001bfacc5bc30ab1ceefe24e9d85aadef422bef39b",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "review navigation or runtime"
+    },
+    {
+      "bytes": 2368,
+      "evidence": "review candidate",
+      "path": "REPRODUCIBILITY.md",
+      "question": "shared",
+      "sha256": "fd8f3b6be763b07797c4a6d4d324781c756d338c1fa4d101b9465fa5b5f200fa",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "review navigation or runtime"
+    },
+    {
+      "bytes": 2018,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q1/q1_full_reconstruction_summary.csv",
+      "question": "Q1",
+      "sha256": "d715e5ed3938d73e5e01f5447d20921ad479e5832e44b634f6622ab63ba2e4a8",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 252,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q2/candidate_axis_protocol.csv",
+      "question": "Q2",
+      "sha256": "7dfc8c60759584fd6de030830cef4d908082b91b2d28f9fc4bbdfca49886bda6",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 5277,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q2/core_validation.csv",
+      "question": "Q2",
+      "sha256": "0c2d7b113422148c3c0032e81c337a219c89086af64d6a90730f5a61f185f2e4",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 1059,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q2/lag_primary_descriptive.csv",
+      "question": "Q2",
+      "sha256": "ea4fa036ae4e4de69810139b506883589b01e32e16fd28d24840bd55f11852a3",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 527,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q2/manifest.json",
+      "question": "Q2",
+      "sha256": "0a8ec8cf484d91d04d51bd437c262f4a9d9537546ad7418d9539fb2b80ff3c45",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 3037,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q2/relationships_summary.csv",
+      "question": "Q2",
+      "sha256": "021860091673e069e0513eabf7281d2f068289a550f222fa6fe974b11c5ecb50",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 562,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/h2_preprocess_qa.csv",
+      "question": "Q3",
+      "sha256": "fd6971743a817655ca198cb9b0cdec7010cc427aa98d5e34486f78e388d07864",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 609,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/independent_qa.csv",
+      "question": "Q3",
+      "sha256": "c6b28a463c0cafef335ab80809cc7849fa6ba322e600f6de2ad8b7010e956734",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 36675,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H1/fold_metrics.csv",
+      "question": "Q3",
+      "sha256": "598404231746d5919b0228414e6eb78fb5d45d9189a262cec29fd6fd618ed812",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 992,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H1/prediction_qa.csv",
+      "question": "Q3",
+      "sha256": "7a7f85a1cb28d354fa083eb85d3ed4d6146ab2892f11bf63c044b7fa0bc51bf8",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 2714,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H1/summary.csv",
+      "question": "Q3",
+      "sha256": "284b8a0752f14b802dd18a8bf46aad94fd9b4981d71ee6d8e8504648247ddc3c",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 36703,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_711/fold_metrics.csv",
+      "question": "Q3",
+      "sha256": "2af85ac1b8c03be070547f753e633a0f094e622379aae5ed9910fbaeb450480f",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 9110,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_711/lag_windows.csv",
+      "question": "Q3",
+      "sha256": "26bbb2a6bb7604b7c4f49a947d5d9db590ccefcfa530bb3c17f40ab30b7c9501",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 906,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_711/prediction_qa.csv",
+      "question": "Q3",
+      "sha256": "2df53c40bc31ad93645bce24ab83e2700ee25d5e413449ebdbecdb9f31438b11",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 2711,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_711/summary.csv",
+      "question": "Q3",
+      "sha256": "8b75d756fccb271874474c3d81cef8af4037be797cbb4b03740b8442b64ff63d",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 36644,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_740/fold_metrics.csv",
+      "question": "Q3",
+      "sha256": "bdf3fcd3915db72c13f9a86f7f5866fdec78fb0490429195c752e7b3e7032196",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 9275,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_740/lag_windows.csv",
+      "question": "Q3",
+      "sha256": "1b671878a03a654e63ef526d07a29f9b9b2a5a0f8a5e15c7c5a21f380854e70b",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 958,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_740/prediction_qa.csv",
+      "question": "Q3",
+      "sha256": "0ad45fdb6fadc2d79419e24cfb6f120f602660956b825cb101ace7bf6ffe8652",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 2709,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_740/summary.csv",
+      "question": "Q3",
+      "sha256": "9856b0de6865e1783b9ee878485020ff3afbdc4503d9cb616ceda09d4a522e69",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 36661,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_763/fold_metrics.csv",
+      "question": "Q3",
+      "sha256": "05dfc66c638c84b5e6dfec1dfd489e28ea4663e4229966cdafbfe7d3ac892a37",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 9282,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_763/lag_windows.csv",
+      "question": "Q3",
+      "sha256": "fcc6972de3e5a488186a17306036945f4a16b50471eaad20bfebaef59c94bfa6",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 941,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_763/prediction_qa.csv",
+      "question": "Q3",
+      "sha256": "0b5679dc15e9a52a46838b3038ce6ea43cee2f26ab7487ab313541b7da562429",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 2705,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_763/summary.csv",
+      "question": "Q3",
+      "sha256": "0389dcaee4ec790e718d67bb6969b96a59dd3b9925b745ddec8ac04e5afcb45f",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 36672,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_shortcluster_740/fold_metrics.csv",
+      "question": "Q3",
+      "sha256": "79001e9b82324b3d9d414acc9fcc738c08cc63da09a716af07000ca83f4cf95c",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 9281,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_shortcluster_740/lag_windows.csv",
+      "question": "Q3",
+      "sha256": "478b312d60df06ab473fd7a9d8f2dce0582e9fbabe28be90a0d796a0b0662064",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 981,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_shortcluster_740/prediction_qa.csv",
+      "question": "Q3",
+      "sha256": "56849e1aa719d3466ad60e7ef7da58c5d0e9eb03cdfcdaed588ac627a9ef2c43",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 2709,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_shortcluster_740/summary.csv",
+      "question": "Q3",
+      "sha256": "82893d9c3a9a5d2fa69318e390618589c13bccf4ad83a0a6643ec062cab542db",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 850,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/preprocess_qa.csv",
+      "question": "Q3",
+      "sha256": "fa38d9b27e6967ed8972a065bcb9e47ff99b09680f5c0526e04a755f9d60f5ea",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 106,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/preprocess_qa_h1.csv",
+      "question": "Q3",
+      "sha256": "1f8259d12dee650c76146b9b5205a7200a0c5d342e9551a5cb75a0a5149a2e5e",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 9279,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/Q3/q2_lag_windows_h1.csv",
+      "question": "Q3",
+      "sha256": "5b60e6dde43f8046c4febe12d1c8d193352dbb29449943ddc3abe7f8ff74e316",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 11779,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2/file_manifest.json",
+      "question": "shared",
+      "sha256": "572894fe1afb1e2fee5fa4773eb0a337662475dfb7351930a42dcce9f93fb86c",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 1882,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/e1/events.csv",
+      "question": "Q2.3",
+      "sha256": "08808055b5d259af024d68294549e1dc715917fcf9a9d7990db9a670196bbb48",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 756,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/e1/qa.csv",
+      "question": "Q2.3",
+      "sha256": "9ffb4e694772b767a13eca25839b8e094ff6346f3c36d0f6464ee7888d41abb5",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 20296,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/e1/regimes.csv",
+      "question": "Q2.3",
+      "sha256": "a5d033ce36ce898bd398e0c4e2ec756ca0a1fed836d3ea6bc620b6bb2ac31fe5",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 63121,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/e345/loho_folds.csv",
+      "question": "Q2.3",
+      "sha256": "259c8ca93aac2a42613b31fd4625c78a8173221a3a8c684e72069a65a001e03c",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 11079,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/e345/real_models.csv",
+      "question": "Q2.3",
+      "sha256": "e6627b85f0aaa6a0834fbae5b99cabbf93846e33a389bee11c5b316d15dc7378",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 4089,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/e345/simulation_summary.csv",
+      "question": "Q2.3",
+      "sha256": "dbee29aa1879d156c92d8875c4dc24a399423e45ca91421a9ac45e3a22b196e5",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 1324,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/final_check/simulation_summary.csv",
+      "question": "Q2.3",
+      "sha256": "ea59d74cc9ba83882243ffa6decd11a633f0639c2d2979544169998f5a19952b",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 2960,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/final_check/stage_pairs.csv",
+      "question": "Q2.3",
+      "sha256": "0e87894018c4f5bf7be9a117b0f0d5748981c1018a3b949278e6b20ecdf8e8ba",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 712,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/final_check/stage_summary.csv",
+      "question": "Q2.3",
+      "sha256": "f9e455d9bf0fedb2a2744dd85c083fa66104d05a2c34d66aa12fb365b29e9f6a",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 3910,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/final_check/summary.csv",
+      "question": "Q2.3",
+      "sha256": "2105f51b56d0b3389b122a7c778e953367811d725d79ea4c7b1671160b4672fb",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 226,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/axis_qa.csv",
+      "question": "Q2.3",
+      "sha256": "6616195a1944d957fcb1948c762f90afac3cd256eb8328f466caa7d98044cb9e",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 4474,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/common650.csv",
+      "question": "Q2.3",
+      "sha256": "082100f988011deaf9c2208142ec70af52507dbdab6d8c46ec7036874fa6021f",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 21921,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/common650_folds.csv",
+      "question": "Q2.3",
+      "sha256": "15691a8ed79a8dc1c89c9e76116a018d992c3fd2813a0ada75f8986246713cd5",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 766,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/direct_stage.csv",
+      "question": "Q2.3",
+      "sha256": "d48ea6abc90d59edcfe453114521c7887edac2c8ef324db9270cb0fd7ee6c9b0",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 2301,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/long_window.csv",
+      "question": "Q2.3",
+      "sha256": "658b72efc5ff0688d51fe995374831a76d6093dddfad4fe95806f1265d740f89",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 439,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/protocol.json",
+      "question": "Q2.3",
+      "sha256": "4cf55e72b80c7f455b65b3e7037022116bc22fa78142939f6ce6c3f5b4271a38",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 4461,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/clean_replay_comparison.csv",
+      "question": "shared",
+      "sha256": "a473011b2933d55e2b4b11b6852736f45831ae8f3df19c773f73cd36c3dfca29",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 609,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/independent_qa.csv",
+      "question": "shared",
+      "sha256": "c6b28a463c0cafef335ab80809cc7849fa6ba322e600f6de2ad8b7010e956734",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 2918,
+      "evidence": "review candidate",
+      "path": "Results/Delivery_Validation_H1_H2_Replay/manifest.json",
+      "question": "shared",
+      "sha256": "92278d63d1136c982e98024124d226d47a68ebea6ad92e6caa2ea444dba86b17",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 21393,
+      "evidence": "review candidate",
+      "path": "Results/E2_E6_Reimplementation/E2/events.csv",
+      "question": "shared",
+      "sha256": "d824eb987b8db04faf6042f3916244360151f5692b44c04a7faba1adc98fde92",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 462,
+      "evidence": "review candidate",
+      "path": "Results/E2_E6_Reimplementation/E2/historical_event_comparison.csv",
+      "question": "shared",
+      "sha256": "05f1cb0a92ee659d7673bf2fb084fbe39704fc676cd43bbbdcec4f037942d8fa",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 1221,
+      "evidence": "review candidate",
+      "path": "Results/E2_E6_Reimplementation/E2/historical_sensitivity_comparison.csv",
+      "question": "shared",
+      "sha256": "405d0b73e6c485541a163f128df7a860017b25350fe0e714530a643ba9d968ae",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 979,
+      "evidence": "review candidate",
+      "path": "Results/E2_E6_Reimplementation/E2/summary.csv",
+      "question": "shared",
+      "sha256": "74ee8c285e2126b782f3ab5a61599a3f9e526cc2acd77dfb8a801bd0ba5819b9",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 1552,
+      "evidence": "review candidate",
+      "path": "Results/E2_E6_Reimplementation/E6/historical_comparison.csv",
+      "question": "shared",
+      "sha256": "922ca0eb836f02df310fdc0a6f16782ef40802c5cc51dd3050cc3f88b1504e58",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 6333,
+      "evidence": "review candidate",
+      "path": "Results/E2_E6_Reimplementation/E6/main_loss.csv",
+      "question": "shared",
+      "sha256": "b99abc3d34ee855f9d392605573845d3b7613e58fd672481263dee68443b2978",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 12103,
+      "evidence": "review candidate",
+      "path": "Results/E2_E6_Reimplementation/E6/real_models.csv",
+      "question": "shared",
+      "sha256": "6692e9c999429627d43c1170c076d9185198bc3dec3906a92094174b4c611d49",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 576,
+      "evidence": "review candidate",
+      "path": "Results/E2_E6_Reimplementation/E6/simulation_summary.csv",
+      "question": "shared",
+      "sha256": "1627ac1504138587f8cb31eefbe1c1560dfa5400633798ba248e962954e28ea2",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 4466,
+      "evidence": "review candidate",
+      "path": "Results/E2_E6_Reimplementation/isolated_core_comparison.csv",
+      "question": "shared",
+      "sha256": "9480f3632c7102a87b169091ad462c29572223241bd559303f032f046c5d1658",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 609,
+      "evidence": "review candidate",
+      "path": "Results/E2_E6_Reimplementation/isolated_core_qa.csv",
+      "question": "shared",
+      "sha256": "c6b28a463c0cafef335ab80809cc7849fa6ba322e600f6de2ad8b7010e956734",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 1127,
+      "evidence": "review candidate",
+      "path": "Results/E2_E6_Reimplementation/isolated_e2_e6_comparison.csv",
+      "question": "shared",
+      "sha256": "b1e0f7a6c311b6f1c0aec00da9ada2b3fdae780ab19eea477cfa06f866166d64",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 352,
+      "evidence": "review candidate",
+      "path": "Results/E2_E6_Reimplementation/isolated_environment.txt",
+      "question": "shared",
+      "sha256": "5687ddf4e62877da6ee12eaf8db1674e1a20ae192757b21ed5a09bcc728f7585",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 3401,
+      "evidence": "review candidate",
+      "path": "Results/Q1/diagnostics/q1_anomaly_allheat.csv",
+      "question": "Q1",
+      "sha256": "7da0e3f4487173c21f01359fc86c6be29f29bfa1a03dffe6f80d05b8b830cf84",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 2063,
+      "evidence": "review candidate",
+      "path": "Results/Q1/diagnostics/q1_gate_summary.csv",
+      "question": "Q1",
+      "sha256": "d1b7b3cfdc72d2df775b2ccfb2b2dd7dd480d738c8e4b295b5e41a02bfd08e85",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 1436,
+      "evidence": "review candidate",
+      "path": "Results/Q1/diagnostics/q1_native_basis_summary.csv",
+      "question": "Q1",
+      "sha256": "a96673ecca0878c748452a75d312dec7fb17dc6af178780a66834f62ca960ab4",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 3152,
+      "evidence": "review candidate",
+      "path": "Results/Q1/diagnostics/q1_peak_masking_local_summary.csv",
+      "question": "Q1",
+      "sha256": "043165966677d6094ce9dbf1ddca6a58028b529c873049db52fe0ab417b65370",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 3073,
+      "evidence": "review candidate",
+      "path": "Results/Q1/diagnostics/q1_peak_masking_summary.csv",
+      "question": "Q1",
+      "sha256": "78aa9d14a0db4e8f591c74f3887c94bb6378df5b993c8d542bc8a2beb09aa56d",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 730,
+      "evidence": "review candidate",
+      "path": "Results/Q1/diagnostics/q1_saturation_structure.csv",
+      "question": "Q1",
+      "sha256": "47ca398ce239cbc4e030685ea302c4d1c2740b8fe62c47383a06aa0e4e52ebe3",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 1038,
+      "evidence": "review candidate",
+      "path": "Results/Q1/finalization/README.md",
+      "question": "Q1",
+      "sha256": "293ff9719b3aaa60dca9644347ad2365e228932730db1b4367297d2c596eeb09",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 1662,
+      "evidence": "review candidate",
+      "path": "Results/Q1/finalization/q1_full_reconstruction_summary.csv",
+      "question": "Q1",
+      "sha256": "9f83e86081df8779f06e599c7dce71e250e706341b0517f03507e2b8b396eca7",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 800,
+      "evidence": "review candidate",
+      "path": "Results/Q1/finalization/q1_plot_manifest.csv",
+      "question": "Q1",
+      "sha256": "732552330f75e48d3a82429aab0cf963b20564b5d92b890606b2078ec3b6ead9",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 625,
+      "evidence": "review candidate",
+      "path": "Results/Q1/finalization/q1_saturation_simulation_medians.csv",
+      "question": "Q1",
+      "sha256": "f20b346ee6f55be3b9420493aaa2e7b8180a3fc7fe3146fd21ae5cb812fe9d19",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 769,
+      "evidence": "review candidate",
+      "path": "Results/Q1/finalization/q1_saturation_structure.csv",
+      "question": "Q1",
+      "sha256": "6e0e83ef11d0e9404b19a67c758bf3ae0f600cb88cc93cd3fbdc4ae4a13dcb8a",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 830,
+      "evidence": "review candidate",
+      "path": "Results/Q1/tables/q1_peak_audit.csv",
+      "question": "Q1",
+      "sha256": "7177903ebce9354f6217f9bc56fba0f1b2c7c32679f33b474990ee6c290e0915",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 7955,
+      "evidence": "review candidate",
+      "path": "Results/Q1/tables/q1_peak_blocked.csv",
+      "question": "Q1",
+      "sha256": "54598ddb6434fdfe79abf78aa1876007bf828dad3eaa1151942e60c6ae29613b",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 2270,
+      "evidence": "review candidate",
+      "path": "Results/Q1/tables/q1_peak_mask_fit_metrics.csv",
+      "question": "Q1",
+      "sha256": "ba0227de36978a371df55bcda0efacadcbec21aee8ee9656ab379f46dab16ba8",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 5184,
+      "evidence": "review candidate",
+      "path": "Results/Q2/instantaneous_flow/v4/flow_summary.csv",
+      "question": "Q2",
+      "sha256": "447d3f77d8880f0d936c38a393dbe8f3795cf138fcd534670c586138cf7d95a2",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 725,
+      "evidence": "review candidate",
+      "path": "Results/README.md",
+      "question": "shared",
+      "sha256": "567743425aeea1acce30833eb737345d46611c49d80a13a85b0a0ee88146a994",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "compact audited evidence or required calibration table"
+    },
+    {
+      "bytes": 689,
+      "evidence": "review candidate",
+      "path": "SUPPORT_HANDOFF.md",
+      "question": "shared",
+      "sha256": "4cfa367612ebe67761dae0bd1cb32523df75d0a5e01c71aa2f3e7ba7fd539673",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "review navigation or runtime"
+    },
+    {
+      "bytes": 882,
+      "evidence": "review candidate",
+      "path": "Source_Code/README.md",
+      "question": "shared",
+      "sha256": "708e38fb8cca6248253060a86c4a1b81ac54ad522f56899f6596fef043be68db",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 3800,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/delivery_validation_h1_h2/README.md",
+      "question": "shared",
+      "sha256": "c6a69961daeaf4fefc2919122381127394dcf52fe02d56c86daa259a0616a786",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 5327,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/delivery_validation_h1_h2/build_h2_adapter.py",
+      "question": "shared",
+      "sha256": "8d3eb2ea76ec55e64297250017c40eb13ea2c7a65f9145ebc1a156ddc99f2f49",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 3932,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/delivery_validation_h1_h2/model_core_h2.py",
+      "question": "shared",
+      "sha256": "c71173e9db7cdf390b5617036e069b8a6d5d064a7fc032863f4bde9f06c271f2",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 2790,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/delivery_validation_h1_h2/prepare_h2.py",
+      "question": "shared",
+      "sha256": "2508777495f84c9adbc6adf7904c8af2400cf23cb47b23c65355e09fce63b5e5",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 1638,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/delivery_validation_h1_h2/repack_local_wheels.py",
+      "question": "shared",
+      "sha256": "0e695fde92f2109deb2b48753fbde1236c8f7c04cebf13f46879e3599c8eab33",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 180,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/delivery_validation_h1_h2/requirements.linux-core.lock.txt",
+      "question": "shared",
+      "sha256": "f3d091b5f1f728d0125dde6cd570f4a1988046db61699a9907c1a3867e052bfa",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 155,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/delivery_validation_h1_h2/requirements.txt",
+      "question": "shared",
+      "sha256": "042391fcdac57c8e32432936c2679ed8763fcc5a1c237e80d29f0ae711564861",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 9013,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/delivery_validation_h1_h2/run_h2.py",
+      "question": "shared",
+      "sha256": "f41e23f0894ac813dbbae3b0f2c0d38322549a6de0a979c9b8a174f6debbcc2e",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 5104,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/delivery_validation_h1_h2/run_validation.py",
+      "question": "shared",
+      "sha256": "84ca4e3953f6e5febebdab5facb359d35a242a3084ab920ed144bdec6ae273bf",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 10534,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/delivery_validation_h1_h2/validate_q2_core.py",
+      "question": "Q2",
+      "sha256": "165e45f8093d83fef220e2cb9148b599112dd6da4f7002c14a2f37f14fa12430",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 3548,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/delivery_validation_h1_h2/verify_runs.py",
+      "question": "shared",
+      "sha256": "5dac2f305b38a01b95b060e6edd2f3e0dfb06314387b55a7c5da0bc58ac5a67e",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 3700,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q1_spectral_reconstruction/README.md",
+      "question": "Q1",
+      "sha256": "f931d40e49f5b45a76aedf93d74f8ce4f6595fd5d4b434003c48cd254f0f709b",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 1997,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q1_spectral_reconstruction/run.py",
+      "question": "Q1",
+      "sha256": "f61687a016bc67bd30f549dfd594d4247bc4df1a05abe376f37952e0ced899de",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 10914,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q2_instantaneous_flow/v4/run.py",
+      "question": "Q2",
+      "sha256": "ab7dac71dce766a5516f1f9f38fd28ddf7fc467d153c8eb6c5e37fa6b9149995",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 3906,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q2_regime_delay_v2/README.md",
+      "question": "Q2",
+      "sha256": "1fcfe9708852a381cdc569d4266791afdfadf61122f5ca460f9c2ae06a84180c",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 4749,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q2_regime_delay_v2/e1.py",
+      "question": "Q2",
+      "sha256": "1fba00cdc3b7e8cc79db07854b02e5d1dde3c47a7799fe4adb76775bca402c2a",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 4242,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q2_regime_delay_v2/e2_reimplemented.py",
+      "question": "Q2",
+      "sha256": "e38b3915896fac46e53f4164df14eb0631c693dbc2a0723b37e25efbfbb0061d",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 8992,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q2_regime_delay_v2/e345.py",
+      "question": "Q2",
+      "sha256": "7f8a707d88df5612fed89b6c82d3e5de940cf512bccfab0c0bd8ebccbfbe0eb5",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 10141,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q2_regime_delay_v2/e6_reimplemented.py",
+      "question": "Q2",
+      "sha256": "2e9e83eec17ec2330c2fc51b1ebcc41d29830c961135be7e1b55be548172094d",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 6216,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q2_regime_delay_v2/final_check/run.py",
+      "question": "Q2",
+      "sha256": "37be0ba32f0f80cc6e9314f35d84e596c4637689724ebdfeff45b9c20dc44edf",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 2764,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q2_regime_delay_v2/final_check/stage.py",
+      "question": "Q2",
+      "sha256": "8e38e232e14235a12048e8235a52baffd56dc1de5c4c011150a028696dfef690",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 7592,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q2_regime_delay_v2/h2_sensitivity.py",
+      "question": "Q2",
+      "sha256": "d7a0960f388659211b2e40ee0aa2610681fecab93a3d9bb5dc3ca7afcdcc8b61",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 166,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q3_integrated_validation/.gitignore",
+      "question": "Q3",
+      "sha256": "1a5c9cf25a39768d2c1c612e3b32f71b7765d16e6dca7ffbadce43c80825d85e",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 1847,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q3_integrated_validation/ARCHIVE_NOTE.md",
+      "question": "Q3",
+      "sha256": "63a78e0fe406ebe867ea9158cf10fec237be731298df9c61594771d9bf038774",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 7537,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q3_integrated_validation/README.md",
+      "question": "Q3",
+      "sha256": "f4f4f2be30a03793f3412d676e6a6156b34dabbd2146f40f755734aa1c8ded4b",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 1399,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q3_integrated_validation/extract.py",
+      "question": "Q3",
+      "sha256": "6a57ea4c1c60a48cdd0255724353b1c6fb01de7cdee465e4af077202d4b4e508",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 3865,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q3_integrated_validation/model_core.py",
+      "question": "Q3",
+      "sha256": "a59601f6faa4a8b7d32df160092bce4df84658f9e7009f0df62bb3b10f74c9e3",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 6989,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q3_integrated_validation/prepare.py",
+      "question": "Q3",
+      "sha256": "4b7da1df67f03a876c274d1a07a9fafbdc46f271e8bbab4b094af60992c2e1b1",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 2031,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q3_integrated_validation/prepare_h1.py",
+      "question": "Q3",
+      "sha256": "8a83d2ac194807f92dec80190b828ba1612961b513ac93db1488067c70c1bbf1",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 724,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q3_integrated_validation/prepare_raw_baseline.py",
+      "question": "Q3",
+      "sha256": "d9b84e3c800da30d6c2a5956753ffdaefd4ec6a77ab91c53208e58e0e784e56e",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 9144,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q3_integrated_validation/run.py",
+      "question": "Q3",
+      "sha256": "3806872e6d37e447280285a3facea30da839dd3728dd77f2ba1976615ffa5609",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 2419,
+      "evidence": "review candidate",
+      "path": "Source_Code/experiments/q3_integrated_validation/verify.py",
+      "question": "Q3",
+      "sha256": "4c9d2b74f40155091dc2719031df5d4d25ad0591d24ad29cc978d62300739422",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 12986,
+      "evidence": "review candidate",
+      "path": "Source_Code/scripts/audit_results.py",
+      "question": "shared",
+      "sha256": "2fe0eb77783033e29b55ff40af1d030c062a62dcf22f260dd9f932abee2bf260",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 2504,
+      "evidence": "review candidate",
+      "path": "Source_Code/scripts/build_figures.py",
+      "question": "shared",
+      "sha256": "355f398d294de9ee701e5295171a56fc8b89741ae53b50b332686b0d4ab91ffa",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 20564,
+      "evidence": "review candidate",
+      "path": "Source_Code/scripts/build_h1_h2_remaining_figures.py",
+      "question": "shared",
+      "sha256": "c51d481ede56bd624e03db0b52f9672c420b93b993103f64873a3b8d8be79f4d",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 11355,
+      "evidence": "review candidate",
+      "path": "Source_Code/scripts/build_submission_zip.py",
+      "question": "shared",
+      "sha256": "fdd19f9effa635f087811ea751838a126777687d2998c1e6fdfa10ec10f2bc55",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 2271,
+      "evidence": "review candidate",
+      "path": "Source_Code/scripts/prepare_data.py",
+      "question": "shared",
+      "sha256": "d0453b14bd97c7c739174048ee1d1b6ab7bdc4c4e80670163b396ce835e280cd",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 488,
+      "evidence": "review candidate",
+      "path": "Source_Code/scripts/verify_data.py",
+      "question": "shared",
+      "sha256": "f3efe82a921a550d5ea7566373f3868a3c5a9dbd5405fd091d30d83a0bbc0794",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 7767,
+      "evidence": "review candidate",
+      "path": "Source_Code/scripts/verify_q1_outputs.py",
+      "question": "Q1",
+      "sha256": "8a7bed32f6cc9044fa4fef8d18ccceb448c775a73b3b14beb2774d40ac167070",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 2658,
+      "evidence": "review candidate",
+      "path": "Source_Code/scripts/verify_submission.py",
+      "question": "shared",
+      "sha256": "f2464b850de83968569bb3cc317a9e140f6a3247782dd349890df4a99938d671",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 37,
+      "evidence": "review candidate",
+      "path": "Source_Code/src/apmcm/__init__.py",
+      "question": "shared",
+      "sha256": "c4aedeeb4d2b73931420dabdb415c3b306216e3a36f2d6806711941d42b55b96",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 1427,
+      "evidence": "review candidate",
+      "path": "Source_Code/src/apmcm/common/__init__.py",
+      "question": "shared",
+      "sha256": "902ff94daadfc49d58caa37ec575feb820f818174326daebc33210588ca9380c",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 806,
+      "evidence": "review candidate",
+      "path": "Source_Code/src/apmcm/common/paths.py",
+      "question": "shared",
+      "sha256": "d735e5462128e6f8a7381a583bb30f7eca1841c9f7badf4b48480b5cd57b8639",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 37,
+      "evidence": "review candidate",
+      "path": "Source_Code/src/apmcm/data/__init__.py",
+      "question": "shared",
+      "sha256": "c4aedeeb4d2b73931420dabdb415c3b306216e3a36f2d6806711941d42b55b96",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 3927,
+      "evidence": "review candidate",
+      "path": "Source_Code/src/apmcm/data/loader.py",
+      "question": "shared",
+      "sha256": "f2e1d0e347cee1812f332a2cd3eea2023d7976f58bc0c4bc49cb1a50ef302957",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 1864,
+      "evidence": "review candidate",
+      "path": "Source_Code/src/apmcm/data/verify.py",
+      "question": "shared",
+      "sha256": "81bbfbc5bcb2cc1384d1f8830fd9986d59e60a5d78dd5497520d9db176ce58df",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 37,
+      "evidence": "review candidate",
+      "path": "Source_Code/src/apmcm/q1/__init__.py",
+      "question": "Q1",
+      "sha256": "c4aedeeb4d2b73931420dabdb415c3b306216e3a36f2d6806711941d42b55b96",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 5165,
+      "evidence": "review candidate",
+      "path": "Source_Code/src/apmcm/q1/baseline.py",
+      "question": "Q1",
+      "sha256": "b6f143eeaf1050b9f6aeea41c3c358fb48beeabda476fc166c0f5c6170440a1c",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 7095,
+      "evidence": "review candidate",
+      "path": "Source_Code/src/apmcm/q1/figures.py",
+      "question": "Q1",
+      "sha256": "138ebec4faae5134002e540a20951ebdee7faeb4b3d62015a833213c742ba084",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 4507,
+      "evidence": "review candidate",
+      "path": "Source_Code/src/apmcm/q1/peak_fit_metrics.py",
+      "question": "Q1",
+      "sha256": "7c350c07af1dc0063042cda60f29df435b070899d2fd7f5b504ad078ad5b92e8",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 13631,
+      "evidence": "review candidate",
+      "path": "Source_Code/src/apmcm/q1/peak_study.py",
+      "question": "Q1",
+      "sha256": "8dc47625d5131a7d30f48043d3ef86f032da4a1fef118fee54898da85e08f50d",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 8964,
+      "evidence": "review candidate",
+      "path": "Source_Code/src/apmcm/q1/reconstruct.py",
+      "question": "Q1",
+      "sha256": "ae318c0ab607a03fd4b859c272ca0f95160764b2790aa2c20f88d1d2440201d4",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 1188,
+      "evidence": "review candidate",
+      "path": "Source_Code/src/apmcm/q1/render_one.py",
+      "question": "Q1",
+      "sha256": "2ee5c9eeb0a50d1e8d0349f976ca35bb50b8c055d43578be3a763744a686489e",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 5613,
+      "evidence": "review candidate",
+      "path": "Source_Code/src/apmcm/q1/saturation_study.py",
+      "question": "Q1",
+      "sha256": "c99916ab7b4d38b6f1e1d5916fedba862eec79891018d340e6410454aabb2ea3",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 611,
+      "evidence": "review candidate",
+      "path": "Source_Code/tests/test_data_loader.py",
+      "question": "shared",
+      "sha256": "d25eb72aee806985d353acad4b328974f2ddc6e521983e4505b92f425889c6fd",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 3058,
+      "evidence": "review candidate",
+      "path": "Source_Code/tests/test_q1.py",
+      "question": "Q1",
+      "sha256": "e7f3a30054e9ed676b929f70f87e49896ebf1693c8a9028ae5d666d1cd06a0e6",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 1904,
+      "evidence": "review candidate",
+      "path": "Source_Code/tests/test_release_archive.py",
+      "question": "shared",
+      "sha256": "6e5de0aa57f6823dddbedf5635463c3232fa927f83bcf1f78d9e8306e686036e",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "reproduction source, tests or protocol"
+    },
+    {
+      "bytes": 1157,
+      "evidence": "review candidate",
+      "path": "configs/README.md",
+      "question": "shared",
+      "sha256": "1039638261ad46eb4f61cba5b9346e34d830b80f61265cc0e0931c454413ae95",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "runtime configuration"
+    },
+    {
+      "bytes": 650,
+      "evidence": "review candidate",
+      "path": "configs/data.yaml",
+      "question": "shared",
+      "sha256": "cdbed9546b6c6213f68df8caa53dbbb5eb5d09b1bc3379197eacbade38fba781",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "runtime configuration"
+    },
+    {
+      "bytes": 213,
+      "evidence": "review candidate",
+      "path": "configs/q1.yaml",
+      "question": "Q1",
+      "sha256": "3171164609aaaac0d5c46f2778e946596c355f12fa9aeae557ee3bb057018c24",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "runtime configuration"
+    },
+    {
+      "bytes": 771,
+      "evidence": "review candidate",
+      "path": "pyproject.toml",
+      "question": "shared",
+      "sha256": "1a7b9489379c07e4de17c3afddf5cef6475058c2f9a8b7eca9d8baa784c1e11d",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "review navigation or runtime"
+    },
+    {
+      "bytes": 592,
+      "evidence": "review candidate",
+      "path": "requirements.lock.txt",
+      "question": "shared",
+      "sha256": "c00a6fb6ed69e9dea1096e6d3d03f95d38ca105b27fadebec5e0793d7d3297af",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "review navigation or runtime"
+    }
+  ],
+  "schema": 2,
+  "scope": "APMCM Problem B review candidate",
+  "source_baseline": "f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+  "version": "2026-11-29-submission-only"
+}

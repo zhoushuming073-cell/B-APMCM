@@ -1,35 +1,7 @@
 # Results
 
-Compact current and historical results, logs and QA summaries are included. Full raw observations and large raw-equivalent caches are excluded.
+The [result register](../FINAL_RESULTS_REGISTER.csv) records the aggregation, source CSV, script, figure and evidence limit for each retained candidate claim.
 
-- `Q1/`: reconstruction summaries, diagnostics, and peak/saturation audits.
-- `Q2/`: historical Q2.1, relationship, response-lag, robustness, and identifiability tables.
-- `Q3/integrated_validation/`: compact integrated-validation summaries and independent QA.
-- `Q3/spectral_gas_prediction/`: compact earlier candidate-model metrics.
-- `Q3/feedback_ablation/`: compact feedback-ablation results used by the paper figure.
-- `Q3/physical_chemistry_v2/`: measurement-semantics and tail-composition audit.
-
-## Timebase status
-
-The historical Q2 and Q3 tables use H0/H1. The selected H1 and four conditional H2 core runs are indexed below. Under the fifth-heat decision, H0 remains historical. Q2.3 formal evidence uses V2.
-
-Large prediction-level records and local caches are intentionally omitted where the reproduction scripts can regenerate them from the official archive. Their absence should be stated; compact summaries are not a substitute for the executable workflow.
-
-## Q3 six-model archive
-
-[Historical ranking CSV](Q3/model_ranking_historical.csv) and [method/reproduction index](../Mathematical_Models/Q3_Model_Ranking.md). Additional compact results are in Q3/curve_transfer, Q3/boosted_curve, Q3/stage_aware_v1 and Q3/v5_causal_spectral. All are historical results, not new computations.
-
-## Q2 expanded archive
-
-[Q2 index](../Mathematical_Models/Q2_Model_Archive.md) links the expanded historical tables, V2 final-check summaries and fifth-heat experiments. See [excluded large/point-level tables](Q2/ARCHIVE_EXCLUSIONS.md). Historical figures are in [Q2_Historical](../Figures/Q2_Historical/).
-
-## H1/H2 executed validation results
-
-[Delivery_Validation_H1_H2](Delivery_Validation_H1_H2/) contains actual Q1 native-grid, Q2 core, and five Q3 nested-LOHO runs, including 1400 fold-score records, logs, QA, environment and a per-file integrity manifest. H2 candidates are conditional axes, not reconstructed timestamps. Earlier H0/H1 snapshots remain historical.
-
-## Independent replay
-[Delivery_Validation_H1_H2_Replay](Delivery_Validation_H1_H2_Replay/) contains exact CSV comparison, independent QA, manifest, full available V2 replay and primary H1/H2 sensitivities. See [replay report](../Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md).
-
-
-## Q2.3 selected result scope
-Formal [V2 replay](Delivery_Validation_H1_H2_Replay/Q2_3_V2/) and [E2/E6 new evidence](E2_E6_Reimplementation/) are indexed by [V2 delivery](../Mathematical_Models/Q2_3_Final_Delivery.md). Standalone V1 results are removed; shared Q2.1/Q2.2 and core replay diagnostics remain as provenance, not a parallel formal model.
+- [H1 and four H2 scenarios](Delivery_Validation_H1_H2/) contain Q1 native-grid reproduction, Q2 process and dose tables, plus Q3 fold metrics and independent audit.
+- [Q2.3 V2 replay](Delivery_Validation_H1_H2_Replay/Q2_3_V2/) contains the long-window and direct-stage results. [E2/E6](E2_E6_Reimplementation/) retains the compact independent comparisons.
+- [Q1 controlled injection diagnostics](Q1/diagnostics/) and the [frozen Q2.1 parameter table](Q2/instantaneous_flow/v4/flow_summary.csv) are retained for defined evidence and replay dependencies.

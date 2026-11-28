@@ -30,8 +30,8 @@
 
 ## 4. 归档索引
 
-- [缺失机制实验](../../results/q2/missingness_mechanism/REPORT.md)
-- [A/B/C专项总入口](../../experiments/q2_q3_joint_reconstruction/README.md)
-- [B/C验证与复现材料](../../experiments/q2_q3_joint_reconstruction/phase_bc/README.md)
+- [缺失机制实验](https://github.com/zhoushuming073-cell/B-APMCM/blob/f8403ec3e3a2c454f19c179cfa21656ba0948bd3/results/q2/missingness_mechanism/REPORT.md)
+- [A/B/C专项总入口](https://github.com/zhoushuming073-cell/B-APMCM/blob/f8403ec3e3a2c454f19c179cfa21656ba0948bd3/experiments/q2_q3_joint_reconstruction/README.md)
+- [B/C验证与复现材料](https://github.com/zhoushuming073-cell/B-APMCM/blob/f8403ec3e3a2c454f19c179cfa21656ba0948bd3/experiments/q2_q3_joint_reconstruction/phase_bc/README.md)
 
 本次为研究决策与文档封存，未运行新的模型实验，未修改原始数据、模型算法或历史结果。

@@ -5,7 +5,7 @@ import numpy as np,pandas as pd
 from scipy.interpolate import BSpline
 from scipy.optimize import nnls,lsq_linear
 from prepare import lag_windows,k2
-sys.path.insert(0,'/mnt/data/q2_validation')
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'q2'))
 from validate_q2_core import SPECS,axis
 R=Path(__file__).resolve().parent;H='6C02057'
 def fit(O,t,spacing,penalty,offline=False,details=False):

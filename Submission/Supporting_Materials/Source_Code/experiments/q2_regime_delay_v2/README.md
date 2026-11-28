@@ -12,7 +12,7 @@ python Source_Code/experiments/q2_regime_delay_v2/final_check/stage.py --input-d
 
 E1 path/import adjusted for standalone layout; E3–E5 and final-check scripts copied byte-for-byte. E2 and E6 full runners are not present in root GitHub at the source snapshot; their reports and available compact results are archived, not invented. E1 generates profiles/regimes; original full local final-check ZIP is not present in root Git. See the executed replay below for the scope and output. The final script's --rep flag is the historical default; see report for separate simulation counts. This command block recreates the original V2 setting. The H1/H2 sensitivity is a separate command below.
 
-[Q2.3 V2 final report](../../../Mathematical_Models/Q2_3_V2_FINAL_VERIFICATION_AND_FREEZE.md) · [compact results](../../../Results/Q2/regime_delay_v2/) · [Q2 archive index](../../../Mathematical_Models/Q2_Model_Archive.md).
+[Q2.3 V2 final report](../../../Mathematical_Models/Q2_3_V2_FINAL_VERIFICATION_AND_FREEZE.md) · [compact results](https://github.com/zhoushuming073-cell/B-APMCM/tree/f8403ec3e3a2c454f19c179cfa21656ba0948bd3/Submission/Supporting_Materials/Results/Q2/regime_delay_v2) · [Q2 archive index](https://github.com/zhoushuming073-cell/B-APMCM/blob/f8403ec3e3a2c454f19c179cfa21656ba0948bd3/Submission/Supporting_Materials/Mathematical_Models/Q2_Model_Archive.md).
 
 ## Independent replay and H1/H2 supplement (2026-11-29)
 All available E1/E345/final-check/stage scripts replayed successfully; E2/E6 original full runners absent. See [replay report](../../../Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md). To reproduce from Supporting_Materials with the core driver's regenerated input, choose a fresh working directory (POSIX shell):

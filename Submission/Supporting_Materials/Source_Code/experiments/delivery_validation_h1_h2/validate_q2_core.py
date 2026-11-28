@@ -4,7 +4,7 @@ H1 hyperparameters, four original CV blocks. H2 uses predeclared synthetic
 candidate axes, not recovered times. No missing observations are invented.
 """
 from pathlib import Path
-import hashlib,json,platform
+import argparse,hashlib,json,platform
 import numpy as np,pandas as pd,scipy
 from scipy.interpolate import BSpline,PchipInterpolator
 from scipy.optimize import lsq_linear
@@ -136,7 +136,7 @@ def relationships(frames,scen):
                 m=(t>=te[j])&(t<=te[j+1]);delta=ee[j+1]-ee[j];rows.append(dict(scenario=scen,heat=heat,gas=gas,stage=j+1,channel_time_mean=delta/(te[j+1]-te[j]),historical_row_mean=np.mean(flow[m]) if m.any() else np.nan,integral_per_oxygen=delta/(edges[j+1]-edges[j])))
     return rows
 
-def main():
+def main(archive):
     D=pd.read_csv(ROOT/'process.csv');assert len(D)==13589 and D.heat.nunique()==10
     summaries=[];lags=[];rels=[];base={};axes=[]
     for heat,d in D.groupby('heat',sort=False):
@@ -151,6 +151,9 @@ def main():
     l=pd.DataFrame(lags);l.groupby(['scenario','gas','window_s']).agg(n_windows=('lag_s','size'),n_heats=('heat','nunique'),median_lag_s=('lag_s','median'),boundary_rate=('boundary','mean')).reset_index().to_csv(ROOT/'lag_primary_descriptive.csv',index=False)
     rr=pd.DataFrame(rels);rr.groupby(['scenario','gas','stage'])[['channel_time_mean','historical_row_mean','integral_per_oxygen']].mean().reset_index().to_csv(ROOT/'relationships_summary.csv',index=False)
     pd.DataFrame(axes).to_csv(ROOT/'candidate_axis_protocol.csv',index=False)
-    (ROOT/'manifest.json').write_text(json.dumps(dict(python=platform.python_version(),numpy=np.__version__,pandas=pd.__version__,scipy=scipy.__version__,source_commit='bd75e80c437254c247ddf02f3169479dccb24986',data_sha256=hashlib.file_digest(open('/mnt/data/Data.zip','rb'),'sha256').hexdigest(),scope='Q2 core functions transcribed, fixed archived parameters; not whole-package execution',h2='four shared-mask scenarios fixed before result inspection; conditional durations, not observed timestamps',source_integrity='core transcription, not byte-identical full runner'),indent=2))
+    (ROOT/'manifest.json').write_text(json.dumps(dict(python=platform.python_version(),numpy=np.__version__,pandas=pd.__version__,scipy=scipy.__version__,source_commit='bd75e80c437254c247ddf02f3169479dccb24986',data_sha256=hashlib.file_digest(archive.open('rb'),'sha256').hexdigest(),scope='Q2 core functions transcribed, fixed archived parameters; not whole-package execution',h2='four shared-mask scenarios fixed before result inspection; conditional durations, not observed timestamps',source_integrity='core transcription, not byte-identical full runner'),indent=2))
     print('DONE',flush=True)
-if __name__=='__main__':main()
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--archive',type=Path,required=True)
+    main(parser.parse_args().archive)

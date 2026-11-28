@@ -2,7 +2,7 @@
 
 This is a **partial core replay**, not a final submission release or a complete rerun of every historical model. The original tested repository snapshot is `bd75e80c437254c247ddf02f3169479dccb24986`. See [validation report](../../../Mathematical_Models/H1_H2_Delivery_Validation.md) and [results](../../../Results/Delivery_Validation_H1_H2/).
 
-Original executed Q2 transcription, Q3 adapter builder, irregular-grid preprocessing and generated Q3 runners are preserved byte-for-byte. The original local absolute paths in `validate_q2_core.py` and `prepare_h2.py` are intentionally retained for provenance; the new portable driver changes only those paths in a fresh working copy. The unchanged Q1 reconstruction and Q3 H1 source are loaded from the adjacent submission source tree and checked against original Git blob hashes. The portable driver was later executed from an empty output directory, including in a clean Linux environment. Use Linux/fork and the recorded Python 3.13.5 environment.
+Original executed Q2 transcription, Q3 adapter builder, irregular-grid preprocessing and generated Q3 runners are preserved byte-for-byte. The original path-specific scripts are preserved in the research archive. The current driver passes the source archive and resolves the adjacent Q2 worker directory without rewriting source in the output workspace. The unchanged Q1 reconstruction and Q3 H1 source are loaded from the adjacent submission source tree and checked against original Git blob hashes. The portable driver was later executed from an empty output directory, including in a clean Linux environment. Use Linux/fork and the recorded Python 3.13.5 environment.
 
 From Supporting_Materials, install the replay requirements in a fresh environment and run:
 

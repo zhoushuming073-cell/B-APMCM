@@ -54,16 +54,14 @@ def main():
         # DT is a nominal row label only in this historical export; use native-grid summary, not physical-second labels.
         run('-c',"from apmcm.q1.reconstruct import reconstruct; from pathlib import Path; reconstruct(Path('out'))",cwd=q1)
     q2=root/'q2';q2.mkdir();data.to_csv(q2/'process.csv',index=False)
-    q2_text=(HERE/'validate_q2_core.py').read_text().replace("open('/mnt/data/Data.zip','rb')",f'open({str(archive)!r},\'rb\')')
-    (q2/'validate_q2_core.py').write_text(q2_text)
-    if a.part in ('all','q2'):run(q2/'validate_q2_core.py',cwd=q2)
+    shutil.copyfile(HERE/'validate_q2_core.py',q2/'validate_q2_core.py')
+    if a.part in ('all','q2'):run(q2/'validate_q2_core.py','--archive',archive,cwd=q2)
     if a.part in ('all','q3'):
         for name in ['prepare.py','prepare_h1.py','run.py','model_core.py']:
             src=SOURCE/'experiments/q3_integrated_validation'/name;assert blob(src)==EXPECTED[name];shutil.copyfile(src,root/name)
         for name in ['build_h2_adapter.py','model_core_h2.py','run_h2.py']:
             shutil.copyfile(HERE/name,root/name)
-        # Only the machine-specific import path is replaced, not H2 numerical logic.
-        (root/'prepare_h2.py').write_text((HERE/'prepare_h2.py').read_text().replace("'/mnt/data/q2_validation'",repr(str(q2))))
+        shutil.copyfile(HERE/'prepare_h2.py',root/'prepare_h2.py')
         run(root/'prepare.py');run(root/'prepare_h1.py');run(root/'prepare_h2.py')
         run(root/'run.py','--scenario','H1','--window','90','--workers',a.workers)
         for name in SCENARIOS:run(root/'run_h2.py','--scenario',name,'--window','90','--workers',a.workers)

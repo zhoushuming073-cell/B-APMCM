@@ -1,5 +1,0 @@
-H1 {'scenario': 'H1', 'duration_s': 774, 'observed_rows': 775, 'bins': 387, 'empty_bins': 0, 'fit_success': True}
-H2_random_711 {'scenario': 'H2_random_711', 'duration_s': 711, 'observed_rows': 775, 'bins': 355, 'empty_bins': 18, 'fit_success': True}
-H2_random_740 {'scenario': 'H2_random_740', 'duration_s': 740, 'observed_rows': 775, 'bins': 370, 'empty_bins': 22, 'fit_success': True}
-H2_random_763 {'scenario': 'H2_random_763', 'duration_s': 763, 'observed_rows': 775, 'bins': 381, 'empty_bins': 24, 'fit_success': True}
-H2_shortcluster_740 {'scenario': 'H2_shortcluster_740', 'duration_s': 740, 'observed_rows': 775, 'bins': 370, 'empty_bins': 42, 'fit_success': True}

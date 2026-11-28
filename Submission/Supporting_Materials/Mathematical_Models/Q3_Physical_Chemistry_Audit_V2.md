@@ -135,10 +135,10 @@ PCR=100\cdot
 
 ## 8. 结果文件与复算
 
-- [测量语义与条件氧平衡审计](../../results/q3/physical_chemistry_v2/measurement_semantics_audit.csv)
-- [尾段组成—供氧审计](../../results/q3/physical_chemistry_v2/tail_composition_oxygen_audit.csv)
-- [运行清单](../../results/q3/physical_chemistry_v2/run_manifest.json)
-- [实验说明](../../experiments/q3_physical_chemistry_v2/README.md)
+- [测量语义与条件氧平衡审计](https://github.com/zhoushuming073-cell/B-APMCM/blob/f8403ec3e3a2c454f19c179cfa21656ba0948bd3/results/q3/physical_chemistry_v2/measurement_semantics_audit.csv)
+- [尾段组成—供氧审计](https://github.com/zhoushuming073-cell/B-APMCM/blob/f8403ec3e3a2c454f19c179cfa21656ba0948bd3/results/q3/physical_chemistry_v2/tail_composition_oxygen_audit.csv)
+- [运行清单](https://github.com/zhoushuming073-cell/B-APMCM/blob/f8403ec3e3a2c454f19c179cfa21656ba0948bd3/results/q3/physical_chemistry_v2/run_manifest.json)
+- [实验说明](https://github.com/zhoushuming073-cell/B-APMCM/blob/f8403ec3e3a2c454f19c179cfa21656ba0948bd3/experiments/q3_physical_chemistry_v2/README.md)
 
 复算入口：
 

@@ -66,7 +66,7 @@ F_h(t,\lambda)=(1-u)(1-v)Z_{ij}+u(1-v)Z_{i+1,j}
 | 模板估值不低于 65,535 | 11,352 |
 | 尚无模板估值的上限点 | 432 |
 
-逐炉明细见[十炉复算总账](../../../results/q1/finalization/q1_full_reconstruction_summary.csv)。逐点上限审计由 `scripts/verify_q1_outputs.py` 从十炉 NPZ 情景重建为 `q1_saturation_audit.csv`。
+逐炉明细见[十炉复算总账](https://github.com/zhoushuming073-cell/B-APMCM/blob/f8403ec3e3a2c454f19c179cfa21656ba0948bd3/results/q1/finalization/q1_full_reconstruction_summary.csv)。逐点上限审计由 `scripts/verify_q1_outputs.py` 从十炉 NPZ 情景重建为 `q1_saturation_audit.csv`。
 
 ## 4. 验证证据及边界
 

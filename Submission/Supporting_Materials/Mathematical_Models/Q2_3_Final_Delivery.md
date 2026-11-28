@@ -13,7 +13,7 @@ H1, H2 random 711/740/763 s and short-cluster 740 s: direct-stage paired low-min
 - [Actual V2 replay and primary H1/H2 sensitivity](H1_H2_Delivery_Replay_and_Q2_3_V2.md)
 - [E2/E6 independent reimplementations and isolated validation](E2_E6_Reimplementation_and_Isolated_Validation.md)
 - [V2 source and reproduction instructions](../Source_Code/experiments/q2_regime_delay_v2/)
-- [Original V2 compact results](../Results/Q2/regime_delay_v2/)
+- [Original V2 compact results](https://github.com/zhoushuming073-cell/B-APMCM/tree/f8403ec3e3a2c454f19c179cfa21656ba0948bd3/Submission/Supporting_Materials/Results/Q2/regime_delay_v2)
 - [Replayed V2 results](../Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/)
 - [E2/E6 new evidence](../Results/E2_E6_Reimplementation/)
 - [Physical mechanism and references](Q2_3_Mechanism_Literature.md)
