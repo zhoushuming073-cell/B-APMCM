@@ -9,7 +9,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[2]
 EXCLUDED_DIRS = {
     ".git", ".venv", "venv", "__pycache__", ".pytest_cache",
-    ".mypy_cache", ".ruff_cache", "data",
+    ".mypy_cache", ".ruff_cache",
 }
 EXCLUDED_SUFFIXES = {".xlsb", ".npz", ".pyc"}
 EXCLUDED_NAMES = {".ds_store", "data.zip"}
@@ -17,6 +17,8 @@ EXCLUDED_NAMES = {".ds_store", "data.zip"}
 
 def should_skip(path: Path) -> bool:
     rel = path.relative_to(ROOT)
+    if rel.parts and rel.parts[0].lower() == "data":
+        return True
     if any(part.lower() in EXCLUDED_DIRS for part in rel.parts):
         return True
     if path.name.lower() in EXCLUDED_NAMES:
