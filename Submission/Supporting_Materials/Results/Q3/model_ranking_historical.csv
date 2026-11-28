@@ -1,0 +1,7 @@
+rank,model,scenario,co_macro_r2,co2_macro_r2,dual_gas_mean_r2,feedback_s,score_domain,comparison_scope
+1,integrated_fusion,H0,0.964902,0.894178,0.929540,5,detector_ge60s,90s_lag_window
+2,v5_causal_spectral_feedback,H0,0.7760,0.5790,0.6775,60,detector_ge120s,q2_fixed_report_rounded
+3,stage_expert_clock,H0,0.7123753628297143,0.5692837909072417,0.640829576868478,0,common_support,stage_conditioned_lead
+4,tree_fusion,H0,0.7209426044838182,0.4861853819515615,0.6035639932176899,0,detector_ge120s,q2_training_fold_lead
+5,boost_fusion,H0,0.7308025330023656,0.45190819977902086,0.5913553663906932,0,detector_ge120s,q2_training_fold_lead
+6,fusion_peak_ensemble,H0,0.46345027,0.22627188,0.344861075,0,detector_ge120s,spectral_training_fold_lead

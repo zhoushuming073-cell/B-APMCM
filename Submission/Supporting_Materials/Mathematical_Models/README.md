@@ -21,3 +21,7 @@ This folder contains the paper-aligned model descriptions, historical final-vali
 | `Q3_V5_Causal_Spectral_Report.md` | Earlier real-time spectral/feedback candidate and nested ten-heat validation | Exploratory historical candidate |
 
 The Q2 supplementary audits do not replace the archived main conclusions. The Q3 documents describe different information sets, leads and scoring domains; do not combine their scores as if they were directly comparable. Before release, update the affected documents with the H1/H2 recalculation results and preserve these historical versions for audit.
+
+## Q3 six-model archive
+
+[Q3_Model_Ranking.md](Q3_Model_Ranking.md) indexes the six selected model families, their original methods and archived results; it preserves baseline and ablation evidence. Additional reports: [curve transfer](Q3_Curve_Transfer_Extra_Trees.md), [gradient boosting](Q3_HistGradientBoosting.md), [stage experts](Q3_Stage_Aware_Prediction_V1.md). A local copy of the [timebase closure](FIFTH_HEAT_TIMEBASE_CLOSURE.md) is included for standalone reading.

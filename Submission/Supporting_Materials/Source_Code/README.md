@@ -7,7 +7,7 @@ This folder groups the reusable package, selected experiment entry points, input
 - `scripts/`: input preparation, figure generation, and packaging checks.
 - `tests/`: lightweight package/data-loader tests.
 
-Run general package commands from the `Supporting_Materials/` root and set `PYTHONPATH=Source_Code`. The editable package configuration points to `Source_Code/src`.
+Run general package commands from the `Supporting_Materials/` root and set `PYTHONPATH=Source_Code/src`. The editable package configuration points to `Source_Code/src`.
 
 ## Q3 integrated validation source
 
@@ -26,3 +26,7 @@ The source README and `ARCHIVE_NOTE.md` describe the archived experiment and its
 **Important limitation:** the integrated runner currently exposes H0/H1 only. The 2026-11-29 fifth-heat closure makes H1/H2 the formal analysis hypotheses and retains H0 only as historical evidence. No H2 integrated runner or H2 result set is included here. The current Q3 source therefore establishes the archived H0/H1 workflow, not the final H1/H2 submission model.
 
 The global `requirements.lock.txt` is a Windows-resolved environment; the archived integrated Q3 run records a Linux/fork environment with different NumPy, pandas, SciPy and scikit-learn versions. See `Supporting_Materials/README.md` before claiming exact numerical reproduction.
+
+## Q3 selected models
+
+[Six-model index](../Mathematical_Models/Q3_Model_Ranking.md). Additional run instructions: [V5](experiments/q3_v5_causal_spectral/), [stage experts](experiments/q3_stage_aware_v1/), [gradient boosting](experiments/q3_boosted_curve/). Existing core models remain unchanged. V5 cache reconstruction and the path-adapted boosting runner have not been numerically rerun.

@@ -48,7 +48,7 @@ python -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.lock.txt
 python -m pip install --no-deps -e .
-$env:PYTHONPATH = "$PWD\Source_Code"
+$env:PYTHONPATH = "$PWD\Source_Code\src"
 ```
 
 Do not commit or package the virtual environment.
@@ -68,7 +68,7 @@ These commands create local working directories under `data/raw/` and `data/inte
 
 ## Reproduction entry points
 
-Run commands from this directory with `PYTHONPATH=Source_Code` set.
+Run commands from this directory with `PYTHONPATH=Source_Code/src` set.
 
 | Part | Entry point | Archived evidence | Current limitation |
 |---|---|---|---|
@@ -132,3 +132,7 @@ The structural verifier checks directory/file presence and excludes obvious raw/
 5. Run the clean reproduction and QA checks, then rebuild and inspect the final support ZIP.
 
 Do not reverse-engineer or fabricate a replacement H2 runner merely to make the directory appear complete.
+
+## Q3 selected model archive
+
+See [six selected Q3 model families and historical ranking](Mathematical_Models/Q3_Model_Ranking.md), including links to methods, source, run entry points, compact results and limitations. V5 cache reconstruction is an unverified adaptation; no H2 results are implied.

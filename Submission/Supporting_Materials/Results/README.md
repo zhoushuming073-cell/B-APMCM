@@ -14,3 +14,7 @@ Only compact archived paper-snapshot results and QA summaries are included. Full
 The Q2/Q3 numerical tables currently stored here reflect the earlier H0/H1 workflow. The 2026-11-29 closure makes H1/H2 the formal fifth-heat hypotheses and retains H0 only as historical evidence. **No H2 result set is currently included.** The compact Q3 integrated-validation tables are archived results, not a fresh H1/H2 run. Do not cite historical H0 figures as final paper results until the affected analyses are recomputed or their sensitivity bounds are explicitly reported.
 
 Large prediction-level records and local caches are intentionally omitted where the reproduction scripts can regenerate them from the official archive. Their absence should be stated; compact summaries are not a substitute for the executable workflow.
+
+## Q3 six-model archive
+
+[Historical ranking CSV](Q3/model_ranking_historical.csv) and [method/reproduction index](../Mathematical_Models/Q3_Model_Ranking.md). Additional compact results are in Q3/curve_transfer, Q3/boosted_curve, Q3/stage_aware_v1 and Q3/v5_causal_spectral. All are historical results, not new computations.
