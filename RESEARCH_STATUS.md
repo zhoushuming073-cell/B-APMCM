@@ -16,7 +16,7 @@
 | Q1 光谱连续重构 | F | 主算法、参数、情景及绘图口径已封存 | [封存记录](reports/final/q1/第一问封存记录.md) |
 | Q2.1 六类过程曲线 | F/H | 数值曲线拟合与异常标记已冻结；但 CO/CO₂是否为 m³/s 尚有题面/表头冲突，累计排放的绝对物理解释待数据字典确认 | [封存报告](reports/final/Q2_1_FINAL_FREEZE.md) · [单位审计](reports/working/Q3_PHYSICAL_CHEMISTRY_AUDIT_V2.md) |
 | Q2.2 耗氧—烟气关系（不含新版时滞） | F/H | 非时滞关系维持封存，绝对排放解释受单位冲突限制；历史时滞研究保留 | [最终研究报告](reports/final/Q2_2_FINAL_RELATIONSHIP_STUDY.md) |
-| Q2.3 工况条件时滞 V2 | E/H | E1 已执行，九炉基本供氧工况约 2.41/4.84 m³/s；27 个候选变点，21 个通过初步输入激励筛选；E1–E5 已执行，CO 48/24 s 是探索候选、CO₂ 方向相反；无样本外优势，待研究审查；历史冻结结果不变 | [Q2.3 V2 解封决定与实验协议](reports/working/Q2_3_REGIME_DELAY_V2_PLAN.md) · [历史最终验证](reports/final/Q2_3_FINAL_VALIDATION_AND_FREEZE.md) |
+| Q2.3 工况条件时滞 V2 | E/H | E1 已执行，九炉基本供氧工况约 2.41/4.84 m³/s；27 个候选变点，21 个通过初步输入激励筛选；E1–E6 已执行；共享输运延迟及光谱代理仍不可可靠识别，建议停止搜参，待团队审查；历史冻结结果不变 | [Q2.3 V2 解封决定与实验协议](reports/working/Q2_3_REGIME_DELAY_V2_PLAN.md) · [历史最终验证](reports/final/Q2_3_FINAL_VALIDATION_AND_FREEZE.md) |
 | Q3 实时烟气预测 | E/H | 保留梯度提升、残差树、阶段专家作数值通道预测候选；单位未确认前，目标称烟气观测通道，不称绝对流量/排放 | [梯度提升报告](reports/working/第三问梯度提升追加实验20个R2.md) · [曲线迁移报告](reports/working/第三问异质性曲线机器学习与方差.md) |
 | 第五炉时基与缺失 | E/H | 历史冻结 H0/H1 保留；新专项 H0 退出主线（非统计证伪）、H1/H2 并行，H2 优先；时间轴与传感器同步性未识别 | [缺失机制报告](results/q2/missingness_mechanism/REPORT.md) · [新专项](experiments/q2_q3_joint_reconstruction/README.md) |
 | Q2/Q3 A 阶段：完整炉次人工缺帧恢复 | E | 五炉留一、200 组模拟已执行；联合时间轴无增益，未通过正式恢复条件；目标炉未使用 | [完整报告](experiments/q2_q3_joint_reconstruction/phase_a/README.md) |
@@ -74,6 +74,10 @@
 ### Q2.3 V2 E3–E5 全过程动态时滞与验证（已执行）
 
 13种配置、130组模型汇总，九炉共同650 s域自由候选 CO 48/24 s、CO₂ 30/78 s；CO 对背景样条敏感，CO₂约束退化为固定72 s，两通道均无稳定留炉改进。1200个半合成面板显示指定核下时滞恢复良好，但错误方向约束仍可拟合，零响应也会产生非零峰位。不能据此确认绝对物理时滞或非递增规律，不直接输入 Q3。原研究解封状态保留，待团队审查。[E3–E5 报告](reports/working/Q2_3_REGIME_DELAY_V2_E345_REPORT.md) · [运行源码](experiments/q2_regime_delay_v2/e345.py) · [共同域结果](results/q2/regime_delay_v2/e345/common650_summary.csv)。
+
+### Q2.3 V2 E6 共享输运时滞及弱信号验证（已执行）
+
+九炉共同域共享时滞72/72 s，扩大搜索变为120/120 s，联合自由模型CO/CO₂留炉RMSE均劣于无输入基线。64个抽样谱列构成三种亮度代理，最优延迟落搜索边界；700组双通道半合成面板中极弱递减情景双时滞±6 s恢复率23%。未识别绝对物理时滞及非递增规律，建议停止继续搜参、待团队审查；不自动封存。[E6报告](reports/working/Q2_3_JOINT_TRANSPORT_REVIEW.md) · [紧凑结果](results/q2/regime_delay_v2/e6/summary.csv)。完整运行源码及数据仍在本次会话实验包，未同步仓库。
 
 ### Q2.3 V1 有效响应时滞（历史封存结果；V2 已重新开放）
 
