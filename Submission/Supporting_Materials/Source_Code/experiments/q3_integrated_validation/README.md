@@ -1,3 +1,5 @@
+> **Current release note (2026-11-29):** This is the archived H0/H1 implementation. The seven source scripts are present and can regenerate the historical runs from the official Data.zip. The runner does not implement H2; H0 is now historical only and H1/H2 are the formal fifth-heat hypotheses. Do not treat the archived H0/H1 scores as the final H1/H2 submission result.
+
 # Integrated Q1-Q2-Q3 causal validation (2026-11-28)
 
 ## Scope
