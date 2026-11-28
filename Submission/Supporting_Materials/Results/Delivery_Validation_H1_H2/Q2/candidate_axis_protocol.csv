@@ -1,0 +1,5 @@
+scenario,duration_s,seed,mode,min_gap_s,max_gap_s,n_observed
+H2_random_711,711,20261128,random,0.5,6.5,775
+H2_random_740,740,20261129,random,0.5,5.0,775
+H2_random_763,763,20261130,random,0.5,5.0,775
+H2_shortcluster_740,740,20261131,cluster,0.5,7.5,775

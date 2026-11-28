@@ -1,0 +1,49 @@
+DONE integrated 90 6B03206 CO 14 prefix 7.105427357601002e-15
+DONE integrated 90 6B03206 CO2 12 prefix 8.881784197001252e-16
+DONE integrated 90 6B03205 CO 12 prefix 1.7763568394002505e-15
+DONE integrated 90 6B03205 CO2 14 prefix 0.0
+DONE integrated 90 6B03270 CO 14 prefix 1.4210854715202004e-14
+DONE integrated 90 6B03270 CO2 13 prefix 1.7763568394002505e-15
+DONE integrated 90 6B03271 CO 13 prefix 1.7763568394002505e-14
+DONE integrated 90 6B03271 CO2 14 prefix 5.329070518200751e-15
+DONE integrated 90 6C02057 CO2 14 prefix 1.7763568394002505e-15
+DONE integrated 90 6C02057 CO 14 prefix 2.1316282072803006e-14
+DONE integrated 90 6C02058 CO 14 prefix 5.551115123125783e-17
+DONE integrated 90 6C02058 CO2 14 prefix 8.881784197001252e-16
+DONE integrated 90 6C02059 CO2 14 prefix 1.7763568394002505e-15
+DONE integrated 90 6C02059 CO 14 prefix 4.263256414560601e-14
+DONE integrated 90 6C02060 CO2 14 prefix 1.7763568394002505e-15
+DONE integrated 90 6C02060 CO 14 prefix 2.1316282072803006e-14
+DONE integrated 90 6C02107 CO2 14 prefix 3.552713678800501e-15
+DONE integrated 90 6C02107 CO 14 prefix 1.4210854715202004e-14
+DONE integrated 90 6C02108 CO2 14 prefix 1.7763568394002505e-15
+DONE integrated 90 6C02108 CO 14 prefix 7.105427357601002e-15
+gas      family  interval_s  macro_r2  pooled_r2  macro_rmse  worst_r2  heats
+ CO      fusion         0.0  0.871007   0.877048    5.882498  0.729486     10
+ CO      fusion         5.0  0.974333   0.978719    2.408974  0.913648     10
+ CO      fusion        15.0  0.968675   0.973374    2.759645  0.905232     10
+ CO persistence         5.0  0.875726   0.892972    5.780586  0.747794     10
+ CO persistence        15.0  0.855433   0.874310    6.263609  0.716876     10
+ CO       prior         0.0  0.856242   0.861549    6.228733  0.748050     10
+ CO       prior         5.0  0.974569   0.979093    2.386015  0.913437     10
+ CO       prior        15.0  0.968497   0.973369    2.776100  0.904325     10
+ CO     process         0.0  0.829146   0.835437    6.739090  0.693722     10
+ CO     process         5.0  0.966643   0.972817    2.729966  0.883698     10
+ CO     process        15.0  0.959941   0.966462    3.093748  0.873963     10
+ CO    spectral         0.0  0.296953   0.304282   13.899091 -0.844833     10
+ CO    spectral         5.0  0.919342   0.933140    4.512014  0.789546     10
+ CO    spectral        15.0  0.904559   0.918160    5.009159  0.773717     10
+CO2      fusion         0.0  0.658364   0.711932    2.274394  0.406984     10
+CO2      fusion         5.0  0.910716   0.931724    1.087376  0.618104     10
+CO2      fusion        15.0  0.893152   0.920317    1.197828  0.555725     10
+CO2 persistence         5.0  0.733875   0.779778    2.017667  0.564658     10
+CO2 persistence        15.0  0.648895   0.708582    2.322729  0.471636     10
+CO2       prior         0.0  0.693275   0.741945    2.109965  0.342546     10
+CO2       prior         5.0  0.927959   0.943851    0.982297  0.709144     10
+CO2       prior        15.0  0.910283   0.932204    1.100409  0.648383     10
+CO2     process         0.0  0.561081   0.626193    2.559612 -0.102442     10
+CO2     process         5.0  0.906512   0.926015    1.112400  0.606543     10
+CO2     process        15.0  0.885637   0.911403    1.242342  0.537261     10
+CO2    spectral         0.0  0.039206   0.124811    3.939298 -0.536635     10
+CO2    spectral         5.0  0.773093   0.819559    1.826856  0.551729     10
+CO2    spectral        15.0  0.707807   0.762045    2.100228  0.505509     10

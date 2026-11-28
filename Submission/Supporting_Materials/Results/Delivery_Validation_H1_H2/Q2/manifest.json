@@ -1,0 +1,11 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "source_commit": "bd75e80c437254c247ddf02f3169479dccb24986",
+  "data_sha256": "cb662ce5ea17c247d0733ec8a4245fec37abf82d823a0ddc08597b300d95a727",
+  "scope": "Q2 core functions transcribed, fixed archived parameters; not whole-package execution",
+  "h2": "four shared-mask scenarios fixed before result inspection; conditional durations, not observed timestamps",
+  "source_integrity": "core transcription, not byte-identical full runner"
+}

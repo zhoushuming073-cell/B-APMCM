@@ -22,3 +22,7 @@ Large prediction-level records and local caches are intentionally omitted where 
 ## Q2 expanded archive
 
 [Q2 index](../Mathematical_Models/Q2_Model_Archive.md) links the expanded historical tables, V2 final-check summaries and fifth-heat experiments. See [excluded large/point-level tables](Q2/ARCHIVE_EXCLUSIONS.md). Historical figures are in ../Figures/Q2_Historical/. No new H1/H2 result set.
+
+## H1/H2 executed validation results
+
+[Delivery_Validation_H1_H2](Delivery_Validation_H1_H2/) contains actual Q1 native-grid, Q2 core, and five Q3 nested-LOHO runs, including 1400 fold-score records, logs, QA, environment and a per-file integrity manifest. H2 candidates are conditional axes, not reconstructed timestamps. Earlier H0/H1 snapshots remain historical.

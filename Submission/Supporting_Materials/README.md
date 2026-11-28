@@ -151,3 +151,7 @@ See [six selected Q3 model families and historical ranking](Mathematical_Models/
 ## Q2 comprehensive archive
 
 [Q2 model and research archive](Mathematical_Models/Q2_Model_Archive.md) indexes Q2.1–Q2.3, V2 final verification, earlier experiments, and fifth-heat A/B/C. Existing H0/H1 results remain historical; E2/E6 source gaps and unverified replay are documented.
+
+## H1/H2 partial delivery validation (2026-11-29)
+
+The [executed validation report](Mathematical_Models/H1_H2_Delivery_Validation.md) and [source/replay entry point](Source_Code/experiments/delivery_validation_h1_h2/) archive a new H1 and four predeclared conditional H2 runs, Q1 native-grid replay, Q2 fixed-parameter core replay, and Q3 nested-LOHO results. See [all compact results](Results/Delivery_Validation_H1_H2/). This supersedes the earlier statement that no H2 candidate run exists, but **does not** establish final H1/H2 release readiness: full Q2 V2, full Q1 physical-time review, all historical candidate reruns, fresh standalone wrapper execution, manuscript, and final ZIP remain pending.
