@@ -144,3 +144,8 @@ Historical V1 stopping decision; superseded for Q2.3 only by the V2 protocol abo
 ## Q2.3 源码补归档（2026-11-28）
 
 [完整复现源码与冻结输入](experiments/q2_final_validation/) 已纳入仓库，包含原八个 Python 文件、依赖、配置及可校验恢复的 26 文件源包。不再依赖外部附件才能复跑。当时归档未重启模型研究，未重新执行 100 次模拟；新版立项见上述 V2 协议。
+
+
+## Q2.3 V2 E1–E5 已执行
+
+[E3–E5 已执行报告](reports/working/Q2_3_REGIME_DELAY_V2_E345_REPORT.md)。原研究开放状态及历史结果不变。
