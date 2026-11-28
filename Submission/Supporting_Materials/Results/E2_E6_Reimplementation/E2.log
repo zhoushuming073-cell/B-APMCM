@@ -1,0 +1,59 @@
+   config event_type gas  n  median_delay_s
+inertia80 first_rise  CO  4            37.0
+inertia80 first_rise CO2  4            39.0
+inertia80      later  CO  6            35.0
+inertia80      later CO2  6            46.0
+   lag120 first_rise  CO  4            73.0
+   lag120 first_rise CO2  4            59.0
+   lag120      later  CO  6            50.0
+   lag120      later CO2  6            57.0
+     main first_rise  CO  4            37.0
+     main first_rise CO2  4            39.0
+     main      later  CO  6            39.0
+     main      later CO2  6            52.0
+    pen16 first_rise  CO  5            36.0
+    pen16 first_rise CO2  5            40.0
+    pen16      later  CO  4            46.0
+    pen16      later CO2  4            55.0
+     pen4 first_rise  CO  1            36.0
+     pen4 first_rise CO2  1            40.0
+     pen4      later  CO  3            42.0
+     pen4      later CO2  3            46.0
+  post140 first_rise  CO  4            65.0
+  post140 first_rise CO2  4            59.0
+  post140      later  CO  6            31.0
+  post140      later CO2  6            57.0
+quadratic first_rise  CO  4            41.0
+quadratic first_rise CO2  4            36.0
+quadratic      later  CO  6            24.0
+quadratic      later CO2  6            26.0
+   ramp20 first_rise  CO  4            36.0
+   ramp20 first_rise CO2  4            42.0
+   ramp20      later  CO  6            30.0
+   ramp20      later CO2  6            52.0
+    short first_rise  CO  6            36.0
+    short first_rise CO2  6            26.0
+    short      later  CO  9            30.0
+    short      later CO2  9            34.0
+main events
+ heat  event_s gas  delay_s  inertia_s      p  holm_p
+    1       74  CO       28          2 0.1800  0.5400
+    1       74 CO2       22         10 0.0050  0.0750
+    2       72  CO       36          2 0.0200  0.1600
+    2       72 CO2       40         10 0.0050  0.0750
+    3       74  CO       42          5 0.0100  0.1200
+    3       74 CO2       38         10 0.0200  0.1600
+    4       74  CO       38          5 0.0400  0.2400
+    4       74 CO2       40          5 0.1800  0.5400
+    4      438  CO        4          2 0.3300  0.5400
+    4      438 CO2       68          5 0.0150  0.1500
+    6      150  CO       42         40 0.0025  0.0500
+    6      150 CO2       50         40 0.0025  0.0500
+    7      160  CO       36         40 0.0175  0.1575
+    7      160 CO2       54         40 0.0025  0.0500
+    8      146  CO       56         40 0.0025  0.0500
+    8      146 CO2       56         40 0.0100  0.1200
+    9      122  CO       18         40 0.0075  0.0975
+    9      122 CO2       32         40 0.0525  0.2625
+   10      172  CO       86         40 0.0675  0.2700
+   10      172 CO2       46         40 0.0025  0.0500

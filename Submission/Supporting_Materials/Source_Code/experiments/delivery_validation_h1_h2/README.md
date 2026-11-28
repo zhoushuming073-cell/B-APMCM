@@ -17,3 +17,6 @@ The Q3 `verify_runs.py` independently rechecked the actual five saved runs, incl
 
 ## Replay status update (2026-11-29)
 The driver has now completed from an empty output directory in the recorded local environment. All 25 compact archived CSV files match byte-for-byte. The earlier note about the wrapper not yet being executed is superseded. The available historical V2 experiments and a primary H1/H2 supplement have also completed; see [replay report](../../../Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md). E2/E6 full runners remain absent; full independent environment installation and packaging tests remain separate.
+
+## Isolated installation and replay update (2026-11-29)
+The driver completed in a freshly created venv with no system site packages after offline pip installation of 11 pinned dependencies from repacked installed distributions. See requirements.linux-core.lock.txt and repack_local_wheels.py, the latter an offline experiment only, not official PyPI wheels. pip check passed. 25/25 archived CSVs byte-identical, 5 independent QA rows with no target or clock violations. Online install failed because the package index was unavailable for the pinned distribution. [Report](../../../Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md). Full package/release checks remain separate.

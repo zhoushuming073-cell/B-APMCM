@@ -158,3 +158,6 @@ The [executed validation report](Mathematical_Models/H1_H2_Delivery_Validation.m
 
 ## Replay update (2026-11-29)
 The core H1/H2 driver has completed from an empty output directory, with 25 archived CSVs byte-identical. Available Q2.3 V2 experiments replayed, and primary H1/H2 lag sensitivities archived. See [validation report](Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md). E2/E6 complete runners remain unavailable; manuscript/final ZIP and full release tests are not updated by this replay.
+
+## E2/E6 reimplementation and isolated environment update (2026-11-29)
+See [validation report](Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md) and [evidence](Results/E2_E6_Reimplementation/). Two independently reconstructed historical runners now execute; original code remains unavailable. The new Linux core lock pins all 11 dependencies. Offline installation into a clean venv (repacked installed distributions, not upstream wheels) passed pip check and the core H1/H2 driver; 25/25 archived CSVs were byte-identical. Online installation, full package tests, manuscript and final ZIP remain separate.

@@ -30,3 +30,6 @@ python "$V2/h2_sensitivity.py" --source "$V2" --core Source_Code/experiments/del
 ```
 
 The H2 supplement uses the existing four candidate axes and conditional offline derived 2 s bin interpolation only. Historical nine-heat results are not changed; the H2 supplement does not replay every historical setting per axis.
+
+## E2/E6 source-gap supplement (2026-11-29)
+The original full runners remain unrecovered. Independent executable reconstructions are now present and actually tested: e2_reimplemented.py and e6_reimplemented.py. Run with the regenerated E1 directory and core raw cache, using --rep 399 and --rep 100 respectively. See [report and exact commands](../../../Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md). Deterministic historical comparisons match; bootstrap, spectral proxies and simulation draws are new evidence, not original output. Historical H0 is not a formal scenario.

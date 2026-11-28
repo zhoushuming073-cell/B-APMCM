@@ -66,3 +66,10 @@ This checklist distinguishes files that exist from work that has actually been c
 - [ ] E2/E6 full historical runners absent; cannot claim all V2 experiments rerun.
 - [ ] Independent clean installation, full release checks, manuscript and rebuilt ZIP reconciliation.
 See [replay report](Supporting_Materials/Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md). Earlier pending core-driver replay statements are superseded; scientific and packaging release remains separate.
+
+## E2/E6 and isolated core replay update (2026-11-29)
+- [x] Independently reconstructed E2 and E6 runners, executed them, validated deterministic historical comparisons and preserved new results separately.
+- [ ] Recover exact original E2/E6 runners/complete historical archives, if available; independent reconstruction is not original code.
+- [x] Install pinned core dependencies into an isolated Linux venv offline, run pip check, replay the core H1/H2 driver and verify 25/25 compact CSV hashes.
+- [ ] Verify normal upstream online dependency installation on a clean machine and full supporting-materials package test/ZIP release checks. Offline repacked wheels are not original upstream artifacts.
+See [report](Supporting_Materials/Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md).

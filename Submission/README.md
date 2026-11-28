@@ -88,3 +88,6 @@ python Source_Code/scripts/build_submission_zip.py
 
 ## Independent replay update (2026-11-29)
 The core H1/H2 driver now completes from empty output and all 25 checked archived CSVs are byte-identical. Available Q2.3 V2 scripts and primary H1/H2 lag sensitivity are validated. [Report](Supporting_Materials/Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md). This does not update the manuscript, build a final ZIP or certify every historical candidate. E2/E6 complete original runners are still missing.
+
+## E2/E6 and isolated environment update (2026-11-29)
+Independent E2/E6 reimplementations and evidence are archived; original full runners remain unrecovered. 20/20 E2 event lags, 36/36 E2 median comparisons and 10/10 E6 historical compact results match. A newly installed offline Linux venv completed the core H1/H2 replay, 25/25 CSVs byte-identical; online pip installation was blocked. [Detailed report](Supporting_Materials/Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md). The manuscript and final ZIP are not updated.
