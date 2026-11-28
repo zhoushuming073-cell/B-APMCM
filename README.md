@@ -11,8 +11,8 @@
 - **第二问关系研究：正式封存（2026-11-28）。** 完成累计耗氧—烟气流量/累计排放关系、阶段边际排放和有效时滞研究；不做预测。前两轮补充检验未能稳健验证“高流量—短时滞”假说；第三轮同炉同耗氧进度匹配仅 5/10 炉形成主分析匹配；第四轮功效审计发现连续调整的系数对阶段函数形式敏感，未获得稳健负向证据。第三、四轮均为封存后探索性 addendum，不重开或覆盖原冻结结论，详见[最终报告](reports/final/Q2_2_FINAL_RELATIONSHIP_STUDY.md)、[第二轮稳健性检验](reports/final/Q2_2_LAG_HYPOTHESIS_ROBUSTNESS.md)、[第三轮匹配诊断](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND3_ADDENDUM.md)及[第四轮功效审计](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND4_POWER_AUDIT.md)。
 - **第二问时滞：随 Q2.2 一并封存。** 180 秒 CO₂ 的负向信号对窗口起点和流量估计口径敏感；不强制拟合单调递减时滞函数。
 - **第三问：探索性。** 已完成光谱融合、曲线迁移、残差树、神经网络、梯度提升和物理过程实验；CO 梯度提升与 CO₂ 残差树为当前候选，非最终模型。光谱增量须按相同信息集及评分域审查。
-- **第五炉：未决。** H0 仍为主情景，H1 为敏感性；H2 不规则缺行获得描述性支持，真实秒级时间轴及跨传感器缺帧同步性未识别。
-- **第二问 A 阶段：完整炉次人工缺帧恢复。** 已登记五个完整 6C 对照炉的留一炉验证方案，拟比较 Q2-only、Q3-only 与 Q2+Q3；目前只有方案，没有本阶段运行结果。第五炉 6C02057 暂不参与训练和调参。
+- **第五炉：未决。** 既有冻结结果保留 H0/H1 原口径；新 Q2/Q3 逆向恢复专项将 H0 退出主线，H1 为备选，H2 随机/不规则缺失待检验，真实时间轴与同步性未识别。
+- **第五炉联合逆向恢复 A 阶段：已执行内部验证。** 五个完整 6C 对照炉留一，200 组共享掩码模拟；联合约束未改善整条时间轴精度，暂不正式重建第五炉。[完整复现包与 B/C 计划](experiments/q2_q3_joint_reconstruction/README.md)。
 
 ## 快速开始
 
@@ -69,7 +69,7 @@ python experiments/q2_prewhitened_delay/run.py
 | 第二问第四轮：流量—时滞可识别性与功效审计 | [实验入口](experiments/q2_stage_matched_lag/v2/) · [第四轮报告](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND4_POWER_AUDIT.md) | [匹配、回归、功效与 QA](results/q2/round4_identifiability_2026-11-28/) |
 | 第二问 2.1：解析供氧 V4、异常筛查 | [流量 V4](experiments/q2_instantaneous_flow/v4/) · [异常检测 V1](experiments/q2_anomaly_review/v1/) · [更新报告](reports/working/Q2_2_FLOW_ANOMALY_UPDATE.md) | [V4 结果](results/q2/instantaneous_flow/v4/) · [异常候选](results/q2/anomaly_review/v1/) |
 | 第二问：第五炉缺失机制 | [实验说明](experiments/q2_missingness_mechanism/) · [研究报告](results/q2/missingness_mechanism/REPORT.md) | [模拟结果](results/q2/missingness_mechanism/) |
-| 第二问 A 阶段：完整炉次人工缺帧恢复 | [阶段记录](reports/working/Q2_A_PHASE_A_PROGRESS.md) | 尚未运行；暂无本阶段结果 |
+| 第五炉 Q2/Q3 联合逆向恢复 | [A 完整复现](experiments/q2_q3_joint_reconstruction/phase_a/) · [B 计划](experiments/q2_q3_joint_reconstruction/Phase_B_Plan.md) · [C 计划](experiments/q2_q3_joint_reconstruction/Phase_C_Plan.md) | A 已运行，B/C 待启动；C 有条件 |
 | 第二问：对齐比较 | [实验入口](experiments/q2_aligned_comparison/) | [结果](results/q2/aligned_comparison/) |
 | 第二问：优化实验 | [优化实验报告](reports/final/q2_optimized/Q2_report.pdf) | [90 秒窗口证据](results/q2/delay_identification/tables/final_delay_evidence_summary.csv) |
 | 第二问：时基审计 | [时基审计报告](reports/final/timebase_audit/APMCM_Timebase_Audit_Report.pdf) | [时基审计结果](results/q2/timebase_audit/) |

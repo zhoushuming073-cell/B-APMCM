@@ -1,0 +1,4 @@
+kind,all_independent,shared,spectra_independent
+all_independent,50,0,0
+shared,0,50,0
+spectra_independent,0,6,44

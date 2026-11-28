@@ -16,8 +16,8 @@
 | Q2.2 耗氧—烟气关系与时滞研究 | F/H | 2026-11-28 正式封存；第二轮稳健性检验、第三轮匹配及第四轮功效审计均未稳健验证高流量短时滞；不重开冻结研究 | [最终研究报告](reports/final/Q2_2_FINAL_RELATIONSHIP_STUDY.md) · [第二轮稳健性检验](reports/final/Q2_2_LAG_HYPOTHESIS_ROBUSTNESS.md) · [第三轮 addendum](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND3_ADDENDUM.md) · [第四轮审计](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND4_POWER_AUDIT.md) |
 | Q2.3 有效响应时滞（含第三/四轮补充审计） | F/H + E（封存后补充） | 第三轮 CO/CO₂ 炉次中位时滞差 +4/+8 s；第四轮连续调整点估计接近零且对阶段函数形式敏感；条件功效 MDE 约 4–6 s/炉内残差流量 SD，匹配法约 8–12 s；不作因果解释 | [第二轮稳健性检验](reports/final/Q2_2_LAG_HYPOTHESIS_ROBUSTNESS.md) · [第三轮 addendum](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND3_ADDENDUM.md) · [第四轮审计](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND4_POWER_AUDIT.md) |
 | Q3 实时烟气预测 | E | 优先比较 CO 梯度提升、CO₂ 融合残差树，保留共享曲线及纯过程对照；未封存 | [梯度提升报告](reports/working/第三问梯度提升追加实验20个R2.md) · [曲线迁移报告](reports/working/第三问异质性曲线机器学习与方差.md) |
-| 第五炉时基与缺失 | E/H | H0 主情景、H1 敏感性；H2 不规则缺失为优先研究假设，真实时间轴未识别 | [缺失机制报告](results/q2/missingness_mechanism/REPORT.md) |
-| Q2 A 阶段：完整炉次人工缺帧恢复 | P | 已登记方案；五个完整 6C 对照炉留一验证，比较 Q2、Q3 与联合恢复；尚未运行，不进入第五炉 | [阶段记录](reports/working/Q2_A_PHASE_A_PROGRESS.md) |
+| 第五炉时基与缺失 | E/H | 历史冻结 H0/H1 保留；新专项 H0 退出、H1 备用、H2 待检验，时间轴与传感器同步性未识别 | [缺失机制报告](results/q2/missingness_mechanism/REPORT.md) · [新专项](experiments/q2_q3_joint_reconstruction/README.md) |
+| Q2/Q3 A 阶段：完整炉次人工缺帧恢复 | E | 五炉留一、200 组模拟已执行；联合时间轴无增益，未通过正式恢复条件；目标炉未使用 | [完整报告](experiments/q2_q3_joint_reconstruction/phase_a/README.md) |
 | 竞赛论文与提交包 | P | 优先将已封存结果和未决边界整合成论文 | [论文目录](reports/submission/paper/) · [摘要页](reports/submission/summary_sheet/) · [控制页](reports/submission/control_sheet/) |
 
 ## 2. 数据与共同约束
@@ -119,7 +119,7 @@
 | Q2.1 正式封存 | [入口](experiments/q2_finalization/) | [结果](results/q2/final_freeze_2026-11-28/) |
 | Q2 瞬时流量/异质性 | [V1–V3](experiments/q2_instantaneous_flow/) · [V4（Q2.1）](experiments/q2_instantaneous_flow/v4/) | [结果](results/q2/instantaneous_flow/) |
 | Q2 缺失机制 | [入口](experiments/q2_missingness_mechanism/) | [结果](results/q2/missingness_mechanism/) |
-| Q2 A 阶段：完整炉次人工缺帧恢复 | [阶段记录](reports/working/Q2_A_PHASE_A_PROGRESS.md) | 尚未运行；暂无本阶段结果 |
+| Q2/Q3 联合逆向恢复 | [A 复现](experiments/q2_q3_joint_reconstruction/phase_a/) · [B 计划](experiments/q2_q3_joint_reconstruction/Phase_B_Plan.md) · [C 计划](experiments/q2_q3_joint_reconstruction/Phase_C_Plan.md) | A 已完成内部验证；B/C 未运行，C 有条件 |
 | Q2 优化实验 | [入口](experiments/q2_optimized/) | [结果](results/q2/optimized/) |
 | Q2 预白化时滞 | [入口](experiments/q2_prewhitened_delay/) | [结果](results/q2/prewhitened_delay/) |
 | Q2.3 第三轮阶段匹配时滞 | [入口](experiments/q2_stage_matched_lag/v1/) | [结果](results/q2/stage_matched_lag_2026-11-28/) |
@@ -166,3 +166,8 @@
 ## Q2.3 源码补归档（2026-11-28）
 
 [完整复现源码与冻结输入](experiments/q2_final_validation/) 已纳入仓库，包含原八个 Python 文件、依赖、配置及可校验恢复的 26 文件源包。不再依赖外部附件才能复跑。归档不重启模型研究，未重新执行 100 次模拟。 原始匹配表已找回：CO₂ 在 0.15 容差下的配对层中位差为 +10 s，炉次层中位差为 +8 s（炉次 Bootstrap 区间 [-26,20] s），旧精简 CSV 将配对层值误记为炉次层字段。以 [原始双统计量表](results/q2/q2_3_final_validation_2026-11-28/matching_summary_original_full.csv) 为准，原始完整表不变，旧精简表可由提交历史追溯；现行精简表已恢复两列。此前争议已澄清，无需重估，结论不变。
+
+
+## 第五炉专项进度（A 已执行，B/C 仅计划）
+
+[专项入口](experiments/q2_q3_joint_reconstruction/README.md)。A 的原始 45 个成员文件与原 ZIP 完整归档，本次仅校验文件字节、未重跑实验。B 优先机制辨析和完整长度识别，须冻结阈值后再评估第五炉；C 只有 B 验证与不确定性门槛通过才启动。既有冻结模型、提交区及原始数据不改动。
