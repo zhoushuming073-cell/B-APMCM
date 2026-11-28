@@ -1,8 +1,8 @@
 # Supporting Materials | 2026 APMCM Problem B
 
-This directory follows the submission layout specified in `Submission/README.md`. It contains the mathematical descriptions, source code, compact processed-data metadata, frozen results, paper figures, configuration, and Python environment specification.
+This directory contains the paper-aligned model descriptions, source code, compact processed-data metadata, archived results, figures, configuration, and Python environment specification.
 
-> **Packaging status:** Q1 and Q2 historical frozen materials, supplementary audits, and Q3 integrated-validation evidence are organized. All seven original Q3 integrated-validation Python scripts are present in `Source_Code/experiments/q3_integrated_validation/`. Generated caches and full pointwise predictions are not all retained; the original scripts provide a regeneration route from the official archive, but no fresh end-to-end numerical rerun is claimed. This is a pending-release snapshot, not a verified final submission.
+> **Release status (2026-11-29): NOT READY FOR FINAL UPLOAD.** The fifth-heat timebase decision was superseded on 2026-11-29. H0 is now historical only; H1 and H2 are the formal analysis hypotheses. The Q2/Q3 numerical tables and figures currently stored here still reflect the earlier H0/H1 workflow and have not been recomputed under the new H1/H2 policy. The current Q3 integrated runner supports H0/H1 only; H2 is not implemented. Do not treat the existing paper or ZIP as final until the timebase-dependent analyses and manuscript are updated.
 
 ## Directory map
 
@@ -19,6 +19,16 @@ Supporting_Materials/
 └── requirements.lock.txt
 ```
 
+## Current timebase policy and superseded results
+
+The current decision is documented in [FIFTH_HEAT_TIMEBASE_CLOSURE.md](../../reports/final/FIFTH_HEAT_TIMEBASE_CLOSURE.md):
+
+- **H0:** 0.5 s/row with a continuous fifth-heat record. Historical only; no longer a formal analysis scenario.
+- **H1:** approximately 1 s/row for the fifth heat. A formal, directly computable reference hypothesis.
+- **H2:** approximately 0.5 s sampling with irregular missing records. A formal hypothesis and the preferred mechanism interpretation, but not an observed or recovered timestamp sequence.
+
+The existing Q2.1, Q2.2, Q2.3 and Q3 reports, result tables and figures retain historical H0/H1 results. Q1's native frame/wavelength morphology can be retained where unaffected, but physical-second labels and time derivatives require review. Time-dependent results must be recomputed or explicitly bounded under H1/H2 before being used as final paper evidence. Do not relabel H0 as H2 or fabricate a single corrected time axis.
+
 ## Data provenance and exclusion
 
 The official corrected ten-workbook archive is supplied separately by the competition. Its SHA-256 is:
@@ -27,23 +37,25 @@ The official corrected ten-workbook archive is supplied separately by the compet
 cb662ce5ea17c247d0733ec8a4245fec37abf82d823a0ddc08597b300d95a727
 ```
 
-The uploaded `Data.zip` was checked against this digest and its ZIP members passed integrity testing. The archive, the ten XLSB workbooks, extracted spectral arrays, and raw-equivalent caches are deliberately **not included** in this submission package. Keep them outside the final ZIP. `Processed_Data/metadata/` contains compact audit and provenance tables only.
+The uploaded `Data.zip` was checked against this digest; it contains ten XLSB workbooks and passes ZIP integrity testing. The archive, the ten XLSB workbooks, extracted spectral arrays, process-level raw-equivalent CSVs, and NPZ caches are deliberately **not included** in this submission package. `Processed_Data/metadata/` contains compact audit and provenance tables only.
 
 ## Environment
 
-The lock file is resolved for CPython 3.13 on Windows. From this directory:
+The general lock file is resolved for CPython 3.13 on Windows. From this directory:
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.lock.txt
 python -m pip install --no-deps -e .
-$env:PYTHONPATH = "$PWD\Source_Code\src"
+$env:PYTHONPATH = "$PWD\Source_Code"
 ```
 
 Do not commit or package the virtual environment.
 
-## Prepare local inputs
+**Q3 exact-runtime caveat:** `Source_Code/experiments/q3_integrated_validation/ARCHIVE_NOTE.md` records the original integrated run as Linux/fork with Python 3.13.5, NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0 and scikit-learn 1.8.0, plus pyxlsb and threadpoolctl. These versions differ from the current Windows `requirements.lock.txt`; the exact original pyxlsb/threadpoolctl versions are not recorded there. The general lock file is therefore not proof of bitwise reproduction of the archived Q3 run. Record the actual environment used for any fresh run.
+
+## Prepare general local inputs
 
 Use the official archive supplied separately:
 
@@ -56,29 +68,48 @@ These commands create local working directories under `data/raw/` and `data/inte
 
 ## Reproduction entry points
 
-Except for the standalone integrated Q3 scripts, run from this directory with the editable package installed or `PYTHONPATH=Source_Code/src` set.
+Run commands from this directory with `PYTHONPATH=Source_Code` set.
 
-| Part | Entry point | Frozen evidence |
-|---|---|---|
-| Q1 | `Source_Code/experiments/q1_spectral_reconstruction/run.py` | `Results/Q1/`, `Mathematical_Models/Q1_Spectral_Reconstruction.md` |
-| Q2.1 | `Source_Code/experiments/q2_finalization/run.py` | `Results/Q2/final_freeze_2026-11-28/` |
-| Q2.2 | `Source_Code/experiments/q2_relationship_study/run.py` | `Results/Q2/relationship_study_final/` |
-| Q2.3 | `Source_Code/experiments/q2_lag_robustness/run.py`; `Source_Code/experiments/q2_stage_matched_lag/` | `Results/Q2/q2_3_final_validation_2026-11-28/`, `Results/Q2/round4_identifiability_2026-11-28/` |
-| Q2.3 archive | Restore with `Source_Code/experiments/q2_final_validation/restore_package.py`, then run the restored package's `run_q23_final_validation.py` | `Source_Code/experiments/q2_final_validation/` |
-| Q3 component models | `Source_Code/experiments/q3_spectral_gas_prediction/run.py`; `Source_Code/experiments/q3_curve_transfer/run.py` | `Results/Q3/spectral_gas_prediction/` and component reports |
-| Q3 integrated validation (historical H0/H1) | [`Source_Code/experiments/q3_integrated_validation/`](Source_Code/experiments/q3_integrated_validation/) — run the documented extraction, preparation, model and verification scripts on Linux | `Results/Q3/integrated_validation/` and `Mathematical_Models/Q3_Integrated_Validation.md` |
+| Part | Entry point | Archived evidence | Current limitation |
+|---|---|---|---|
+| Q1 | `Source_Code/experiments/q1_spectral_reconstruction/run.py` | `Results/Q1/`, `Mathematical_Models/Q1_Spectral_Reconstruction.md` | Native-grid morphology is archived; physical time labels require H1/H2 review |
+| Q2.1 | `Source_Code/experiments/q2_finalization/run.py` | `Results/Q2/final_freeze_2026-11-28/` | Existing pipeline produces H0/H1, not the current H1/H2 release set |
+| Q2.2 | `Source_Code/experiments/q2_relationship_study/run.py` | `Results/Q2/relationship_study_final/` | Historical H0/H1 relationship results; recalculation pending |
+| Q2.3 | `Source_Code/experiments/q2_lag_robustness/run.py`; `Source_Code/experiments/q2_stage_matched_lag/` | `Results/Q2/q2_3_final_validation_2026-11-28/`, `Results/Q2/round4_identifiability_2026-11-28/` | Historical lag evidence; recalculation under H1/H2 pending |
+| Q2.3 archive | Restore with `Source_Code/experiments/q2_final_validation/restore_package.py`, then run the restored package's `run_q23_final_validation.py` | `Source_Code/experiments/q2_final_validation/` | Historical validation archive, not the new H1/H2 analysis |
+| Q3 component models | `Source_Code/experiments/q3_spectral_gas_prediction/run.py`; `Source_Code/experiments/q3_curve_transfer/run.py` | `Results/Q3/spectral_gas_prediction/` and component reports | Exploratory candidates; not the final H1/H2 integrated model |
+| Q3 integrated validation | `Source_Code/experiments/q3_integrated_validation/` | `Results/Q3/integrated_validation/` | Seven source scripts are present; runner supports H0/H1 only. H2 is not implemented |
 
-The commands above are entry points, not a claim that every run was freshly executed during packaging. Consult each experiment README for required arguments, expected runtime, and output paths. Run experiments in a disposable working copy; several historical scripts write to their frozen output names.
+### Q3 integrated validation reproduction (historical H0/H1 code)
+
+The integrated Q3 source is present: `extract.py`, `prepare.py`, `prepare_h1.py`, `prepare_raw_baseline.py`, `run.py`, `model_core.py`, and `verify.py`. The original ZIP archive and large derived caches/prediction records are not duplicated in Git; the scripts regenerate them from the official Data.zip.
+
+From the `Supporting_Materials/` root:
+
+```powershell
+$Q3 = "Source_Code/experiments/q3_integrated_validation"
+$env:OPENBLAS_NUM_THREADS = "1"
+python "$Q3/extract.py" --archive C:\path\to\Data.zip
+python "$Q3/prepare.py"
+python "$Q3/prepare_h1.py"
+python "$Q3/prepare_raw_baseline.py"
+python "$Q3/run.py" --variant integrated --window 90
+python "$Q3/run.py" --variant raw --window 90
+python "$Q3/run.py" --variant integrated --window 180
+python "$Q3/run.py" --scenario H1 --window 90
+python "$Q3/verify.py"
+```
+
+The four runs are historical H0/H1 validation runs. This sequence does **not** produce H2 results and does not satisfy the 2026-11-29 timebase release gate. Do not use H0 scores as final paper evidence under the new policy.
 
 ## Interpretation guardrails
 
 - Q2's detected response lag is an *apparent/effective response shift*, not a verified physical gas-transport delay.
 - Q2.3 does not establish a monotonic decrease in response lag with increasing oxygen flow.
-- Q3's integrated evaluation is retrospective nested leave-one-heat-out validation on the same ten heats, not independent external confirmation or hardware validation.
+- Existing Q3 integrated evaluation is retrospective nested leave-one-heat-out validation on the same ten heats, not independent external confirmation or hardware validation.
 - The integrated Q3 model forecasts a future analyzer reading at an effective lead. It does not establish an exactly known delay to current bath chemistry.
-- H0/H1 labels in the archived experiments describe the historical protocol. Under the 2026-11-29 fifth-heat closure, H0 is historical only; H1 and H2 are the formal hypotheses, with H2 an unconfirmed irregular-missing-frame explanation. Time-dependent downstream results require reconciliation and recomputation before final paper use. See the [closure decision](../../reports/final/FIFTH_HEAT_TIMEBASE_CLOSURE.md).
-- The [Q2.3 V2 closure](../../reports/final/Q2_3_V2_FINAL_VERIFICATION_AND_FREEZE.md) supersedes the earlier lag research decision. Verify the inclusion of its relevant evidence in the final package.
-- The gas-channel volume-rate interpretation remains conditional; absolute emissions are not independently confirmed.
+- The historical Q3 model's ongoing spectra provide only modest incremental benefit over process/feedback features and are not superior to the initial-spectrum prior for CO2.
+- Historical H0/H1 numerical results must be labelled as such; they are not substitutes for H1/H2 recalculation.
 
 ## Checks and ZIP creation
 
@@ -90,9 +121,14 @@ python Source_Code/scripts/build_submission_zip.py
 
 The ZIP builder writes `Bapmcm26314736fj.zip` to the parent `Submission/` directory. It excludes local `data/` inputs/caches, virtual environments, Git metadata, bytecode, XLSB workbooks, and NPZ caches. Inspect the generated archive and its size before uploading.
 
+The structural verifier checks directory/file presence and excludes obvious raw/cache files. It does **not** rerun Q1/Q2/Q3, verify H1/H2 scientific validity, or certify that the manuscript matches the results. See `../RELEASE_CHECKLIST.md`.
+
 ## Remaining release blockers
 
-- Reconcile the paper and supporting evidence with the latest Q2.3 V2 and fifth-heat H1/H2 decisions. Do not relabel historical H0 outputs as H2 or invent missing timestamps.
-- Check the original Q3 integrated runtime: its archived environment is Linux, Python 3.13.5, NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0 and scikit-learn 1.8.0 (see the experiment `ARCHIVE_NOTE.md`). The Windows lock file above is not the exact original Q3 environment. Run in a disposable working copy and independently compare regenerated results against archived evidence.
-- The historical source inventory `Processed_Data/metadata/SOURCE_MANIFEST_original.tsv` describes an earlier layout and is not an exhaustive inventory of this snapshot.
-- Rebuild the supporting ZIP only after the final evidence and paper have been reconciled. The existing ZIP is an older artifact and is not certified by this README update.
+1. Define the H2 sensitivity construction before fitting; do not infer a single exact H2 timestamp sequence from the observed rows.
+2. Recompute or explicitly bound the timebase-sensitive Q1/Q2/Q3 results under H1/H2, retaining comparable information sets and scoring domains.
+3. Update model descriptions, result tables, figures, paper source, reading copy and final paper PDF.
+4. Record a reproducible environment for the integrated Q3 run; the current general lock file differs from the archived Q3 runtime.
+5. Run the clean reproduction and QA checks, then rebuild and inspect the final support ZIP.
+
+Do not reverse-engineer or fabricate a replacement H2 runner merely to make the directory appear complete.
