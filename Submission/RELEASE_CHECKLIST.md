@@ -1,0 +1,61 @@
+# Final release checklist
+
+**Current verdict: NOT READY FOR FINAL UPLOAD.**
+
+This checklist distinguishes files that exist from work that has actually been completed. The current release blocker is the 2026-11-29 fifth-heat timebase decision, not merely ZIP packaging.
+
+## 1. Scientific validity and manuscript consistency
+
+- [ ] Define the H2 candidate-axis construction and sensitivity range before fitting; do not fabricate a single exact timestamp sequence.
+- [ ] Recompute or explicitly bound timebase-sensitive Q2.1 oxygen-flow/gas curves, integrals and derived quantities under H1/H2.
+- [ ] Recompute Q2.2 oxygen-dose relationships and Q2.3 lag analyses under H1/H2; preserve the effective-lag interpretation and identifiability limits.
+- [ ] Recompute Q3 time-dependent features, fold-specific leads, predictions and scores under H1/H2 using comparable information sets and scoring domains.
+- [ ] Review Q1 physical-second labels and any time derivatives; retain native-grid morphology only where unaffected.
+- [ ] Preserve the measurement/unit caveats: do not describe CO/CO2 channels as verified absolute flow/emissions without resolving the data-dictionary/oxygen-balance conflict.
+- [ ] Update model reports, compact result tables, QA summaries and all affected figures.
+- [ ] Update the LaTeX source, reading copy and main paper PDF from the same final research snapshot.
+- [ ] Check every table/figure number and every numerical claim against the final archived results.
+
+## 2. Source code, data and reproducibility
+
+- [x] Official `Data.zip` uploaded for this workspace matches SHA-256 `cb662ce5ea17c247d0733ec8a4245fec37abf82d823a0ddc08597b300d95a727`.
+- [x] Ten XLSB workbooks are present in the archive; ZIP integrity test passes.
+- [x] Q1/Q2 source, data-preparation utilities, package tests and packaging scripts are present.
+- [x] Seven Q3 integrated H0/H1 source scripts are present, together with the source README and archive note.
+- [ ] Implement or explicitly specify the H2 analysis path; the current integrated Q3 runner only accepts H0/H1.
+- [ ] Record a reproducible environment for Q3. The global lock file is Windows-resolved; the archived Q3 run records Linux/fork and different NumPy/pandas/SciPy/scikit-learn versions.
+- [ ] Run the selected final H1/H2 experiments from a clean environment and preserve configs, logs, QA and result manifests.
+- [ ] Run `python -m pytest Source_Code/tests -q`.
+- [ ] Run `python Source_Code/scripts/verify_submission.py`.
+- [ ] Run the Q3 integrated verifier after generating all required run outputs; this validates the historical H0/H1 runner only until H2 is implemented.
+
+## 3. Supporting-material ZIP
+
+- [x] Required directory structure exists.
+- [x] Builder excludes the official raw archive, XLSB workbooks, NPZ caches and local `data/` working directories.
+- [x] Builder now checks ZIP member integrity and the 200 MB limit.
+- [ ] Rebuild `Bapmcm26314736fj.zip` only after the scientific materials and documentation are updated.
+- [ ] Inspect the ZIP member list; confirm no raw data, raw-equivalent process CSV, local cache, virtual environment or Git LFS pointer is included.
+- [ ] Re-run ZIP integrity testing and record the final byte size and SHA-256.
+- [ ] Confirm the ZIP contains the exact final model descriptions, source code, compact results, figures and reproduction instructions.
+
+## 4. Competition upload files
+
+| Item | Current state | Required action |
+|---|---|---|
+| `Bapmcm26314736.pdf` | Exists, but based on an earlier research snapshot | Regenerate after H1/H2 results and final manuscript review |
+| `Reading_copy.pdf` | Exists, same earlier snapshot | Regenerate with the final paper |
+| `Paper_source.zip` | Exists, same earlier snapshot | Regenerate with the final LaTeX source |
+| `Bapmcm26314736ai.pdf` | Not present under the required name; `AI工具使用详情.pdf` exists | Verify actual AI usage and human review record; save/upload under the required name |
+| `Bapmcm26314736cns.pdf` | Not stored in the repository | Print and obtain all handwritten signatures; upload separately |
+| `Bapmcm26314736fj.zip` | Exists as an old package snapshot | Rebuild and inspect after all release blockers are cleared |
+
+## 5. Final manual checks
+
+- [ ] Confirm the official team number and exact upload filenames in the competition portal.
+- [ ] Confirm anonymity and remove author/team identifiers where the rules require it.
+- [ ] Open every PDF and check page order, fonts, equations, figure readability and embedded pages.
+- [ ] Check file-size limits: paper 50 MB, commitment 20 MB, AI statement 20 MB, supporting materials 200 MB (confirm against the live portal).
+- [ ] Upload all required files and retain the portal's final submission confirmation.
+
+**Do not mark the submission ready solely because the structural verifier or ZIP builder passes.** Those tools validate packaging, not the scientific correctness or consistency of the final paper.
