@@ -1,0 +1,6 @@
+scenario,duration_s,observed_rows,bins,empty_bins,fit_success
+H1,774,775,387,0,True
+H2_random_711,711,775,355,18,True
+H2_random_740,740,775,370,22,True
+H2_random_763,763,775,381,24,True
+H2_shortcluster_740,740,775,370,42,True

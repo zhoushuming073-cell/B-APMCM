@@ -26,3 +26,6 @@ Large prediction-level records and local caches are intentionally omitted where 
 ## H1/H2 executed validation results
 
 [Delivery_Validation_H1_H2](Delivery_Validation_H1_H2/) contains actual Q1 native-grid, Q2 core, and five Q3 nested-LOHO runs, including 1400 fold-score records, logs, QA, environment and a per-file integrity manifest. H2 candidates are conditional axes, not reconstructed timestamps. Earlier H0/H1 snapshots remain historical.
+
+## Independent replay
+[Delivery_Validation_H1_H2_Replay](Delivery_Validation_H1_H2_Replay/) contains exact CSV comparison, independent QA, manifest, full available V2 replay and primary H1/H2 sensitivities. See [replay report](../Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md).

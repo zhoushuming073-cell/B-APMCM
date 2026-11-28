@@ -85,3 +85,6 @@ python Source_Code/scripts/build_submission_zip.py
 构建后还须检查 ZIP 完整性、内容清单和 200 MB 大小限制，并确认没有原始数据或缓存文件。
 
 **完整放行条件见 [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md)。**
+
+## Independent replay update (2026-11-29)
+The core H1/H2 driver now completes from empty output and all 25 checked archived CSVs are byte-identical. Available Q2.3 V2 scripts and primary H1/H2 lag sensitivity are validated. [Report](Supporting_Materials/Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md). This does not update the manuscript, build a final ZIP or certify every historical candidate. E2/E6 complete original runners are still missing.

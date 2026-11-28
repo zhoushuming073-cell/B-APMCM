@@ -33,3 +33,5 @@ The Q2 supplementary audits do not replace the archived main conclusions. The Q3
 ## H1/H2 partial validation
 
 [H1_H2_Delivery_Validation.md](H1_H2_Delivery_Validation.md) records actual core replay and four conditional H2 scenarios. Historical freeze documents remain unchanged; this is not an identified H2 clock or final scientific release.
+
+- [H1/H2 independent replay and Q2.3 V2](H1_H2_Delivery_Replay_and_Q2_3_V2.md): successful core driver replay from empty output, 25 exact CSV comparisons, complete available V2 replay and conditional H1/H2 primary sensitivity. E2/E6 full runners absent.

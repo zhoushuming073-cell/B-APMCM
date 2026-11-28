@@ -13,3 +13,20 @@ python Source_Code/experiments/q2_regime_delay_v2/final_check/stage.py --input-d
 E1 path/import adjusted for standalone layout; E3–E5 and final-check scripts copied byte-for-byte. E2 and E6 full runners are not present in root GitHub at the source snapshot; their reports and available compact results are archived, not invented. E1 generates profiles/regimes; original full local final-check ZIP is not present in root Git. Fresh end-to-end reproduction has not been performed. The final script's --rep flag is the historical default; see report for separate simulation counts. The results are historical, not physical-delay truth or final H1/H2 recomputation.
 
 [Q2.3 V2 final report](../../../Mathematical_Models/Q2_3_V2_FINAL_VERIFICATION_AND_FREEZE.md) · [compact results](../../../Results/Q2/regime_delay_v2/) · [Q2 archive index](../../../Mathematical_Models/Q2_Model_Archive.md).
+
+## Independent replay and H1/H2 supplement (2026-11-29)
+All available E1/E345/final-check/stage scripts replayed successfully; E2/E6 original full runners absent. See [replay report](../../../Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md). To reproduce from Supporting_Materials with the core driver's regenerated input, choose a fresh working directory (POSIX shell):
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+V2=Source_Code/experiments/q2_regime_delay_v2
+CORE=/path/to/core_workdir
+OUT=/path/to/empty_v2_workdir
+python "$V2/e1.py" --input "$CORE/q2/process.csv" --summary Results/Q2/instantaneous_flow/v4/flow_summary.csv --out "$OUT/e1"
+python "$V2/e345.py" --input-dir "$OUT/e1" --out "$OUT/e345" --simulations 100
+python "$V2/final_check/run.py" --input "$OUT/e1/profiles.csv" --out "$OUT/final_check" --rep 300
+python "$V2/final_check/stage.py" --input-dir "$OUT/e1" --out "$OUT/final_check" --rep 300
+python "$V2/h2_sensitivity.py" --source "$V2" --core Source_Code/experiments/delivery_validation_h1_h2/validate_q2_core.py --input "$CORE/q2/process.csv" --e1 "$OUT/e1" --out "$OUT/h1_h2" --rep 300
+```
+
+The H2 supplement uses the existing four candidate axes and conditional offline derived 2 s bin interpolation only. Historical nine-heat results are not changed; the H2 supplement does not replay every historical setting per axis.

@@ -155,3 +155,6 @@ See [six selected Q3 model families and historical ranking](Mathematical_Models/
 ## H1/H2 partial delivery validation (2026-11-29)
 
 The [executed validation report](Mathematical_Models/H1_H2_Delivery_Validation.md) and [source/replay entry point](Source_Code/experiments/delivery_validation_h1_h2/) archive a new H1 and four predeclared conditional H2 runs, Q1 native-grid replay, Q2 fixed-parameter core replay, and Q3 nested-LOHO results. See [all compact results](Results/Delivery_Validation_H1_H2/). This supersedes the earlier statement that no H2 candidate run exists, but **does not** establish final H1/H2 release readiness: full Q2 V2, full Q1 physical-time review, all historical candidate reruns, fresh standalone wrapper execution, manuscript, and final ZIP remain pending.
+
+## Replay update (2026-11-29)
+The core H1/H2 driver has completed from an empty output directory, with 25 archived CSVs byte-identical. Available Q2.3 V2 experiments replayed, and primary H1/H2 lag sensitivities archived. See [validation report](Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md). E2/E6 complete runners remain unavailable; manuscript/final ZIP and full release tests are not updated by this replay.

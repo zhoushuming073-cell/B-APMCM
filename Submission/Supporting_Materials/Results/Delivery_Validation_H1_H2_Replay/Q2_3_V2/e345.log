@@ -1,0 +1,25 @@
+primary
+trend60
+wide120
+omit120
+pen4
+pen16
+H0
+H1
+common650
+common650_trend60
+common650_wide120
+common380_H0
+common650_H1
+CO zero_response
+CO constant
+CO decreasing
+CO increasing
+CO weak
+CO stress
+CO2 zero_response
+CO2 constant
+CO2 decreasing
+CO2 increasing
+CO2 weak
+CO2 stress

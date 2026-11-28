@@ -1,0 +1,7 @@
+{
+  "seed": 20261129,
+  "rep": 300,
+  "h2": "previously frozen four conditional axes; observed 2 s bin means, empty internal derived bins linearly interpolated, incomplete terminal bin dropped; no raw rows restored",
+  "common650": "all ten heats; original E345 model grid, equal heat LOHO; historical nine heat controls separately replayed",
+  "scope": "primary H1/H2 sensitivity; not repeat of all historical settings for each H2 axis"
+}

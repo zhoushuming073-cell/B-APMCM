@@ -59,3 +59,10 @@ This checklist distinguishes files that exist from work that has actually been c
 - [ ] Upload all required files and retain the portal's final submission confirmation.
 
 **Do not mark the submission ready solely because the structural verifier or ZIP builder passes.** Those tools validate packaging, not the scientific correctness or consistency of the final paper.
+
+## Replay evidence update (2026-11-29)
+- [x] Selected H1/H2 core workflow replayed from empty output in recorded local environment; 25 compact CSVs byte-identical; independent Q3 score/clock checks pass.
+- [x] Available Q2.3 V2 historical E1/E345/final-check/stage rerun; primary H1/H2 long-window, direct-stage and common650 sensitivity completed.
+- [ ] E2/E6 full historical runners absent; cannot claim all V2 experiments rerun.
+- [ ] Independent clean installation, full release checks, manuscript and rebuilt ZIP reconciliation.
+See [replay report](Supporting_Materials/Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md). Earlier pending core-driver replay statements are superseded; scientific and packaging release remains separate.

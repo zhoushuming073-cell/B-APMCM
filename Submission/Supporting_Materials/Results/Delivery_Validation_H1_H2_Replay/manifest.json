@@ -1,0 +1,63 @@
+{
+  "source_commit": "6f50ab16cc0aabd41bb63a34c4fed99ab375a889",
+  "archive_sha256": "cb662ce5ea17c247d0733ec8a4245fec37abf82d823a0ddc08597b300d95a727",
+  "process_csv_sha256": "503c93884cc430b2f872eb648d6afe3809ed98cad765bafeb942de6c191a2857",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0",
+    "pyxlsb": "1.0.10"
+  },
+  "clean_replay": {
+    "driver_blob": "c938ae695d739cc911fbd08e3f9603cf5783df00",
+    "command": "python Source_Code/experiments/delivery_validation_h1_h2/run_validation.py --archive /path/to/Data.zip --out /path/to/empty_workdir --workers 4",
+    "fresh_output": true,
+    "byte_identical_artifacts": 25,
+    "completed": true
+  },
+  "historical_v2": {
+    "E1_profiles_sha256": "73920168fbf378fcbea363e64f6de56c0daf0d68a32e6e489f29ec55311ef699",
+    "E1_regimes_sha256": "a5d033ce36ce898bd398e0c4e2ec756ca0a1fed836d3ea6bc620b6bb2ac31fe5",
+    "source_git_blobs": {
+      "e1.py": "f379496ddcfb4344d0069ea3b6df34c15e8bcdc3",
+      "e345.py": "6a9257b426ebc1ef335a012acc85c69bf104d4d6",
+      "final_check/run.py": "fe24539738d5812f1d9b7eaaff6f2cc5fb500698",
+      "final_check/stage.py": "fc5d300f239f18282aab2dc40c6fd6fa1f42d894"
+    },
+    "E1_dependency": "Local validated V4 numerical-core transcription; E1 profile and regime hashes exactly match original archive. Original E1/E345/final-check scripts byte-identical to GitHub. Reference table limited to needed fields. Fresh wrapper-generated process CSV byte-identical to E1 input.",
+    "E345_model_rows": 130,
+    "E345_loho_rows": 1210,
+    "E345_simulated_panels": 1200,
+    "E345_simulation_model_rows": 3600,
+    "final_circular_shift_panels": 4200,
+    "final_semi_synthetic_panels": 2400,
+    "stage_summary_git_blob": "bd2cebbda8e079b4e45181f347081aa497f103f2",
+    "simulation_summary_git_blob": "ec7611a3d641d71a5687720cf1d62c59b18fb30a",
+    "E2_E6": "full runners absent, not rerun"
+  },
+  "H1_H2_sensitivity": {
+    "scenarios": 5,
+    "primary_long_window": 180,
+    "primary_direct_stage_window": 60,
+    "roll": 60,
+    "lag_max": 90,
+    "common_domain": 650,
+    "negative_control_replicates_per_gas_scenario_test": 300,
+    "extra_shift_panels": 6000,
+    "empty_internal_bins": "linear interpolation on derived 2 s signal only; no reconstructed raw rows",
+    "E345_scope": "primary common650 only, 50 model rows / 500 LOHO rows; not full historical grid per H2 scenario"
+  },
+  "excluded": [
+    "official raw observations and workbooks",
+    "derived E1 profiles.csv (regenerate; exact hash recorded)",
+    "full Q1 scenarios and Q3 predictions, reproducible from clean driver"
+  ],
+  "release_limitations": [
+    "No E2/E6 full runner",
+    "Not a full clean virtual-environment install or all-candidate Q3 replay",
+    "H2 not observed true timestamps; unknown synchrony",
+    "Paper and final ZIP not regenerated"
+  ]
+}
