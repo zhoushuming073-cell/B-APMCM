@@ -12,8 +12,8 @@
 - **第二问 Q2.3 时滞 V2：E1 已执行，E2 待实验。** E1 仅基于供氧信号识别工况与输入事件；九个非争议炉的首段流量跨炉中位数为 2.412 m³/s，首段终点中位数为 72 s，最长分段流量中位数为 4.840 m³/s。27 个候选变点中 21 个通过初步输入激励筛选。E1 不估计烟气响应时滞，也不证明流量—时滞方向性；14 s 仍为 V1 历史表观峰位，48 s 为待验证候选。[V2 协议](reports/working/Q2_3_REGIME_DELAY_V2_PLAN.md) · [E1 执行报告](reports/working/Q2_3_REGIME_DELAY_V2_E1_REPORT.md)。
 - **第三问：探索性。** 已完成光谱融合、曲线迁移、残差树、神经网络、梯度提升和物理过程实验；CO 梯度提升与 CO₂ 残差树为当前候选，非最终模型。光谱增量须按相同信息集及评分域审查。
 - **第三问阶段与单位审计。** 阶段专家 V1 在共同支持域下将 CO₂宏平均 R²由 0.134 提升至 0.569，CO 提升有限；但光谱尚未证明额外阶段识别能力，CO₂尾部反转仍未解决。新增物理化学审计 V2：同基准 m³/s 解释不通过条件氧平衡，十炉 COx 氧当量/氧枪累计供氧为 2.93–6.53 倍；尾段 CO₂通道上升、CO下降、COx通道和下降、表观 CO₂份额上升均为 10/10。由于通道单位未确认，撤回“总碳气体流量下降”的解释，不把通道和当作排放量。
-- **第五炉：未决。** 既有冻结结果保留 H0/H1 原口径；新 Q2/Q3 逆向恢复专项将 H0 退出主线，H1 为备选，H2 随机/不规则缺失待检验，真实时间轴与同步性未识别。
-- **第五炉联合逆向恢复 A 阶段：已执行内部验证。** 五个完整 6C 对照炉留一，200 组共享掩码模拟；联合约束未改善整条时间轴精度，暂不正式重建第五炉。[完整复现包与 B/C 计划](experiments/q2_q3_joint_reconstruction/README.md)。
+- **第五炉：H1/H2 双假设，专项开放。** H0 在可比工况条件下缺乏支持，退出新研究主线（非统计证伪）；H2 为优先机制解释，H1 为可计算替代和敏感性情景。既有冻结结果不改写，真实时间轴与同步性未识别。
+- **第五炉联合逆向恢复 A/B/C 验证进展。** A 已执行，B 独立机制鉴别支持 H2；C 启动门槛未通过，不正式重建第五炉。[专项入口](experiments/q2_q3_joint_reconstruction/README.md) · [B/C 实验报告](experiments/q2_q3_joint_reconstruction/phase_bc/README.md)。
 
 ## 快速开始
 
@@ -79,7 +79,7 @@ python experiments/q2_prewhitened_delay/run.py
 | 第二问第四轮：流量—时滞可识别性与功效审计 | [实验入口](experiments/q2_stage_matched_lag/v2/) · [第四轮报告](reports/final/Q2_3_STAGE_MATCHED_LAG_ROUND4_POWER_AUDIT.md) | [匹配、回归、功效与 QA](results/q2/round4_identifiability_2026-11-28/) |
 | 第二问 2.1：解析供氧 V4、异常筛查 | [流量 V4](experiments/q2_instantaneous_flow/v4/) · [异常检测 V1](experiments/q2_anomaly_review/v1/) · [更新报告](reports/working/Q2_2_FLOW_ANOMALY_UPDATE.md) | [V4 结果](results/q2/instantaneous_flow/v4/) · [异常候选](results/q2/anomaly_review/v1/) |
 | 第二问：第五炉缺失机制 | [实验说明](experiments/q2_missingness_mechanism/) · [研究报告](results/q2/missingness_mechanism/REPORT.md) | [模拟结果](results/q2/missingness_mechanism/) |
-| 第五炉 Q2/Q3 联合逆向恢复 | [A 完整复现](experiments/q2_q3_joint_reconstruction/phase_a/) · [B 计划](experiments/q2_q3_joint_reconstruction/Phase_B_Plan.md) · [C 计划](experiments/q2_q3_joint_reconstruction/Phase_C_Plan.md) | A 已运行，B/C 待启动；C 有条件 |
+| 第五炉 Q2/Q3 联合逆向恢复 | [A 完整复现](experiments/q2_q3_joint_reconstruction/phase_a/) · [B 计划](experiments/q2_q3_joint_reconstruction/Phase_B_Plan.md) · [C 计划](experiments/q2_q3_joint_reconstruction/Phase_C_Plan.md) | A/B 已运行；C 门槛检验未通过，专项开放 |
 | 第二问：对齐比较 | [实验入口](experiments/q2_aligned_comparison/) | [结果](results/q2/aligned_comparison/) |
 | 第二问：优化实验 | [优化实验报告](reports/final/q2_optimized/Q2_report.pdf) | [90 秒窗口证据](results/q2/delay_identification/tables/final_delay_evidence_summary.csv) |
 | 第二问：时基审计 | [时基审计报告](reports/final/timebase_audit/APMCM_Timebase_Audit_Report.pdf) | [时基审计结果](results/q2/timebase_audit/) |
