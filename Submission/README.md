@@ -7,11 +7,20 @@
 - [英文论文（含 Summary Sheet）](Bapmcm26314736.pdf)
 - [15 页阅读版](Reading_copy.pdf)
 - [LaTeX 源稿](Paper_source.zip)
-- [论文图件](Figures/)
+- [论文图件（历史主文图）](Figures/)
+- [Q1/Q2.1 新增附录图件](Supporting_Materials/Figures/appendix/)
 - [AI 使用说明](AI工具使用详情.pdf)
 - [支撑材料 ZIP](Bapmcm26314736fj.zip)
 
 论文 PDF、阅读版和 LaTeX 源稿目前均存在，但它们依据研究快照 `7eb12ef` 生成，早于 2026-11-29 的第五炉时基最终决策。受时基影响的结果完成 H1/H2 复算并更新全文之前，不应将当前论文认定为最终可上传版本。
+
+## 新增 Q1/Q2.1 附录图件（2026-11-29）
+
+- [Q1 异常筛查与饱和处理统计图](Supporting_Materials/Figures/appendix/q1_anomaly_saturation_summary.pdf)
+- [Q2.1 十炉原始观测与平滑对照图（10页）](Supporting_Materials/Figures/appendix/q2_1_raw_reconstruction_all_heats.pdf)
+- [图件说明与数据来源](Supporting_Materials/Figures/appendix/figure_manifest.md)
+
+Q2.1 图件采用样本序号而非秒作为横轴；第五炉仅展示原始观测，未沿用旧 H0/H1 平滑结果。CO/CO2 按原始记录通道值展示，不赋予尚未核实的绝对流量或排放含义。该批图件属于附录诊断素材，不替代 H1/H2 下游模型复算。
 
 ## 赛氪上传清单
 

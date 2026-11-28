@@ -39,6 +39,17 @@ cb662ce5ea17c247d0733ec8a4245fec37abf82d823a0ddc08597b300d95a727
 
 The uploaded `Data.zip` was checked against this digest; it contains ten XLSB workbooks and passes ZIP integrity testing. The archive, the ten XLSB workbooks, extracted spectral arrays, process-level raw-equivalent CSVs, and NPZ caches are deliberately **not included** in this submission package. `Processed_Data/metadata/` contains compact audit and provenance tables only.
 
+## Q1 and Q2.1 appendix figures (2026-11-29)
+
+The first appendix figure batch is stored in [`Figures/appendix/`](Figures/appendix/):
+
+- `q1_anomaly_saturation_summary.pdf` / `.svg`: ten-heat frozen anomaly-screening and saturation-disposition counts.
+- `q2_1_raw_reconstruction_all_heats.pdf`: ten-page process-channel diagnostic appendix, with one per-heat SVG alongside it.
+- `Source_Code/scripts/build_q1_q2_1_figures.py`: regeneration script.
+- `Figures/appendix/figure_manifest.md`: exact source files, provenance and interpretation limits.
+
+Q2.1 uses sample row rather than seconds on the x-axis. The K2 overlay is shown only for the nine non-fifth heats; heat `6C02057` is raw-only pending H1/H2 downstream recomputation. CO/CO2 are plotted in native recorded units because the source-header and problem-statement semantics conflict; no absolute flow/emission interpretation is asserted. These figures are diagnostic appendix assets, not a substitute for the pending H1/H2 release analyses.
+
 ## Environment
 
 The general lock file is resolved for CPython 3.13 on Windows. From this directory:
