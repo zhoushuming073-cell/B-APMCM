@@ -3,9 +3,9 @@ requires = ["setuptools>=69"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "apmcm-b"
-version = "0.1.0"
-description = "Reproducible experiments for APMCM Problem B"
+name = "apmcm-b-supporting-materials"
+version = "0.2.0"
+description = "Reproducible supporting materials for 2026 APMCM Problem B"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
@@ -26,8 +26,8 @@ dependencies = [
 test = ["pytest>=8.4,<9"]
 
 [tool.setuptools.packages.find]
-where = ["src"]
+where = ["Source_Code/src"]
 
 [tool.pytest.ini_options]
-pythonpath = ["src"]
-testpaths = ["tests"]
+pythonpath = ["Source_Code/src"]
+testpaths = ["Source_Code/tests"]
