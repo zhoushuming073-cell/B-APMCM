@@ -1,6 +1,6 @@
 # English figures for Problem B
 
-The six PDFs are based on the corrected ten-heat study at research revision `df7af6f`. The plotted operating time is the official H0 clock. English labels and layout were prepared with Codex assistance. The plots contain no registration number or author names.
+The six PDFs are based on the corrected ten-heat study at research revision `df7af6f`. The plotted operating time uses the historical H0 clock. Under the [2026-11-29 fifth-heat closure](../../reports/final/FIFTH_HEAT_TIMEBASE_CLOSURE.md), H0 is retained for historical audit only; time-dependent figures require review and, where applicable, regeneration under H1/H2 before final submission. English labels and layout were prepared with Codex assistance. The plots contain no registration number or author names.
 
 | Figure | Source and interpretation |
 | --- | --- |
