@@ -1,6 +1,6 @@
 # Mathematical Models
 
-This folder contains the paper-aligned model descriptions, final validation records, supplementary identification audits, and references.
+This folder contains the model descriptions from the archived paper snapshot, final validation records, supplementary identification audits, and references.
 
 | File | Coverage | Status |
 |---|---|---|
@@ -13,9 +13,9 @@ This folder contains the paper-aligned model descriptions, final validation reco
 | `Q2_3_Stage_Matched_Lag_Round4_Power_Audit.md` | Continuous adjustment, identifiability and conditional power audit | Exploratory supplement |
 | `Q2_3_Mechanism_Literature.md` | Mechanism discussion and literature closure | Frozen |
 | `q2_3_mechanism_references.bib` | Bibliography supporting the Q2.3 mechanism discussion | Reference record |
-| `Q3_Integrated_Validation.md` | Integrated online Q1–Q2–Q3 forecast protocol and independent audit | Results archived; exact runner missing |
+| `Q3_Integrated_Validation.md` | Integrated online Q1–Q2–Q3 forecast protocol and independent audit | Historical results and original runner archived |
 | `Q3_Spectral_Gas_Model_Candidate.md` | Earlier ten-heat spectral/process candidate comparison | Exploratory candidate |
 | `Q3_Physical_Chemistry_Audit_V2.md` | Measurement semantics and physical-chemistry limitations | Exploratory audit |
 | `Q3_V5_Causal_Spectral_Report.md` | Earlier real-time spectral/feedback candidate and nested ten-heat validation | Exploratory candidate |
 
-The Q2 supplementary audits do not replace the frozen main conclusions. The Q3 documents deliberately preserve the distinction between integrated validation and earlier candidate studies. Do not combine their scores as if they shared the same information set, lead, or scoring domain.
+The earlier Q2 reports retain their historical settings. The [Q2.3 V2 closure](../../../reports/final/Q2_3_V2_FINAL_VERIFICATION_AND_FREEZE.md) and [fifth-heat H1/H2 closure](../../../reports/final/FIFTH_HEAT_TIMEBASE_CLOSURE.md) take precedence for the next formal paper revision; affected results remain subject to reconciliation and recomputation. The Q3 documents deliberately preserve the distinction between integrated validation and earlier candidate studies. Do not combine their scores as if they shared the same information set, lead, or scoring domain.
