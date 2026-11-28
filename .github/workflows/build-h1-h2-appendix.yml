@@ -1,0 +1,47 @@
+name: Build H1-H2 appendix figures
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Submission/Supporting_Materials/Figures/appendix/H1_H2_update_2026-11-29/build_q1_q2_1_figures.py'
+      - 'Submission/Supporting_Materials/Figures/appendix/H1_H2_update_2026-11-29/q1_audit_counts.csv'
+      - '.github/workflows/build-h1-h2-appendix.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-figures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository and Git LFS data
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install figure dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "numpy==2.2.6" "pandas==2.2.3" "scipy==1.15.3" "matplotlib==3.10.8" "pyxlsb==1.0.10"
+      - name: Regenerate Q1 and Q2.1 figures
+        run: |
+          python Submission/Supporting_Materials/Figures/appendix/H1_H2_update_2026-11-29/build_q1_q2_1_figures.py
+      - name: Commit generated figures without touching historical files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          OUT="Submission/Supporting_Materials/Figures/appendix/H1_H2_update_2026-11-29"
+          git add "$OUT"/*.pdf "$OUT"/*.svg
+          if git diff --cached --quiet; then
+            echo "No generated figure changes to commit."
+            exit 0
+          fi
+          git commit -m "Generate H1/H2 Q1 and Q2.1 appendix figures"
+          git push
