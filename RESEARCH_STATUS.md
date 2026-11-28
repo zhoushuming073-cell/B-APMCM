@@ -2,7 +2,7 @@
 
 更新日期：2026-11-28（北京时间）。本页与 main 分支当前研究状态同步；以 [main 最新提交](https://github.com/zhoushuming073-cell/B-APMCM/commits/main) 为准。本文是研究决策导航，不替代各专项报告、原始数据或冻结结果；后续有新实验时同步更新本页及 [README](README.md)。
 
-> **最新决策（2026-11-28）：Q2.3 时滞研究重新开放（P/H）。** [Q2.3 V2 解封决定与实验协议](reports/working/Q2_3_REGIME_DELAY_V2_PLAN.md) 仅替代旧时滞研究的停止决定；Q1、Q2.1、Q2.2 非时滞关系及历史冻结数据不变。V2 E1 已执行，九个非争议炉识别出约 2.41/4.84 m³/s 基本供氧工况；E2 尚未执行。14 s 仅为历史表观峰位，48 s 为待验证候选。[E1 已执行报告](reports/working/Q2_3_REGIME_DELAY_V2_E1_REPORT.md)。
+> **最新决策（2026-11-28）：Q2.3 时滞研究重新开放（P/H）。** [Q2.3 V2 解封决定与实验协议](reports/working/Q2_3_REGIME_DELAY_V2_PLAN.md) 仅替代旧时滞研究的停止决定；Q1、Q2.1、Q2.2 非时滞关系及历史冻结数据不变。V2 E1 已执行，九个非争议炉识别出约 2.41/4.84 m³/s 基本供氧工况；E2 已执行：事件响应拟合高度依赖背景趋势、惯性与搜索范围，未确认高流量 14 s。14 s 仅为历史表观峰位，48 s 为待验证候选。[E1 已执行报告](reports/working/Q2_3_REGIME_DELAY_V2_E1_REPORT.md)。
 
 ## 1. 当前决策与证据等级
 
@@ -16,7 +16,7 @@
 | Q1 光谱连续重构 | F | 主算法、参数、情景及绘图口径已封存 | [封存记录](reports/final/q1/第一问封存记录.md) |
 | Q2.1 六类过程曲线 | F/H | 数值曲线拟合与异常标记已冻结；但 CO/CO₂是否为 m³/s 尚有题面/表头冲突，累计排放的绝对物理解释待数据字典确认 | [封存报告](reports/final/Q2_1_FINAL_FREEZE.md) · [单位审计](reports/working/Q3_PHYSICAL_CHEMISTRY_AUDIT_V2.md) |
 | Q2.2 耗氧—烟气关系（不含新版时滞） | F/H | 非时滞关系维持封存，绝对排放解释受单位冲突限制；历史时滞研究保留 | [最终研究报告](reports/final/Q2_2_FINAL_RELATIONSHIP_STUDY.md) |
-| Q2.3 工况条件时滞 V2 | E/H | E1 已执行，九炉基本供氧工况约 2.41/4.84 m³/s；27 个候选变点，21 个通过初步输入激励筛选；E2 未执行，旧四轮及最终验证归档不变 | [Q2.3 V2 解封决定与实验协议](reports/working/Q2_3_REGIME_DELAY_V2_PLAN.md) · [历史最终验证](reports/final/Q2_3_FINAL_VALIDATION_AND_FREEZE.md) |
+| Q2.3 工况条件时滞 V2 | E/H | E1 已执行，九炉基本供氧工况约 2.41/4.84 m³/s；27 个候选变点，21 个通过初步输入激励筛选；E2 已执行（10 事件），首次/后续响应时滞未稳定递减；E3 待执行，旧四轮及最终验证归档不变 | [Q2.3 V2 解封决定与实验协议](reports/working/Q2_3_REGIME_DELAY_V2_PLAN.md) · [历史最终验证](reports/final/Q2_3_FINAL_VALIDATION_AND_FREEZE.md) |
 | Q3 实时烟气预测 | E/H | 保留梯度提升、残差树、阶段专家作数值通道预测候选；单位未确认前，目标称烟气观测通道，不称绝对流量/排放 | [梯度提升报告](reports/working/第三问梯度提升追加实验20个R2.md) · [曲线迁移报告](reports/working/第三问异质性曲线机器学习与方差.md) |
 | 第五炉时基与缺失 | E/H | 历史冻结 H0/H1 保留；新专项 H0 退出、H1 备用、H2 待检验，时间轴与传感器同步性未识别 | [缺失机制报告](results/q2/missingness_mechanism/REPORT.md) · [新专项](experiments/q2_q3_joint_reconstruction/README.md) |
 | Q2/Q3 A 阶段：完整炉次人工缺帧恢复 | E | 五炉留一、200 组模拟已执行；联合时间轴无增益，未通过正式恢复条件；目标炉未使用 | [完整报告](experiments/q2_q3_joint_reconstruction/phase_a/README.md) |
@@ -66,6 +66,10 @@
 ### Q2.3 V2 E1 供氧工况审计（已执行）
 
 九个非争议炉均有约 2.4 m³/s 的开吹工况，首段终点中位数 72 s，最长平台流量中位数 4.84 m³/s。共 27 个候选变点，21 个通过前后各至少 40 s、变化幅度至少 0.5 m³/s 的输入筛选。第五炉 H0/H1 单列。E1 未证明流量—时滞非递增。[E1 已执行报告](reports/working/Q2_3_REGIME_DELAY_V2_E1_REPORT.md) · [复算入口](experiments/q2_regime_delay_v2/e1.py)。
+
+### Q2.3 V2 E2 供氧事件响应识别（已执行）
+
+9 个非争议炉的 10 个供氧事件，主配置首次升流 CO/CO₂ 中位时滞 37/39 s，后续升降流 39/52 s。背景趋势、惯性、搜索范围敏感；后续 12 个气体拟合中 10 个惯性命中 40 s 上界，仅第四炉同时进入两组，不能直接比较为低/高流量时滞。E3 待执行。报告及主结果已归档，完整运行脚本与结果包本次会话交付，尚未同步仓库。[E2 报告](reports/working/Q2_3_REGIME_DELAY_V2_E2_REPORT.md)。
 
 ### Q2.3 V1 有效响应时滞（历史封存结果；V2 已重新开放）
 
