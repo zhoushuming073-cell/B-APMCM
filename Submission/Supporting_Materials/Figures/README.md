@@ -23,3 +23,7 @@ python Source_Code/scripts/build_figures.py --curves Results/Q2/final_freeze_202
 ```
 
 The builder writes PDFs to `Figures/paper/`. It uses Q1's generated scenario arrays, Q2.1 final curves, frozen Q2.3 validation tables, and the compact Q3 feedback-ablation table. This command reproduces the historical figure workflow; it does not create the missing H2 analyses or certify the current scientific release.
+
+## Q2 historical figures
+
+Q2_Historical/ preserves the available root results/q2 figures by research-line directory. These are historical research figures, not automatically part of the final manuscript and not revised to H1/H2. See [Q2 archive](../Mathematical_Models/Q2_Model_Archive.md).

@@ -136,3 +136,7 @@ Do not reverse-engineer or fabricate a replacement H2 runner merely to make the 
 ## Q3 selected model archive
 
 See [six selected Q3 model families and historical ranking](Mathematical_Models/Q3_Model_Ranking.md), including links to methods, source, run entry points, compact results and limitations. V5 cache reconstruction is an unverified adaptation; no H2 results are implied.
+
+## Q2 comprehensive archive
+
+[Q2 model and research archive](Mathematical_Models/Q2_Model_Archive.md) indexes Q2.1–Q2.3, V2 final verification, earlier experiments, and fifth-heat A/B/C. Existing H0/H1 results remain historical; E2/E6 source gaps and unverified replay are documented.

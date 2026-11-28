@@ -18,3 +18,7 @@ Large prediction-level records and local caches are intentionally omitted where 
 ## Q3 six-model archive
 
 [Historical ranking CSV](Q3/model_ranking_historical.csv) and [method/reproduction index](../Mathematical_Models/Q3_Model_Ranking.md). Additional compact results are in Q3/curve_transfer, Q3/boosted_curve, Q3/stage_aware_v1 and Q3/v5_causal_spectral. All are historical results, not new computations.
+
+## Q2 expanded archive
+
+[Q2 index](../Mathematical_Models/Q2_Model_Archive.md) links the expanded historical tables, V2 final-check summaries and fifth-heat experiments. See [excluded large/point-level tables](Q2/ARCHIVE_EXCLUSIONS.md). Historical figures are in ../Figures/Q2_Historical/. No new H1/H2 result set.

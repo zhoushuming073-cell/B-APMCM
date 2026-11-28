@@ -25,3 +25,7 @@ The Q2 supplementary audits do not replace the archived main conclusions. The Q3
 ## Q3 six-model archive
 
 [Q3_Model_Ranking.md](Q3_Model_Ranking.md) indexes the six selected model families, their original methods and archived results; it preserves baseline and ablation evidence. Additional reports: [curve transfer](Q3_Curve_Transfer_Extra_Trees.md), [gradient boosting](Q3_HistGradientBoosting.md), [stage experts](Q3_Stage_Aware_Prediction_V1.md). A local copy of the [timebase closure](FIFTH_HEAT_TIMEBASE_CLOSURE.md) is included for standalone reading.
+
+## Q2 comprehensive archive
+
+[Q2_Model_Archive.md](Q2_Model_Archive.md) is the main Q2 index. The [latest V2 final freeze](Q2_3_V2_FINAL_VERIFICATION_AND_FREEZE.md) supersedes earlier delay conclusions. Original reports/literature are in Q2_Archive/; the [fifth-heat closure](FIFTH_HEAT_TIMEBASE_CLOSURE.md) supersedes historical timebase labels.

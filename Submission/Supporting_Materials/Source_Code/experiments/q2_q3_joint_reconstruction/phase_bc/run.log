@@ -1,0 +1,43 @@
+B1 process
+B1 spectrum
+B1 fusion
+B1 no_cross
+/mnt/data/furnace_bc/run_bc.py:154: DeprecationWarning: `trapz` is deprecated. Use `trapezoid` instead, or one of the numerical integration functions in `scipy.integrate`.
+  yhat=np.interp(grid,t,v[:,c+1]); err=yhat[miss]-yy[miss,c]; ct=np.trapz(yy[:,c],grid); est=np.trapz(yhat,grid)
+target conditional duration [np.float64(710.6795650957665), np.float64(763.0215530483365), np.float64(733.710032755599), np.float64(757.1751551597716), np.float64(740.1905048726439)] median 740.1905048726439
+          heat  balanced_accuracy  macro_f1  recall_H1  recall_H2-R  recall_H2-B-short  recall_H2-B-long  recall_H2-S
+view                                                                                                                 
+fusion     8.0              0.985  0.984984        1.0        0.965               0.98             0.985        0.995
+no_cross   8.0              0.984  0.984022        1.0        0.960               0.98             0.985        0.995
+process    8.0              0.985  0.984980        1.0        0.965               0.98             0.985        0.995
+spectrum   8.0              0.204  0.111440        0.3        0.080               0.04             0.295        0.305
+heat                            8.000000
+rep                            99.500000
+endpoint_preserved              0.500000
+retention                       0.521745
+true_duration                 718.600000
+span_duration                 718.137500
+estimate_duration             720.131250
+mean_flow_duration_error       20.014787
+duration_covered                0.600000
+duration_width                 40.439004
+uniform_mae                    11.773891
+joint_mae                       9.384303
+known_duration_uniform_mae      5.612013
+position_coverage               0.697628
+position_width                 25.978195
+    view  excluded_heat       pred  confidence  distance  distance_threshold  reject  p_H1   p_H2-R  p_H2-B-short  p_H2-B-long   p_H2-S
+ process              0       H2-R    0.487500  0.242188            1.125353    True   0.0 0.487500      0.462083     0.003125 0.047292
+spectrum              0  H2-B-long    0.443646  0.113262            1.794485    True   0.0 0.195357      0.232247     0.443646 0.128750
+  fusion              0 H2-B-short    0.493125  0.305792            1.113685    True   0.0 0.449896      0.493125     0.000000 0.056979
+no_cross              0       H2-R    0.468021  0.278318            1.166654    True   0.0 0.468021      0.464896     0.000000 0.067083
+                        mae      rmse  integral_rel_error
+axis          gas                                        
+joint_est     CO   1.268790  2.420773            0.011841
+              CO2  0.422321  0.801506            0.007293
+oracle        CO   0.083462  0.221814            0.000194
+              CO2  0.035984  0.098220            0.000172
+uniform_est   CO   1.609682  3.025492            0.016596
+              CO2  0.582859  1.068564            0.012695
+uniform_known CO   0.775020  1.370803            0.011944
+              CO2  0.330274  0.640572            0.008162

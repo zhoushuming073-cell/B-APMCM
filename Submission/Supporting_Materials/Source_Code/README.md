@@ -30,3 +30,7 @@ The global `requirements.lock.txt` is a Windows-resolved environment; the archiv
 ## Q3 selected models
 
 [Six-model index](../Mathematical_Models/Q3_Model_Ranking.md). Additional run instructions: [V5](experiments/q3_v5_causal_spectral/), [stage experts](experiments/q3_stage_aware_v1/), [gradient boosting](experiments/q3_boosted_curve/). Existing core models remain unchanged. V5 cache reconstruction and the path-adapted boosting runner have not been numerically rerun.
+
+## Q2 complete available source archive
+
+[Q2 index](../Mathematical_Models/Q2_Model_Archive.md) covers all root Q2 experiment directories, shared modules and configs, including [V2 regime delay](experiments/q2_regime_delay_v2/) and [joint A/B/C](experiments/q2_q3_joint_reconstruction/). Original historical scripts may require explicit paths or prior derived inputs. E2/E6 full runners were absent in the source snapshot. No complete independent rerun performed.

@@ -8,7 +8,7 @@ from scipy.interpolate import PchipInterpolator
 from numpy.lib.stride_tricks import sliding_window_view
 
 ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / 'Source_Code'))
 from experiments.q2_instantaneous_flow.v4.run import run as run_flow
 from experiments.q2_anomaly_review.v1.run import run as run_anomaly
 
