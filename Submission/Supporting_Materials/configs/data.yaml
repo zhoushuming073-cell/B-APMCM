@@ -4,6 +4,9 @@ workbooks: data/raw/official/workbooks
 spectral_cache: data/interim/extracted/spectra
 process_input: data/interim/extracted/process.csv
 problem_statement: Processed_Data/metadata/problem_source.txt
+# Legacy H0 compatibility value used by existing extraction/Q1 timestamp code.
+# It is not a universal official timebase for the fifth heat after the 2026-11-29 closure.
+# Current formal fifth-heat hypotheses are H1/H2; H0 is retained for historical reproduction only.
 sample_interval_s: 0.5
 expected_heats: 10
 expected_records: 13589
