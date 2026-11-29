@@ -1,36 +1,51 @@
-# 2026 APMCM B 题研究仓库
+# 2026 APMCM B 题｜研究与交付归档
 
-本仓库用于 2026 年 APMCM B 题的建模、实验、复核与竞赛材料整理，研究对象为转炉火焰光谱、供氧过程及 CO/CO₂ 烟气观测通道。仓库保存原始数据审计、连续重构方法、实验代码、冻结结果、研究报告和支撑材料。
+**项目于 2026 年 11 月 30 日结项。** 本仓库记录转炉炉口火焰光谱、供氧过程与 CO/CO₂ 烟气观测通道的建模研究。正式论文和支撑材料已发布到 GitHub Release。后续可按本页索引查阅和复算。
 
-正式分析使用更正版十个炉次，共 **13,589 行、每行 2,047 个原生光谱通道**。研究结论、证据等级和未决事项以 [研究状态总账](RESEARCH_STATUS.md) 为准；赛事支撑材料的当前执行范围以 [SUPPORT_HANDOFF](Submission/Supporting_Materials/SUPPORT_HANDOFF.md) 和 [放行清单](Submission/RELEASE_CHECKLIST.md) 为准。
+## 正式交付
 
-> **当前交付状态（2026-11-29）** 支撑包已完成验收。Q2.3 正式交付采用 V2。现有论文、阅读版和 LaTeX 源稿仍对应较早的研究快照，赛事整套材料待放行。
+| 文件 | 下载 |
+| --- | --- |
+| 英文论文，176 页 | [Bapmcm26314736.pdf](https://github.com/zhoushuming073-cell/B-APMCM/releases/download/apmcm-2026-b-final/Bapmcm26314736.pdf) |
+| 签署承诺书，单页 | [Bapmcm26314736cns.pdf](https://github.com/zhoushuming073-cell/B-APMCM/releases/download/apmcm-2026-b-final/Bapmcm26314736cns.pdf) |
+| 支撑材料 | [Bapmcm26314736fj.zip](https://github.com/zhoushuming073-cell/B-APMCM/releases/download/apmcm-2026-b-final/Bapmcm26314736fj.zip) |
+| AI 使用详情 | [AI 工具使用详情](https://github.com/zhoushuming073-cell/B-APMCM/releases/download/apmcm-2026-b-final/AI_Tool_Use_Details.pdf) |
 
-## 当前研究状态
+Release 中的 AI 披露下载名为 `AI_Tool_Use_Details.pdf`。支撑 ZIP 中的同一份文件使用正式中文名 `AI工具使用详情.pdf`。请认准表中四个具名附件。 [GitHub Release](https://github.com/zhoushuming073-cell/B-APMCM/releases/tag/apmcm-2026-b-final) · [交付索引](Submission/README.md) · [技术验收](Submission/QA/FINAL_QA_REPORT.md)
 
-| 研究线 | 状态 | 当前结论与限制 |
-| --- | --- | --- |
-| 第一问：光谱连续重构 | **F · 已封存** | 十炉全量复算；保守异常修复、饱和情景和双线性连续重构已冻结。模板估值不是真实峰顶，离线双向修复也不等于在线算法。 |
-| 第二问 2.1：过程曲线 | **F/H · 数值封存** | 非负积分 B 样条估计供氧通道，k2/PCHIP 重构烟气通道；51 个异常候选仅标记，原始数据未修改。CO/CO₂ 的真实单位仍待数据字典确认，通道积分不能直接称为绝对排放量。 |
-| 第二问 2.2：非时滞关系 | **F/H · 维持封存** | 累计耗氧—烟气通道关系及阶段边际结果保留；物理解释受单位问题限制，不再扩展同批数据上的模型搜索。 |
-| 第二问 2.3：工况条件时滞 V2 | **F/H · 重新封存** | 最终复核未稳健识别“高流量对应更短时滞”，也未识别绝对物理输运时滞。互相关峰位仅表示表观/有效响应偏移，不能当作管道运输时间。V1 仅保留历史说明。 |
-| 第三问：烟气通道预测 | **E/H · 探索性** | 已比较光谱融合、曲线迁移、残差树、神经网络、梯度提升和阶段专家。CO 梯度提升、CO₂ 残差树及阶段专家仍是候选，不是最终模型；十炉反复探索不构成独立外部验证。 |
-| 第五炉时基与缺失机制 | **F/H · 专项终止** | H0 退出正式分析，仅留历史记录；H1/H2 为当前双情景。H2 是证据相对更强的机制解释，不是已确认的真实时间轴。C 阶段未通过预登记门槛，不进行逐帧时间轴恢复。 |
-| H1/H2 支撑验证 | **阶段性完成** | 已完成选定核心流程复跑、主要结果核验及 E2/E6 独立重实现；支撑包已验收，全部历史候选复算和论文更新另行记录。 |
+## 研究结论
 
-**证据等级：** F = 已封存；E = 探索性实证；H = 待验证假设；P = 待完成。封存表示研究决策和版本被冻结，不代表物理真值已被独立确认。
+正式分析采用更正版的 10 个炉次，共 **13,589 条观测**，每条包含 **2,047 个原生波长通道**。第五炉 `6C02057` 在 H1 和四个 H2 候选时基下分别检验，真实缺帧过程和逐帧时间戳仍不可识别。
 
-第五炉的现行口径以 [时基专项最终封存决定](reports/final/FIFTH_HEAT_TIMEBASE_CLOSURE.md) 为准。H1/H2 的候选轴、模型复算和证据边界见 [H1/H2 阶段性验证报告](Submission/Supporting_Materials/Mathematical_Models/H1_H2_Delivery_Validation.md) 与 [独立复跑报告](Submission/Supporting_Materials/Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md)。
+| 问题 | 采用的模型与结论 |
+| --- | --- |
+| Q1 光谱重构 | 在原生网格上进行多尺度筛查、保守修复与双线性连续重构，生成十炉光谱曲面。饱和点的模板估值按情景解释。 [光谱重构](Submission/Supporting_Materials/Mathematical_Models/Q1_Spectral_Reconstruction.md) |
+| Q2.1 过程曲线 | 用非负积分 B 样条估计供氧，用局部均值和 PCHIP 重构及积分烟气通道。烟气通道单位存在口径差异，积分按通道累计量解释。 [过程曲线模型](Submission/Supporting_Materials/Mathematical_Models/Q2_1_Gas_Curve_Reconstruction.md) |
+| Q2.2 氧剂量关系 | 在共同氧剂量范围内比较十炉的阶段响应。CO 后段维持高位，CO₂ 在第二阶段较高。 [H1/H2 结果](Submission/Supporting_Materials/Results/Delivery_Validation_H1_H2/Q2/relationships_summary.csv) |
+| Q2.3 工况与时滞 | 采用 V2 长窗口和工况内配对分析。十炉结果未稳健支持流量升高时表观时滞缩短，绝对物理输运时滞仍不可识别。 [V2 答题口径](Submission/Supporting_Materials/Mathematical_Models/Q2_3_Final_Delivery.md) |
+| Q3 跨炉预测 | 只使用发布时可获得的信息，采用嵌套十炉留一验证。H1 下训练折标定提前量为 13–14 秒。无反馈时，CO 全融合与 CO₂ 初始光谱先验的炉均 R² 分别为 **0.8690**、**0.6966**。5 秒反馈时，两者分别为 **0.9750**、**0.9313**。 [统一比较数据](Submission/Supporting_Materials/Supplementary_Experiments/Figure_Assets/figures_data/fig12_q3_unified_model_comparison.csv) |
 
-## 数据与可复现环境
+Q3 的两种反馈条件拥有不同的信息集。上述结果来自同一批十炉的回顾性样本外验证，适用边界详见 [封存研究总账](RESEARCH_STATUS.md)。
 
-官方更正版数据位于 `data/raw/official/Data.zip`，由 Git LFS 管理。SHA-256：
+## 仓库导航
 
-```text
-cb662ce5ea17c247d0733ec8a4245fec37abf82d823a0ddc08597b300d95a727
-```
+| 目录 | 内容 |
+| --- | --- |
+| [Submission](Submission/README.md) | 正式交付文件、支撑材料、LaTeX 源包及验收记录 |
+| [data](data/README.md) | 官方原始附件、工作簿、数据审计和校验值 |
+| [docs](docs/README.md) | 赛题与规则、方法说明、实验协议 |
+| [experiments](experiments/README.md) | 按问题组织的实验入口和历史比较 |
+| [results](results/README.md) | 冻结结果、图表和证据索引 |
+| [reports](reports/README.md) | 最终研究报告、工作记录和论文材料导航 |
+| [src/apmcm](src/apmcm/) · [configs](configs/) | 研究源码与运行配置 |
+| [scripts](scripts/) · [tests](tests/) | 校验、批量运行、重绘和测试 |
+| [archive](archive/README.md) | 早期工程和实验快照 |
 
-以下命令在仓库根目录运行。依赖锁文件针对 Windows / CPython 3.13 环境解析：
+## 复现与验收
+
+查阅 [支撑材料复现说明](Submission/Supporting_Materials/REPRODUCIBILITY.md) 获取独立运行的输入、依赖和输出路径。Q3 图 9–15 的复现从官方附件生成逐点预测，再重绘图件。 [Q3 图件复现步骤](Submission/Supporting_Materials/Supplementary_Experiments/README.md#reproduce-q3-figures-and-the-h1-lead-grid-from-the-zip)
+
+研究代码的锁定依赖对应 Windows / CPython 3.13。从仓库根目录准备环境并运行数据校验和单元测试。
 
 ```powershell
 git lfs pull
@@ -40,79 +55,8 @@ python scripts/verify_data.py
 python -m pytest
 ```
 
-如果只需运行已封存的主要专项，可使用：
+正式支撑 ZIP 的文件白名单、校验值和结果总账可单独验证。
 
 ```powershell
-python experiments/q1_spectral_reconstruction/run.py
-python scripts/verify_q1_outputs.py
-python experiments/q2_finalization/run.py
-python experiments/q2_relationship_study/run.py
-python experiments/q2_lag_robustness/run.py
-python experiments/q2_stage_matched_lag/v1/run.py
-python experiments/q2_stage_matched_lag/v2/power_identifiability.py
+python Submission/validate_delivery.py --zip Submission/Final_Release/Bapmcm26314736fj.zip
 ```
-
-Q2.3 V2 的 E1 供氧工况审计：
-
-```powershell
-python experiments/q2_regime_delay_v2/e1.py
-```
-
-批量入口仅覆盖脚本显式注册的专项，不代表仓库内全部实验：
-
-```powershell
-python scripts/run_all.py --help
-python scripts/run_all.py q2_optimized
-python scripts/run_all.py q3_spectral_gas_prediction
-python scripts/run_all.py
-python scripts/build_figures.py
-```
-
-批量复算写入各实验的 `rerun/` 目录；重绘图形写入 `results/rebuilt_figures/`，不会覆盖已冻结结果。未独立复核的探索性实验不会自动加入默认批量运行。各专项的完整输入、参数、输出和限制，以对应实验 README 与报告为准。
-
-## 研究导航
-
-| 内容 | 主要入口 |
-| --- | --- |
-| 最新研究状态与决策 | [RESEARCH_STATUS.md](RESEARCH_STATUS.md) |
-| 数据审计与校验 | [正式数据](data/raw/official/Data.zip) · [审计表](data/metadata/audit.csv) · [SHA-256 清单](data/metadata/checksums.sha256) |
-| 第一问：光谱重构 | [封存记录](reports/final/q1/第一问封存记录.md) · [实验入口](experiments/q1_spectral_reconstruction/README.md) · [十炉复算汇总](results/q1/finalization/q1_full_reconstruction_summary.csv) |
-| 第二问 2.1：过程曲线 | [正式封存报告](reports/final/Q2_1_FINAL_FREEZE.md) · [复算入口](experiments/q2_finalization/) · [流量 V4](experiments/q2_instantaneous_flow/v4/) |
-| 第二问 2.2：耗氧—烟气关系 | [最终研究报告](reports/final/Q2_2_FINAL_RELATIONSHIP_STUDY.md) · [补充稳健性检验](reports/final/Q2_2_LAG_HYPOTHESIS_ROBUSTNESS.md) |
-| 第二问 2.3：V2 时滞复核 | [V2 最终复核与重新封存](reports/final/Q2_3_V2_FINAL_VERIFICATION_AND_FREEZE.md) · [实验入口](experiments/q2_regime_delay_v2/) |
-| 第三问：预测模型与物理审计 | [梯度提升报告](reports/working/第三问梯度提升追加实验20个R2.md) · [曲线迁移报告](reports/working/第三问异质性曲线机器学习与方差.md) · [阶段专家报告](reports/working/Q3_STAGE_AWARE_PREDICTION_V1.md) · [单位与物理化学审计](reports/working/Q3_PHYSICAL_CHEMISTRY_AUDIT_V2.md) |
-| 第五炉时基与缺失机制 | [最终封存决定](reports/final/FIFTH_HEAT_TIMEBASE_CLOSURE.md) · [联合逆向恢复专项](experiments/q2_q3_joint_reconstruction/README.md) |
-| H1/H2 核心复跑与 Q2.3 V2 验证 | [复跑报告](Submission/Supporting_Materials/Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md) · [执行入口](Submission/Supporting_Materials/Source_Code/experiments/delivery_validation_h1_h2/README.md) |
-| E2/E6 独立重实现 | [独立实现与隔离环境验证报告](Submission/Supporting_Materials/Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md) |
-| Q1/Q2.1 附录图件 | [图件清单与口径说明](Submission/Supporting_Materials/Figures/appendix/figure_manifest.md) |
-| 竞赛支撑材料交接 | [交接说明](Submission/Supporting_Materials/SUPPORT_HANDOFF.md) · [交付目录说明](Submission/README.md) · [最终放行清单](Submission/RELEASE_CHECKLIST.md) |
-
-## 交付状态与使用边界
-
-支撑材料包含 H1/H2 核心复跑、Q2.3 V2、E2/E6 独立重实现及 Q1/Q2.1 附图。H2 是条件敏感性情景。Q3 历史结果和选定集成模型的 H1/H2 复算分别索引。原论文的研究快照仍待更新。验收范围见[交付目录](Submission/README.md)和[放行清单](Submission/RELEASE_CHECKLIST.md)。
-
-## 目录结构
-
-| 目录 | 职责 |
-| --- | --- |
-| `configs/` | 数据位置、模型参数、实验输入与复算配置 |
-| `docs/` | 赛题资料、官方规范、方法与验证协议 |
-| `data/` | 原始附件、提取数据、处理数据及审计 |
-| `src/apmcm/` | 数据读取和 Q1–Q3 核心代码 |
-| `experiments/` | 各专项的独立运行入口与说明 |
-| `results/` | 实验输出、冻结表格和图形 |
-| `reports/` | 工作报告、最终报告和论文材料占位目录 |
-| `Submission/` | 竞赛论文历史快照、支撑材料交接区与放行清单 |
-| `archive/` | 迁移前交付包、被替代实验及历史材料 |
-| `scripts/` | 数据校验、批量运行和图形构建脚本 |
-| `tests/` | 自动化测试 |
-
-## 研究与 Git 协作约定
-
-- `main` 是长期维护和集成分支；有明确隔离需求时再建立短期专项分支。
-- 新实验必须记录数据版本、信息集、验证协议、运行入口、输出路径、证据等级和复跑状态。
-- 已封存结果不直接覆盖；模型或口径变更时建立新版本并说明原因。
-- 严格区分冻结结论、探索性结果、待验证假设和历史对照；同一批十炉上的多轮调参不能包装成独立验证。
-- Q3 预测特征必须遵守发布时间的信息边界；不能使用未来观测、整炉归一化或最终累计耗氧构造实时输入。
-- CO/CO₂ 单位未核实前，统一称为烟气观测通道；不宣称绝对流量、绝对排放量或完整物质守恒结论。
-- 新增研究专项时，同步更新 [研究状态总账](RESEARCH_STATUS.md)、对应实验说明和本页导航。

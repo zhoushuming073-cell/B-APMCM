@@ -1,7 +1,9 @@
-# 研究决策记录
+# 结项研究决策
 
-- 正式原始数据使用更正版 Data.zip。附件 1 的 CO₂ 和 CO 标签均有有效变化，正式分析覆盖十炉。旧文件及历史结论可从归档追溯。[原始数据校验](../data/metadata/checksums.sha256)
-- 主时间尺度遵循题面 0.5 s/行。第五炉 6C02057 的 1 s/行口径用于敏感性分析。[时基审计](../reports/final/timebase_audit/APMCM_Timebase_Audit_Report.pdf)
-- 第一问采用原生网格筛查与双向模板修复情景。上限点单列，真实峰顶缺独立真值。[第一问模型与实验证据](../reports/working/2026%20APMCM%20B题——第三版数学模型与实验证据.md)
-- 第二问保留零时滞和固定时滞基准。流量驱动动态时钟作为待比较的条件情景。[优化实验报告](../reports/final/q2_optimized/Q2_report.pdf)
-- 第三问的全局、炉次修正及专家模型等材料为研究记录。逐炉可复现预测的验收条件见[第三问项目指南](../reports/working/THIRD_QUESTION_PROJECT_GUIDE.md)。
+2026 年 11 月 30 日归档。决策证据见 [研究状态总账](../RESEARCH_STATUS.md) 和 [正式论文](../Submission/Final_Release/Bapmcm26314736.pdf)。
+
+1. 使用官方更正版十炉数据，并保留原生波长网格和原始观测。 [校验值](../data/metadata/checksums.sha256)
+2. 采用 H1 和四种 H2 条件时基，H0 留作历史比较。第五炉的真实缺帧位置和时钟仍不可识别。 [第五炉封存](../reports/final/FIFTH_HEAT_TIMEBASE_CLOSURE.md)
+3. Q1 按离线光谱重构评价。保守修复、截顶数据和连续插值分别报告。 [Q1 模型](../Submission/Supporting_Materials/Mathematical_Models/Q1_Spectral_Reconstruction.md)
+4. Q2 将过程重构、氧剂量统计和 V2 时滞对应到不同证据。气体通道积分和表观时滞按条件解释。 [模型总账](../Submission/Supporting_Materials/Mathematical_Models/FINAL_MODEL_REGISTER.md)
+5. Q3 采用嵌套按炉留一与发布时点的信息边界。正式比较保留无反馈、5 秒和 15 秒反馈，固定提前量网格作为敏感性分析。 [Q3 证据与复现](../Submission/Supporting_Materials/Supplementary_Experiments/README.md)

@@ -1,6 +1,6 @@
-# 竞赛放行清单
+# 竞赛交付核对记录
 
-**当前状态 `BLOCKED_PENDING_HUMAN_INPUT`。** 支撑包可以审阅，整套提交材料待队员定稿。
+**2026 年 11 月 30 日结项。** 四份交付附件已通过技术验收并归档至 [GitHub Release](https://github.com/zhoushuming073-cell/B-APMCM/releases/tag/apmcm-2026-b-final)。以下保留验收结果和需由队员核对的记录，赛氪提交情况以平台回执为准。
 
 - [x] 支撑材料按正确的 B 题与队号命名，ZIP 的成员、CRC、逐文件哈希和验收收据一致。
 - [x] 支撑包由显式白名单构建，原始工作簿、缓存、历史提交快照和签署版承诺书留在包外。

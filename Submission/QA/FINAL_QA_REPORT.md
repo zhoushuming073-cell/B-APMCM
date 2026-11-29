@@ -1,6 +1,6 @@
 # Submission 技术验收
 
-**支撑包技术验收通过。赛事整套材料状态 `BLOCKED_PENDING_HUMAN_INPUT`。** 新版英文论文已同步 AI 工具声明，待队员确认定稿和完整使用记录。
+**技术验收通过，材料已随项目结项在 GitHub 归档。** 自动验收的 `BLOCKED_PENDING_HUMAN_INPUT` 状态仍记录人工环节，赛氪提交以平台回执为准。 [正式 Release](https://github.com/zhoushuming073-cell/B-APMCM/releases/tag/apmcm-2026-b-final)
 
 ## 可复核成果
 
@@ -24,6 +24,6 @@
 | 自动化测试 | `python -B -m pytest Source_Code/tests -q -p no:cacheprovider` 共 17 项通过。 |
 | Q2 核心复跑 | `run_validation.py --part q2` 从更正数据输出 4 张表，键与字段一致，最大绝对数值差 (6.56×10^{-12})。其中候选轴和描述性时滞表逐数值一致。 |
 | V2 运行入口 | 从解压源码成功执行 E1，使用新复跑的过程输入和冻结 V4 校准摘要。 |
-| 赛事放行 | `validate_delivery.py --ready --zip ...` 按当前状态返回 2，等候人工材料。 |
+| 赛事放行 | `validate_delivery.py --ready --zip ...` 按当前状态返回 2，保留人工确认标记。 |
 
-Q2.1 原观测网格积分阈值在四个 H2 候选上未通过，相关行保留在支撑包。Q3 的本轮复跑在 Windows CPython 3.13.7 完成。查阅 [人工待办](RELEASE_BLOCKERS.md) 和 [Q3 复现命令](../Supporting_Materials/Supplementary_Experiments/README.md#reproduce-q3-figures-and-the-h1-lead-grid-from-the-zip)。
+Q2.1 原观测网格积分阈值在四个 H2 候选上未通过，相关行保留在支撑包。Q3 的本轮复跑在 Windows CPython 3.13.7 完成。查阅 [人工核对记录](RELEASE_BLOCKERS.md) 和 [Q3 复现命令](../Supporting_Materials/Supplementary_Experiments/README.md#reproduce-q3-figures-and-the-h1-lead-grid-from-the-zip)。

@@ -1,3 +1,3 @@
-# 承诺书与控制页
+# 已签署承诺书
 
-待正式交付。官方空白模板和提交要求保存在[竞赛文档](../../../docs/competition/)。
+签署版承诺书以单独的单页 PDF 归档。 [签署版](../../../Submission/Final_Release/Bapmcm26314736cns.pdf) · [官方模板](../../../docs/competition/templates/) · [正式交付索引](../../../Submission/README.md)

@@ -1,16 +1,17 @@
-# 2026 APMCM B 题｜竞赛交付
+# 2026 APMCM B 题｜正式交付与复现
 
-队号 `apmcm26314736`。支撑材料按官方文件名准备并单独验收。整体状态见 [Release Checklist](RELEASE_CHECKLIST.md)。
+队号 `apmcm26314736`。交付材料于 2026 年 11 月 30 日随项目结项归档。GitHub Release 保存四份已验收的附件。 [GitHub Release](https://github.com/zhoushuming073-cell/B-APMCM/releases/tag/apmcm-2026-b-final) · [仓库内正式文件](Final_Release/README.md)
 
-| 赛氪提交项 | 赛事文件名 | 状态 |
-| --- | --- | --- |
-| 英文论文 | [Bapmcm26314736.pdf](Final_Release/Bapmcm26314736.pdf) | 正式论文（共 176 页：第 1 页摘要，第 2 页目录，第 3–23 页正文与参考文献，第 24–26 页附录 A–D，第 27–176 页完整匿名源码附录）。[紧凑审阅稿](Reading_copy_optimized.pdf) · [可编辑 LaTeX 源包](Manuscript_Source/Paper_source.zip) |
-| 签署控制页／承诺书 | [Bapmcm26314736cns.pdf](Final_Release/Bapmcm26314736cns.pdf) | 已归档队员签署的单页 PDF。 |
-| 支撑材料（可选） | `Bapmcm26314736fj.zip` | 已整合全部新增灵敏度实验与图件复现资产（文件清单内嵌于 ZIP）：[支撑 ZIP](Final_Release/Bapmcm26314736fj.zip) · [验收收据](SUPPORT_PACKAGE_RECEIPT.json) · [SHA-256](SUPPORT_PACKAGE_SHA256.txt) |
-| AI 使用披露 | [AI工具使用详情.pdf](Final_Release/AI工具使用详情.pdf) | 采用队员提供的新版披露文档。 |
+| 交付文件 | 内容 |
+| --- | --- |
+| [Bapmcm26314736.pdf](Final_Release/Bapmcm26314736.pdf) | 英文论文共 176 页。第 1 页为摘要，第 2 页为目录，第 3–23 页为正文和参考文献，第 24–26 页为附录 A–D 的文字与索引，第 27–176 页为匿名源码附录。 |
+| [Bapmcm26314736cns.pdf](Final_Release/Bapmcm26314736cns.pdf) | 已签署的单页承诺书。 |
+| [Bapmcm26314736fj.zip](Final_Release/Bapmcm26314736fj.zip) | 正式支撑 ZIP，包含复现源码、图件、结果和逐文件清单。 |
+| [AI工具使用详情.pdf](Final_Release/AI工具使用详情.pdf) | AI 使用披露。Release 使用下载名 `AI_Tool_Use_Details.pdf`，ZIP 中的中文命名副本内容一致。 |
 
-**提交前检查**：摘要放在第一页并标明 B 题和队号。摘要与正文保留匿名性。英文正文与图表的版式、命名和大小按本届规则及实际上传栏核对。官方截止时间 **2026-11-30 09:00（北京时间）**。 [提交方式](https://m.saikr.com/contest/notice_detail/50843) · [论文规范与承诺书](https://m.saikr.com/contest/notice_detail/50844)
+## 论文与支撑材料索引
 
-- [支撑材料源目录](Supporting_Materials/README.md)可按问题查找模型、结果、图件和复现入口。
-- [验收记录与人工待办](QA/FINAL_QA_REPORT.md)说明当前技术检查范围。
-- [历史档案](Archive/README.md)保留旧论文、旧 ZIP、历史图件与被替代的支撑资产。
+- [26 页论文阅读版](Reading_copy_optimized.pdf) · [可编辑 LaTeX 源包](Manuscript_Source/Paper_source.zip) · [正式图件](Figures/README.md)
+- [支撑材料索引](Supporting_Materials/README.md) · [复现说明](Supporting_Materials/REPRODUCIBILITY.md) · [数值结果总账](Supporting_Materials/FINAL_RESULTS_REGISTER.csv)
+- [技术验收报告](QA/FINAL_QA_REPORT.md) · [验收收据](SUPPORT_PACKAGE_RECEIPT.json) · [ZIP SHA-256](SUPPORT_PACKAGE_SHA256.txt) · [交付核对记录](RELEASE_CHECKLIST.md)
+- [历史归档](Archive/README.md) · [官方提交方式](https://m.saikr.com/contest/notice_detail/50843) · [论文规范](https://m.saikr.com/contest/notice_detail/50844)
