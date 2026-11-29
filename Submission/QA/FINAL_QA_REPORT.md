@@ -1,13 +1,13 @@
 # Submission 技术验收
 
-**支撑包技术验收通过。赛事整套材料状态 `BLOCKED_PENDING_HUMAN_INPUT`。** 新版英文论文已编排，待队员确认科学内容和完整 AI 使用声明。
+**支撑包技术验收通过。赛事整套材料状态 `BLOCKED_PENDING_HUMAN_INPUT`。** 新版英文论文已同步 AI 工具声明，待队员确认定稿和完整使用记录。
 
 ## 可复核成果
 
 - 基线 `f8403ec3e3a2c454f19c179cfa21656ba0948bd3`。679 个原路径均有去向，655 个原件字节一致。其余 24 个现行 Markdown 和 Python 文件更新了索引、相对路径或验收入口。冻结数值、图件和旧提交包字节保持原样。 [盘点](INVENTORY_SUMMARY.md) · [迁移清单](MIGRATION_MAP.csv)
 - [正式支撑 ZIP](../Final_Release/Bapmcm26314736fj.zip)来自提交 `3ef43fe31f049b6ce1b4a5d815d42ed2a98088ab`，含 287 个载荷文件及 1 份内嵌清单，共 7,225,086 字节。已核对 CRC、干净解压后的逐文件 SHA-256、白名单和外部收据。 [白名单](../Supporting_Materials/release_manifest.json) · [SHA-256](../SUPPORT_PACKAGE_SHA256.txt) · [验收收据](../SUPPORT_PACKAGE_RECEIPT.json)
-- [正式论文](../Final_Release/Bapmcm26314736.pdf)共 178 页，摘要及目录为第 1–2 页，正文及参考文献为第 3–23 页，附录自第 24 页起。PDF SHA-256 为 `eb26093306ff4fa93e450d037ee3faaff75cf70280cf906b8801f1bf6716f7c0`。
-- ZIP 内仅有一份 AI 披露文件，和 [独立提交的 AI 工具使用详情](../Final_Release/AI工具使用详情.pdf)逐字节相同。清查了 ZIP 内全部 39 份 Markdown、文件名和可检索 PDF 文本。140 项实验数据、结果、图件或运行脚本逐字节核对通过。数值总账的变化限于状态和索引文字。
+- [正式论文](../Final_Release/Bapmcm26314736.pdf)共 178 页，摘要及目录为第 1–2 页，正文及参考文献为第 3–23 页，附录自第 24 页起。PDF SHA-256 为 `f4c116b2d2a4309d88fe3f348eacf8e72f26ec93c1301b9285bb0977a4338abf`。
+- ZIP 内仅有一份 AI 披露文件，和 [独立提交的 AI 工具使用详情](../Final_Release/AI工具使用详情.pdf)逐字节相同。正式论文参考文献和附录 C 中的三个工具版本与该披露一致。清查了 ZIP 内全部 39 份 Markdown（含 18 份 README）、文件名和可检索 PDF 文本。140 项实验数据、结果、图件或运行脚本逐字节核对通过。数值总账的变化限于状态和索引文字。
 
 ## 运行记录
 

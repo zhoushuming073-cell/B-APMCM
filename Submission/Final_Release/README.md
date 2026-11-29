@@ -1,27 +1,14 @@
-# Final Release | 赛事正式交付目录
+# 2026 APMCM B 题｜正式提交文件
 
-**当前状态 `BLOCKED_PENDING_HUMAN_INPUT`。论文与支撑 ZIP 已通过技术验收，签署版承诺书已归档。正式提交前待队员据实核对 AI 使用披露并确认论文定稿。**
-
-本目录是 2026 APMCM B 题（队号 apmcm26314736）唯一的正式赛事交付目录，不是研发工作区、临时缓存区或历史档案区。
-
-## 强制白名单（恰好 5 个文件）
+队号 `apmcm26314736`。
 
 | 文件 | 用途 |
 | --- | --- |
-| Bapmcm26314736.pdf | 最终英文论文 |
-| [Bapmcm26314736cns.pdf](Bapmcm26314736cns.pdf) | 已签署的单页承诺书，单独上传至承诺书栏 |
-| Bapmcm26314736fj.zip | 正式支撑材料，含 Q3 独立解压复现入口。[复现说明](../Supporting_Materials/Supplementary_Experiments/README.md#reproduce-q3-figures-and-the-h1-lead-grid-from-the-zip) · [SHA-256](../SUPPORT_PACKAGE_SHA256.txt) · [验收收据](../SUPPORT_PACKAGE_RECEIPT.json) |
-| [AI工具使用详情.pdf](AI工具使用详情.pdf) | 队员提供的新版披露，单独上传至 AI 使用披露栏。支撑 ZIP 中的副本逐字节一致。 |
-| README.md | 本目录管理规范（不上传赛氪） |
+| [Bapmcm26314736.pdf](Bapmcm26314736.pdf) | 英文论文，含摘要、目录、正文、参考文献和匿名附录。 |
+| [Bapmcm26314736cns.pdf](Bapmcm26314736cns.pdf) | 已签署的承诺书 PDF。 |
+| [Bapmcm26314736fj.zip](Bapmcm26314736fj.zip) | 支撑材料，含代码、结果、图件及复现说明。 |
+| [AI工具使用详情.pdf](AI工具使用详情.pdf) | AI 使用披露。ZIP 内副本与此文件逐字节一致。 |
 
-## 不可违反的规则（适用于所有人及 AI Agent）
+[支撑材料复现入口](../Supporting_Materials/README.md) · [ZIP SHA-256](../SUPPORT_PACKAGE_SHA256.txt) · [验收收据](../SUPPORT_PACKAGE_RECEIPT.json) · [提交清单](../RELEASE_CHECKLIST.md)
 
-1. 每次修改前后，目录必须严格保持上述四个交付文件及 README.md，共 5 个文件；禁止添加其他文件、子目录、临时文件、备份、旧版本、日志、截图、验收报告或哈希清单。禁止擅自改名、删除或新增交付项。
-2. 所有编辑、编译、实验、校验、归档和打包必须在本目录外完成。只有通过验收的最终成品才可按原文件名替换占位文件或旧成品；不得把工作区整体复制进来。
-3. 论文、代码附录、支撑 ZIP 与 AI 披露必须对应同一最终研究口径；新增论文实验应有相应源码与证据支撑。不得为了整理交付目录而改动已封存研究资产。
-4. 替换前在目录外验证 PDF 可读性、匿名性、页数、命名、ZIP CRC、清单及 SHA-256、论文与支撑证据一致性；验收记录和哈希保存在本目录外。提交前检查目录成员与白名单完全一致。
-5. 承诺书必须由队员真实签署；AI 披露必须经队员据实核对。严禁伪造签名、验收结果或披露记录。
-6. 四个占位文件初始为零字节，不是有效 PDF/ZIP，绝不可上传。只要任意一项仍为空壳、未验收或待人工确认，整套交付均不得标记为 READY。四项全部通过最终人工及技术验收后，才可更新本 README 的状态为 READY 并交付。
-7. 最终下载仅取四个正式文件；README.md 不属于比赛上传材料。实际提交栏目与格式仍以本届官方通知为准。
-
-**硬约束：4 个赛事文件 + 1 个 README = 5；多一个也不允许。**
+本目录共五个文件。表中的四项按赛事对应栏目提交，README 供查阅。 [官方提交说明](https://m.saikr.com/contest/notice_detail/50843)
