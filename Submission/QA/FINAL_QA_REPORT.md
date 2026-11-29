@@ -1,12 +1,12 @@
 # Submission 技术验收
 
-**支撑包技术验收通过。赛事整套材料状态 `BLOCKED_PENDING_HUMAN_INPUT`。** 本轮按要求仅整理 `Submission/`，队员负责新版论文。
+**支撑包技术验收通过。赛事整套材料状态 `BLOCKED_PENDING_HUMAN_INPUT`。** 新版英文论文已编排，待队员确认科学内容和完整 AI 使用声明。
 
 ## 可复核成果
 
 - 基线 `f8403ec3e3a2c454f19c179cfa21656ba0948bd3`。679 个原路径均有去向，655 个原件字节一致。其余 24 个现行 Markdown 和 Python 文件更新了索引、相对路径或验收入口。冻结数值、图件和旧提交包字节保持原样。 [盘点](INVENTORY_SUMMARY.md) · [迁移清单](MIGRATION_MAP.csv)
 - 候选 ZIP 来自提交 `cdfe70e1f149c746d37835c356f2da8cb1f5172c`，使用显式白名单。219 个载荷文件及 1 份内嵌清单，共 3,095,129 字节。执行了 CRC、干净解压、逐文件 SHA-256、白名单和外部收据检查。连续两次构建 ZIP 的 SHA-256 一致。 [白名单](../Supporting_Materials/release_manifest.json) · [验收收据](../SUPPORT_PACKAGE_RECEIPT.json)
-- 摘要页、文件命名、签署与匿名要求已记录在 [提交入口](../README.md)。新版论文由队员接入，旧稿留在历史快照。
+- [新版论文](../Bapmcm26314736.pdf)共 117 页。摘要第 1 页、目录第 2 页、正文和参考文献至第 13 页。解压[排版源包](../Manuscript_Source/Paper_source.zip)后重新编译，117 页文本和半尺度像素渲染均与交付 PDF 一致。PDF SHA-256 为 `742e64b991bbbdbc6d219c0663869be07fcd60ff03464e445beee052750c77a7`。刊印版源码匿名处理了一处仓库账号。
 
 ## 运行记录
 

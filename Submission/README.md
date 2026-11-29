@@ -4,7 +4,7 @@
 
 | 赛氪提交项 | 赛事文件名 | 状态 |
 | --- | --- | --- |
-| 英文论文 | `Bapmcm26314736.pdf` | 队员正在撰写新版。定稿后放入本目录。 |
+| 英文论文 | [Bapmcm26314736.pdf](Bapmcm26314736.pdf) | H1/H2 英文审阅稿。第 1 页摘要，第 2 页目录，第 13 页结论与参考文献，第 14 页起为附录。[可编辑 LaTeX 源包](Manuscript_Source/Paper_source.zip) |
 | 签署控制页／承诺书 | `Bapmcm26314736cns.pdf` 或 `.jpg` | 由队员打印并签署英文姓名。 |
 | 支撑材料（可选） | `Bapmcm26314736fj.zip` | [支撑 ZIP](Bapmcm26314736fj.zip) · [验收收据](SUPPORT_PACKAGE_RECEIPT.json) · [SHA-256](SUPPORT_PACKAGE_SHA256.txt) |
 | AI 使用披露 | 以本届组委会通知和赛氪上传栏为准 | 队员按真实使用情况核对。历史草稿留在档案区。 |
