@@ -1,6 +1,6 @@
 # Final Release | 赛事正式交付目录
 
-**状态：PLACEHOLDERS_ONLY — 禁止上传空壳。**
+**状态：BLOCKED_PENDING_HUMAN_INPUT — `Bapmcm26314736.pdf`（178页）、`Bapmcm26314736fj.zip`（302载荷文件）与 `AI工具使用详情.pdf` 已更新为通过技术验收的定稿版；`Bapmcm26314736cns.pdf` 仍为零字节占位，须由队员真实签署并核对 AI 披露后方可标记 READY 并上传赛氪。**
 
 本目录是 2026 APMCM B 题（队号 apmcm26314736）唯一的正式赛事交付目录，不是研发工作区、临时缓存区或历史档案区。
 
