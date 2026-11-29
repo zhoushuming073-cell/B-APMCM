@@ -8,7 +8,8 @@
 - [x] 解压正式支撑包后，从官方附件重建 Q3 逐点预测，重绘图 9–15，并复算图 15 的 H1 网格。 [复现命令](Supporting_Materials/Grand_Prize_Optimization/README.md#reproduce-q3-figures-and-the-h1-lead-grid-from-the-zip)
 - [x] 新版英文稿已排版，十个正文章节和 20 项逐炉五秒反馈成绩已核对。图件采用 11 月 29 日版本，补绘了 H1 十炉曲面和六类过程曲线。
 - [ ] 队员复核科学解释、AI 辅助撰写内容及完整使用记录，确认最终采用的论文版本。
-- [ ] 队员核对 AI 使用记录和赛氪上传要求，签署真实控制页／承诺书。
+- [x] 队员签署控制页，已核对文件格式、题号、队号及签名栏。[签署版承诺书](Final_Release/Bapmcm26314736cns.pdf)
+- [ ] 队员核对 AI 使用记录和赛氪上传要求。
 - [ ] 队长在赛氪核对文件名、大小和提交截止时间，提交后保留系统确认。
 
 [当前验收](QA/FINAL_QA_REPORT.md) · [具体待办](QA/RELEASE_BLOCKERS.md) · [官方提交方式](https://m.saikr.com/contest/notice_detail/50843)

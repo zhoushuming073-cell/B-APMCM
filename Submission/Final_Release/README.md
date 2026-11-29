@@ -1,6 +1,6 @@
 # Final Release | 赛事正式交付目录
 
-**状态：BLOCKED_PENDING_HUMAN_INPUT — `Bapmcm26314736.pdf`（178页）、`Bapmcm26314736fj.zip`（302载荷文件）与 `AI工具使用详情.pdf` 已更新为通过技术验收的定稿版；`Bapmcm26314736cns.pdf` 仍为零字节占位，须由队员真实签署并核对 AI 披露后方可标记 READY 并上传赛氪。**
+**当前状态 `BLOCKED_PENDING_HUMAN_INPUT`。论文与支撑 ZIP 已通过技术验收，签署版承诺书已归档。正式提交前待队员据实核对 AI 使用披露并确认论文定稿。**
 
 本目录是 2026 APMCM B 题（队号 apmcm26314736）唯一的正式赛事交付目录，不是研发工作区、临时缓存区或历史档案区。
 
@@ -9,7 +9,7 @@
 | 文件 | 用途 |
 | --- | --- |
 | Bapmcm26314736.pdf | 最终英文论文 |
-| Bapmcm26314736cns.pdf | 队员真实签署的承诺书 |
+| [Bapmcm26314736cns.pdf](Bapmcm26314736cns.pdf) | 已签署的单页承诺书，单独上传至承诺书栏 |
 | Bapmcm26314736fj.zip | 正式支撑材料，含 Q3 独立解压复现入口。[复现说明](../Supporting_Materials/Grand_Prize_Optimization/README.md#reproduce-q3-figures-and-the-h1-lead-grid-from-the-zip) · [SHA-256](../SUPPORT_PACKAGE_SHA256.txt) · [验收收据](../SUPPORT_PACKAGE_RECEIPT.json) |
 | AI工具使用详情.pdf | 队员核对后的 AI 使用披露 |
 | README.md | 本目录管理规范（不上传赛氪） |
