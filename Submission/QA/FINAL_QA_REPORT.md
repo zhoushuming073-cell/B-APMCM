@@ -24,4 +24,4 @@
 | V2 运行入口 | 从解压源码成功执行 E1，使用新复跑的过程输入和冻结 V4 校准摘要。 |
 | 赛事放行 | `validate_delivery.py --ready --zip ...` 按当前状态返回 2，等候人工材料。 |
 
-Q2.1 原观测网格积分阈值在四个 H2 候选上未通过，相关行保留在支撑包。Q3 的本轮复跑在 Windows CPython 3.13.7 完成。查阅 [人工待办](RELEASE_BLOCKERS.md) 和 [Q3 复现命令](../Supporting_Materials/Grand_Prize_Optimization/README.md#reproduce-q3-figures-and-the-h1-lead-grid-from-the-zip)。
+Q2.1 原观测网格积分阈值在四个 H2 候选上未通过，相关行保留在支撑包。Q3 的本轮复跑在 Windows CPython 3.13.7 完成。查阅 [人工待办](RELEASE_BLOCKERS.md) 和 [Q3 复现命令](../Supporting_Materials/Supplementary_Experiments/README.md#reproduce-q3-figures-and-the-h1-lead-grid-from-the-zip)。

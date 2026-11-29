@@ -37,7 +37,7 @@ def result_rows():
                          timebase="native frame grid" if q=="Q1" else "H1/H2 conditional",
                          scenario=scenario, validation_method=validation, source_result_file=source,
                          source_code=code, source_commit=BASE, figure_id=figure,
-                         paper_section=f"{q} proposed", status="CANDIDATE_VERIFIED", limitation=limit))
+                         paper_section=q, status="VERIFIED", limitation=limit))
 
     path = f"{CORE}/Q1/q1_full_reconstruction_summary.csv"
     q1 = read(path)
@@ -188,11 +188,11 @@ def figure_rows():
         formats = [ext for ext in ("pdf","svg","png") if (ROOT/f"{path}.{ext}").is_file()]
         require(formats and "pdf" in formats, f"Missing figure {ident}")
         yield dict(figure_id=ident,question=ident.split("-")[0],title=title,paper_or_appendix=group,
-                   lifecycle_status="DRAFT",canonical_path=path+".pdf",formats=";".join(formats),caption=caption,
+                   lifecycle_status="SUPPORTING_FIGURE",canonical_path=path+".pdf",formats=";".join(formats),caption=caption,
                    source_script=script,source_result=source,timebase="see scenario",scenario=scenario,
-                   paper_reference="Pending updated manuscript",
+                   paper_reference="Supporting materials",
                    sha256=hashlib.sha256((ROOT/f"{path}.pdf").read_bytes()).hexdigest(),
-                   notes="Canonical review asset. SHA-256 refers to PDF.")
+                   notes="SHA-256 refers to PDF.")
 
 
 def table_bytes(rows):

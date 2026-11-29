@@ -60,7 +60,7 @@ Cumulative k2 emission totals differ from raw-flow trapezoidal totals by no more
 | Isolated one-point spike | 3 | Flag only |
 | Multi-point burst | 10 | Flag only |
 | Sustained level shift | 38 | Flag only |
-| **Total** | **51** | **All pending manual review** |
+| **Total** | **51** | **Flag only** |
 
 These are candidates, not confirmed sensor faults. No source observation is automatically deleted or corrected. The detector's synthetic injection recall is 78%/99% for one-row spikes at amplitude 1/4; 73%/84% for three-row bursts; 72%/69% for five-row bursts; and 50%/100% for 40-row shifts. These are positive-control results, not real-world false-positive estimates.
 

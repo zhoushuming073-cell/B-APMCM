@@ -17,4 +17,4 @@ The Q1 figure uses `q1_audit_counts.csv`, a frozen native-grid audit table. Tota
 1. H1 and H2 are scenario assumptions for the fifth heat, not recovered true timestamps.
 2. Under H2, irregular missing-record locations are not uniquely observed; assigning an exact physical-second axis would overstate identification.
 3. CO/CO2 remain native recorded channels. No absolute-flow or emissions interpretation is made because measurement semantics remain unresolved.
-4. These figures are supporting diagnostics, not a replacement for the frozen research reports or the final release checklist.
+4. These figures summarize the observed-grid screening decisions and process-curve diagnostics.

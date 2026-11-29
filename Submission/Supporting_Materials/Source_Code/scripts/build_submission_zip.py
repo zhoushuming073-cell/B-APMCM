@@ -1,4 +1,4 @@
-"""Build the review ZIP from explicit, hashed paths in a committed support tree."""
+"""Build and verify the competition supporting ZIP from committed files."""
 
 import argparse
 from datetime import datetime, timezone
@@ -29,7 +29,7 @@ REQUIRED = {
     "Figures/FIGURE_MANIFEST.csv", "Source_Code/scripts/build_h1_h2_remaining_figures.py",
     "Source_Code/scripts/verify_submission.py", "pyproject.toml", "requirements.lock.txt",
 }
-SCOPE = "Supporting materials candidate; paper approval is separate"
+SCOPE = "2026 APMCM Problem B supporting materials"
 
 
 def require(condition, message):

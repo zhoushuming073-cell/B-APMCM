@@ -3,9 +3,9 @@
 **当前状态 `BLOCKED_PENDING_HUMAN_INPUT`。** 支撑包可以审阅，整套提交材料待队员定稿。
 
 - [x] 支撑材料按正确的 B 题与队号命名，ZIP 的成员、CRC、逐文件哈希和验收收据一致。
-- [x] 支撑包由显式白名单构建，原始工作簿、缓存、历史提交快照和行政文件留在包外。
+- [x] 支撑包由显式白名单构建，原始工作簿、缓存、历史提交快照和签署版承诺书留在包外。
 - [x] 现行支撑证据采用 H1/H2 条件时基和 Q2.3 V2。模型、逐炉结果、英文图件及复跑入口均可追溯。
-- [x] 解压正式支撑包后，从官方附件重建 Q3 逐点预测，重绘图 9–15，并复算图 15 的 H1 网格。 [复现命令](Supporting_Materials/Grand_Prize_Optimization/README.md#reproduce-q3-figures-and-the-h1-lead-grid-from-the-zip)
+- [x] 解压正式支撑包后，从官方附件重建 Q3 逐点预测，重绘图 9–15，并复算图 15 的 H1 网格。 [复现命令](Supporting_Materials/Supplementary_Experiments/README.md#reproduce-q3-figures-and-the-h1-lead-grid-from-the-zip)
 - [x] 新版英文稿已排版，十个正文章节和 20 项逐炉五秒反馈成绩已核对。图件采用 11 月 29 日版本，补绘了 H1 十炉曲面和六类过程曲线。
 - [ ] 队员复核科学解释、AI 辅助撰写内容及完整使用记录，确认最终采用的论文版本。
 - [x] 队员签署控制页，已核对文件格式、题号、队号及签名栏。[签署版承诺书](Final_Release/Bapmcm26314736cns.pdf)

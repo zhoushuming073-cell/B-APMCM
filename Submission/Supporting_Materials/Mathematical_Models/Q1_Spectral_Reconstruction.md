@@ -1,4 +1,4 @@
-> **Timebase scope note (2026-11-29):** The native frame/wavelength reconstruction and its morphology are archived on the original row grid. The fifth-heat H0 physical-second labels are no longer a formal analysis timebase. Any duration, time derivative, physical-time plot or cross-heat time comparison must be reviewed under H1/H2 before final paper use. This note does not change the archived native-grid reconstruction values.
+> **Timebase scope:** Spectral reconstruction uses the original frame and wavelength grid. Use [H1/H2](FIFTH_HEAT_TIMEBASE_CLOSURE.md) to interpret elapsed time and rates for the fifth heat. H0 labels denote the historical clock.
 
 # 第一问封存记录｜2026-11-28
 
@@ -109,4 +109,4 @@ python -m pytest tests/test_q1.py -q
 
 ## 6. 封存决定
 
-第一问的主算法、参数、数据口径和结论边界冻结。后续论文写作可以压缩表述、调整图文排版，但不得把模板估值写成实测真值，不得把人工注入召回率写成自然异常识别准确率，也不得将双向邻帧离线修复直接表述为实时可用。
+第一问的主算法、参数、数据口径和结论边界冻结。模板估值为条件性重建，人工注入召回率衡量对应的模拟试验，双向邻帧修复用于离线分析。

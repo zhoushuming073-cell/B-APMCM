@@ -2,7 +2,7 @@
   "files": [
     {
       "bytes": 350,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": ".gitignore",
       "question": "shared",
       "sha256": "1556365059d69a7072a275273ac60521f912cef1e3a10b4f124381a91f41f14a",
@@ -19,44 +19,44 @@
       "usage": "official AI disclosure"
     },
     {
-      "bytes": 1071,
-      "evidence": "review candidate",
+      "bytes": 1004,
+      "evidence": "Supporting evidence",
       "path": "DATA_ACCESS.md",
       "question": "shared",
-      "sha256": "82cf594aa00cb1510b773a284b1144a133aff54bf05f15d7eaf7e565714f7acc",
+      "sha256": "be3a664aa86a7b82527e2e8fd1e7edb5cd4752f34bf63aab8bd01c6ab511f8aa",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "review navigation or runtime"
     },
     {
-      "bytes": 1934,
-      "evidence": "review candidate",
+      "bytes": 1760,
+      "evidence": "Supporting evidence",
       "path": "Environment/README.md",
       "question": "shared",
-      "sha256": "309d0a0abd2cf9b829b2e827f5b352484eff3045a216edce266ee2713040daf7",
+      "sha256": "d5284c0ea11b1da2f82d5833d3ff389015d4c00d20ffb15c787d6effd33dfc5b",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "review navigation or runtime"
     },
     {
-      "bytes": 296291,
-      "evidence": "review candidate",
+      "bytes": 285347,
+      "evidence": "Supporting evidence",
       "path": "FINAL_RESULTS_REGISTER.csv",
       "question": "shared",
-      "sha256": "d92a2ed03186a1fcd79010e68d5f0c90e9e019d2c96143e5381b30fd9f09bbf8",
+      "sha256": "2591151c10a78d2aea49b05727cefdb4d0e97040ccad59dc9357e224c5eecebc",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "review navigation or runtime"
     },
     {
-      "bytes": 5415,
-      "evidence": "review candidate",
+      "bytes": 5235,
+      "evidence": "Supporting evidence",
       "path": "Figures/FIGURE_MANIFEST.csv",
       "question": "shared",
-      "sha256": "ce8b2e5de67bed9329ad91ff86bc42448448169e548282b08430a8eba6a0f8d0",
+      "sha256": "366dc2f22435369b5380666183fbccb27ba6c2eee55632c7d5cea30fa604d998",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "figure or generation metadata"
     },
     {
       "bytes": 690,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/Q2_3_V2/README.md",
       "question": "Q2.3",
       "sha256": "079add0917dce4a74c27ba714583f6712813e0e00e3c72e88067eb705a3886e6",
@@ -65,7 +65,7 @@
     },
     {
       "bytes": 29293,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/Q2_3_V2/lag_identification_v2.pdf",
       "question": "Q2.3",
       "sha256": "c2059de71640ff4fe20989a0be51e082a877a8d80b72cbb50f1370c89806a328",
@@ -73,17 +73,17 @@
       "usage": "figure or generation metadata"
     },
     {
-      "bytes": 676,
-      "evidence": "review candidate",
+      "bytes": 593,
+      "evidence": "Supporting evidence",
       "path": "Figures/README.md",
       "question": "shared",
-      "sha256": "36ce4fe3b8e6aa010c6480fb0311ff732e04cc7c1f40f48a80bca90c31864f41",
+      "sha256": "2467ca00e1633f468fc2def379ab640ee5dabfe035a6bce9aa65a322cb0a7007",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "figure or generation metadata"
     },
     {
       "bytes": 1868,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/README.md",
       "question": "shared",
       "sha256": "c7f3159d5a481230fd9f3d8e8f5da35034797f12299f77332d6ef3a83fcedc44",
@@ -92,7 +92,7 @@
     },
     {
       "bytes": 11373,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/build_q1_q2_1_figures.py",
       "question": "Q1",
       "sha256": "c3df4d0524db163e8853c32cc3d1e17dfa52fc81abe472cb800ed6cc398f3d4c",
@@ -100,17 +100,17 @@
       "usage": "figure or generation metadata"
     },
     {
-      "bytes": 1714,
-      "evidence": "review candidate",
+      "bytes": 1683,
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/figure_manifest.md",
       "question": "shared",
-      "sha256": "16bd92cb2c15a9de86703f8e9c174f1d3fe9b1485310b754274f663fa6c246d1",
+      "sha256": "62237d38e8e59560f7202e6d5ff3246a86d1c865602e7704c050e5294b4eff62",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "figure or generation metadata"
     },
     {
       "bytes": 28237,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q1_anomaly_saturation_summary.pdf",
       "question": "Q1",
       "sha256": "554888fb7457ee0b889fa6a453009adcd88fd7ce9d5e6a7174fa89fe9e68adfc",
@@ -119,7 +119,7 @@
     },
     {
       "bytes": 122210,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q1_anomaly_saturation_summary.svg",
       "question": "Q1",
       "sha256": "5828c77e2c252e1101a4a531f20eea5957b946ac1db5d951dba87ec00784c9e2",
@@ -128,7 +128,7 @@
     },
     {
       "bytes": 423,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q1_audit_counts.csv",
       "question": "Q1",
       "sha256": "955dc770810dec3e68f0947673bd0444181ee12f4030f2a96a68c68dd3b38577",
@@ -137,7 +137,7 @@
     },
     {
       "bytes": 158839,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6B03205.svg",
       "question": "Q2.1",
       "sha256": "e73e1551342e5eeb6a35cc0d3fe5467055369108b983b9ed44adeb54e9c5f3ef",
@@ -146,7 +146,7 @@
     },
     {
       "bytes": 159289,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6B03206.svg",
       "question": "Q2.1",
       "sha256": "740b496748a00b7306758c1b9d93e886b9af72d737f2a01005cb9807f52c424e",
@@ -155,7 +155,7 @@
     },
     {
       "bytes": 163353,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6B03270.svg",
       "question": "Q2.1",
       "sha256": "a089b60a93bdf18b840a240f45df60c952a52644b480d92217a4dc0153b89492",
@@ -164,7 +164,7 @@
     },
     {
       "bytes": 163782,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6B03271.svg",
       "question": "Q2.1",
       "sha256": "383441c56aac77fce46b70acc0822bd4c6ea2b312879ed669fd6aa20f9b18452",
@@ -173,7 +173,7 @@
     },
     {
       "bytes": 172533,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6C02057_H1.svg",
       "question": "Q2.1",
       "sha256": "ef9227d97d37cc50c467c1481a73523d9464ed3ffbf98af04e5af40f1607e5c7",
@@ -182,7 +182,7 @@
     },
     {
       "bytes": 168842,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6C02057_H2.svg",
       "question": "Q2.1",
       "sha256": "395f07de551bdfe9317f086b7f1c575cdae6f6bc95129e68312637c0820b22dd",
@@ -191,7 +191,7 @@
     },
     {
       "bytes": 162365,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6C02058.svg",
       "question": "Q2.1",
       "sha256": "ebba66778da3c9a671a2fa69b7dda7e290fe99300f4106dc004b858b408bb0a2",
@@ -200,7 +200,7 @@
     },
     {
       "bytes": 160323,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6C02059.svg",
       "question": "Q2.1",
       "sha256": "8f094bd14609b31a35b8351916be7f1d8075b7189f48bbb0c365bcb3e9d51db4",
@@ -209,7 +209,7 @@
     },
     {
       "bytes": 160633,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6C02060.svg",
       "question": "Q2.1",
       "sha256": "6ec781dea2fd4f92d1e6b26a01d6cfae45d48271a0cf78353fe64c62458d784c",
@@ -218,7 +218,7 @@
     },
     {
       "bytes": 158538,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6C02107.svg",
       "question": "Q2.1",
       "sha256": "b17624b7f1946f79b816e0ae5ee877963b61c9ad4e864c01f8f2f131f8bbfac5",
@@ -227,7 +227,7 @@
     },
     {
       "bytes": 158615,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_6C02108.svg",
       "question": "Q2.1",
       "sha256": "868af389b09ca0ea7783fa2048a0798ae96ebe74f82a446b12f7ef7611f1e671",
@@ -236,7 +236,7 @@
     },
     {
       "bytes": 251140,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/H1_H2_update_2026-11-29/q2_1_raw_reconstruction_all_heats.pdf",
       "question": "Q2.1",
       "sha256": "b149dd17f43c312514017eef4423271e12b868bb0d4098fe4f4708884a6e3789",
@@ -244,26 +244,26 @@
       "usage": "figure or generation metadata"
     },
     {
-      "bytes": 951,
-      "evidence": "review candidate",
+      "bytes": 1057,
+      "evidence": "Supporting evidence",
       "path": "Figures/appendix/README.md",
       "question": "shared",
-      "sha256": "b8f8f3168d4798df14e68165c2c8059813e2423a661a86e5372c17bc39c59c85",
+      "sha256": "c4cd2a714676422d4096b0579d897bab4d9d204a36b6a8381d8319e4b481304e",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "figure or generation metadata"
     },
     {
-      "bytes": 1785,
-      "evidence": "review candidate",
+      "bytes": 1730,
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/README.md",
       "question": "shared",
-      "sha256": "af478c9bc0bfa3787ff146186024da45108e667ea31ee4a5c6602b2608b52250",
+      "sha256": "477f9b4bd4ede40d027d94edca4e619a7e5c413bf9df9086c4a2f5a9494e6326",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "figure or generation metadata"
     },
     {
       "bytes": 7539,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/figure_manifest.md",
       "question": "shared",
       "sha256": "3a17e645363e6f346fe5014f46fedc69cac2288d87d33445857ae3373a4af481",
@@ -271,17 +271,8 @@
       "usage": "figure or generation metadata"
     },
     {
-      "bytes": 3493,
-      "evidence": "review candidate",
-      "path": "Figures/paper/H1_H2_update_2026-11-29/legacy_figure_audit.md",
-      "question": "shared",
-      "sha256": "0da183fcd3f3df83a17a29675e71b4f374790d86b8a68cdb120d3b2cc45c150a",
-      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
-      "usage": "figure or generation metadata"
-    },
-    {
       "bytes": 29796,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q2_2_oxygen_dose_response.pdf",
       "question": "Q2.2",
       "sha256": "6d2660e5012490c82569ae7d15710eab82555064f8a8f4ccbf0708ca34b0f40c",
@@ -290,7 +281,7 @@
     },
     {
       "bytes": 179256,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q2_2_oxygen_dose_response.png",
       "question": "Q2.2",
       "sha256": "5ac1a9dc7583b00e7505dabc56d7772dd8b134fda8b7296284340cb5e025eaab",
@@ -299,7 +290,7 @@
     },
     {
       "bytes": 25061,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q2_2_oxygen_dose_response.svg",
       "question": "Q2.2",
       "sha256": "fa23e2f6ab2a22d142e4404de75b794ae389454c3681af3e79c462f455f97ced",
@@ -308,7 +299,7 @@
     },
     {
       "bytes": 30445,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q2_2_stage_integral_per_oxygen.pdf",
       "question": "Q2.2",
       "sha256": "ab702ca6a0777e76e7032bb56a738b47bec3cba4673c70de8ac90f3c7ae5ca53",
@@ -317,7 +308,7 @@
     },
     {
       "bytes": 192047,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q2_2_stage_integral_per_oxygen.png",
       "question": "Q2.2",
       "sha256": "4ab15ff3c805fa61dec3514316f4ec4c849b886b16f61947501f16a1ce66cfc8",
@@ -326,7 +317,7 @@
     },
     {
       "bytes": 27114,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q2_2_stage_integral_per_oxygen.svg",
       "question": "Q2.2",
       "sha256": "294c580e0229a79de1f66997833205909fc28e36c637844bb81cbb13a7a07828",
@@ -335,7 +326,7 @@
     },
     {
       "bytes": 35944,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q2_3_v2_lag_sensitivity.pdf",
       "question": "Q2.3",
       "sha256": "6203fe05f18b6c67a5bd77bf7055b155779beda429098d086576dfe7d65f448d",
@@ -344,7 +335,7 @@
     },
     {
       "bytes": 388718,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q2_3_v2_lag_sensitivity.png",
       "question": "Q2.3",
       "sha256": "8884dfd0cfb777e1c33bed61c2db110b841d508774e9832172a2e559eb22cd39",
@@ -353,7 +344,7 @@
     },
     {
       "bytes": 65632,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q2_3_v2_lag_sensitivity.svg",
       "question": "Q2.3",
       "sha256": "9964dbd5b7cc3eb4bd969e40039b11d88eb876018d4e1a00f8b41ba2d560f6c7",
@@ -362,7 +353,7 @@
     },
     {
       "bytes": 29546,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q3_component_comparison.pdf",
       "question": "Q3",
       "sha256": "f4418c9b95e90632fc384817d6665df0108a4f44f7727ccc3760777df904074f",
@@ -371,7 +362,7 @@
     },
     {
       "bytes": 145908,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q3_component_comparison.png",
       "question": "Q3",
       "sha256": "3deeaf91eabbe48e6b7e2a7fea2d5b6d8246f7d472dee2848fca904183c9036d",
@@ -380,7 +371,7 @@
     },
     {
       "bytes": 28381,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q3_component_comparison.svg",
       "question": "Q3",
       "sha256": "57f64dadd749e7db02a01557fcb95290678f7e9e8280269fe6a148039701614e",
@@ -389,7 +380,7 @@
     },
     {
       "bytes": 34628,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q3_feedback_sensitivity.pdf",
       "question": "Q3",
       "sha256": "0fff2d49a33cfadbfbd9f38833930b7437016b2278c641c3a1154cc63a32e38e",
@@ -398,7 +389,7 @@
     },
     {
       "bytes": 346368,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q3_feedback_sensitivity.png",
       "question": "Q3",
       "sha256": "49dd162df7226cb98d872e9528119aa8b007351485b06cfeacdde651af625ddb",
@@ -407,7 +398,7 @@
     },
     {
       "bytes": 47553,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q3_feedback_sensitivity.svg",
       "question": "Q3",
       "sha256": "f65bd165893d60e420fb5faf4bc8857941379c7facb2c72d79aeeb5166df1b63",
@@ -416,7 +407,7 @@
     },
     {
       "bytes": 30888,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q3_heldout_performance.pdf",
       "question": "Q3",
       "sha256": "87763b25a40780e7a2c6f6fcb1bce540a41b284aceb5311a17286ef90356c39f",
@@ -425,7 +416,7 @@
     },
     {
       "bytes": 203698,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q3_heldout_performance.png",
       "question": "Q3",
       "sha256": "26f109d429d96c13d6e2aab38c5a2210451b257a16dc07c1532d9e1c40cbdcab",
@@ -434,7 +425,7 @@
     },
     {
       "bytes": 40590,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q3_heldout_performance.svg",
       "question": "Q3",
       "sha256": "fd925bad40ac430937b0351d7eead002c25e94503f500b80bb6d7d79883dc8f4",
@@ -443,7 +434,7 @@
     },
     {
       "bytes": 32918,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q3_model_framework.pdf",
       "question": "Q3",
       "sha256": "5ded7a8787b4874b7b4657b7cfcc51a520c01797ff22b0ff71d870428283c37c",
@@ -452,7 +443,7 @@
     },
     {
       "bytes": 447173,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q3_model_framework.png",
       "question": "Q3",
       "sha256": "be3084bd13073af6fa9aee50541387495c19f6ee9e541ddfae7992f9b9c1e119",
@@ -461,7 +452,7 @@
     },
     {
       "bytes": 20709,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Figures/paper/H1_H2_update_2026-11-29/q3_model_framework.svg",
       "question": "Q3",
       "sha256": "e9f3c0258f340094e30bff03089c72f399707ff9d63a06014b954b1464a69461",
@@ -469,827 +460,98 @@
       "usage": "figure or generation metadata"
     },
     {
-      "bytes": 11986,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Audit_Reports/01_CHANGELOG_VS_GEMINI_22P.md",
-      "question": "shared",
-      "sha256": "4c378bbedbf85afd12a37be92a68978f8b893dbb4ea3365e4bc73841a10598b8",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 7141,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Audit_Reports/02_FINAL_PAPER_QUALITY_AUDIT.md",
-      "question": "shared",
-      "sha256": "f532340c32decec69f5b6504fce10191821448a7b290403d7ea093e5834fb581",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 5878,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Audit_Reports/03_UNRESOLVED_AND_UNVERIFIABLE_ISSUES.md",
-      "question": "shared",
-      "sha256": "01e72fb99cb4d59f9351c12c75df4deb6ddb58107eb9eb0a15f3b5512652d650",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 9026,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Experiments/compute_q3_residual_tables.py",
-      "question": "Q3",
-      "sha256": "093702b6ebc63263f27991df9f27a6f761890a34396e20cee63b47a5dc206903",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 24327,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Experiments/run_q1_q2_supplemental_diagnostics.py",
-      "question": "Q1",
-      "sha256": "6aa3842aa92d01d068b519bccffc1b360e77bea3404b6dee5871b870272fe63c",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 17300,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Experiments/run_q3_lead_feedback_grid.py",
-      "question": "Q3",
-      "sha256": "4bd738836f842f3584418834c540cfecdf9cc543ca074002f4fd05bcf6c3cdae",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 11346,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Experiments/run_q3_unified_comparators.py",
-      "question": "Q3",
-      "sha256": "9fccbea67bf5db41005feda45f0820d2073af750f3ab774dc6f3232b32df5927",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 54405,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig01_overall_framework.pdf",
-      "question": "shared",
-      "sha256": "f155f639578aa1e250a2220fc286c588650346a71d2e971053200a88b9919759",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 28832,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig01_overall_framework.svg",
-      "question": "shared",
-      "sha256": "3f00d68bdec63e5a7fb074013aa5b8bd307b3a2fce915c2fea0e63137cc126f2",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 59209,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig02_fifth_heat_clock_audit.pdf",
-      "question": "shared",
-      "sha256": "906e75780522903b7824ad81e229dfcb69e7559890c4e63d9fc1824a2a2db2e9",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 256237,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig02_fifth_heat_clock_audit.svg",
-      "question": "shared",
-      "sha256": "ca3508646fbccdec6b2b6d63dd3c3e82e3307eb2d8fb385b607974feb5164593",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 330701,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig03_q1_spectral_diagnostics.pdf",
-      "question": "Q1",
-      "sha256": "3e294e02c0febad6862595a1c2eba4b8bcf0d376889ca6d04a20f1be9f9a9aa2",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 488930,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig03_q1_spectral_diagnostics.svg",
-      "question": "Q1",
-      "sha256": "d14bf95da01f9110068e1480d31c476cdab2716080d7eb56dc15c979785e537a",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 169071,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig04_q1_surfaces_plate1.pdf",
-      "question": "Q1",
-      "sha256": "82ef12e56a69333f697d3c5e008e994b9d6544a1621f9ec467be5ab12cc70412",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 308106,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig04_q1_surfaces_plate1.svg",
-      "question": "Q1",
-      "sha256": "8f19e6230cba8faa9b686ca75ee3899075a1ed2896858f9c5502ac040fcbf5e0",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 194339,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig05_q1_surfaces_plate2.pdf",
-      "question": "Q1",
-      "sha256": "dbd66356c8a5f5edd5039b9b260dc5bbdf3987e05f3369b3ea84ce49690a55b9",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 345643,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig05_q1_surfaces_plate2.svg",
-      "question": "Q1",
-      "sha256": "104c3f0edd68981622ddd67644378d1998e4616b648167a774ef649c86de38a6",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 164081,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig06_q2_1_flow_and_six_curves.pdf",
-      "question": "Q2",
-      "sha256": "bc7262e1a63d2da27f8afb4e68a2bf06d949614305de28ff101f9386732f36fd",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 437529,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig06_q2_1_flow_and_six_curves.svg",
-      "question": "Q2",
-      "sha256": "d58ecdfa43d71a66976dde8eac54b62aa50a6c77dba6cde341e2585ed27008db",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 100684,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig07_q2_2_continuous_dose_and_stages.pdf",
-      "question": "Q2",
-      "sha256": "a4c9382ae23410baa8b7165398091653e299590df4bde50ae3b55a07634883fd",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 283925,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig07_q2_2_continuous_dose_and_stages.svg",
-      "question": "Q2",
-      "sha256": "458eba7548ea913ba1072900c6b5a88770bb4a5dfe8a5473cf7fd05a2edbfab8",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 51547,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig08_q2_3_lag_identifiability.pdf",
-      "question": "Q2",
-      "sha256": "7d7b7c4bd67c5b4932a2ac6d25dfe9913e370b8d734d6242c9a58ccf94efdf6d",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 118012,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig08_q2_3_lag_identifiability.svg",
-      "question": "Q2",
-      "sha256": "fa7de78a0644fe53e7ed58e4e59589e8af9748f5d88752cb8776cacd0f13a6b6",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 39014,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig09_q3_information_boundary.pdf",
-      "question": "Q3",
-      "sha256": "26a9102674110530c60e2d1f16fa0cd3548233cfee0878daf9ebcfd923ce6e05",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 19483,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig09_q3_information_boundary.svg",
-      "question": "Q3",
-      "sha256": "fec18012fcbbd43d31b7fa8f88c6b97eb18d8e1d10fbd90230ef35ba2dfb7382",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 193500,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig10_q3_loho_trajectories_co.pdf",
-      "question": "Q3",
-      "sha256": "745b2b8086e32c1060bd02d98160005b964e78dcfe910a0c9cc5657bfaf01f2a",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 516169,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig10_q3_loho_trajectories_co.svg",
-      "question": "Q3",
-      "sha256": "544d6fa01edf1eefd6a687208abc78090a2bc64d4c2fed6fbfb77c160b45bac4",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 194132,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig11_q3_loho_trajectories_co2.pdf",
-      "question": "Q3",
-      "sha256": "e65c03547056d29cc18281aa995d59aea8e980712054b43c68134dbd82e48050",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 522289,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig11_q3_loho_trajectories_co2.svg",
-      "question": "Q3",
-      "sha256": "fd56f6e6865311b1eae8312744e0c41219882829651a98e07e046359c73a7e85",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 37545,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig12_q3_model_comparison_matrix.pdf",
-      "question": "Q3",
-      "sha256": "7bd1ac175fbfd77b9f83b2b8d4b54de91ecf97ef7008b55bb4cd0b4ac487bf4d",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 61803,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig12_q3_model_comparison_matrix.svg",
-      "question": "Q3",
-      "sha256": "42d57ba1cb59b94babca34a2e6ebc202d230edf35a07d93b50d101665925c424",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 101835,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig13_q3_parity_scatter.pdf",
-      "question": "Q3",
-      "sha256": "5a73b5f7b3589bdcea524f7f97b703f21d471c11e230ae2034e39f27309d50b9",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 882875,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig13_q3_parity_scatter.svg",
-      "question": "Q3",
-      "sha256": "55a80b3ae39fa78cdada6aab86783d76e2316c1b2e4155778713337a7868e982",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 49127,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig14_q3_residual_diagnostics.pdf",
-      "question": "Q3",
-      "sha256": "1820f213d4ea2eb34cfc6d57de8e3b4febdfd613ed15b5b640446e9af69d87c3",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 112497,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig14_q3_residual_diagnostics.svg",
-      "question": "Q3",
-      "sha256": "73277e1bb8ea73211042fa6b31531384a0b114cd8850b53fd5e60de1811240c0",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 64996,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig15_q3_lead_feedback_sensitivity_2d.pdf",
-      "question": "Q3",
-      "sha256": "53dc51d5836b0b976e507073640f88fd0323d1fe107b2615a5e82424cb73895d",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 104310,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig15_q3_lead_feedback_sensitivity_2d.svg",
-      "question": "Q3",
-      "sha256": "264d139673c9dc2357bcf3d34c408f1f61d7835152a5e05e5cdffa4e833fdd95",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 29572,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/figA1_q1_audit_counts.pdf",
-      "question": "Q1",
-      "sha256": "397ee1b45f1bcd651d80aff0b858e443b7c6b017e7461ba44da5c162e95959cb",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 48885,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/figA1_q1_audit_counts.svg",
-      "question": "Q1",
-      "sha256": "1b6a8fafa0dbe18cc48cd38b06eccdbd585e66839c21a6ba0b955b6320d5ce90",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 2156284,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Reading_copy_optimized.pdf",
-      "question": "shared",
-      "sha256": "e5e1d8939c528b16e2333802b36f471768c84b5ad6cd5445082f2300b52c704b",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 246,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig02_fifth_heat_h2_axes.csv",
-      "question": "shared",
-      "sha256": "6897ee0e70571bbbc8240da7ea328e38110495848e4461a160d09e7ebd0cf2b6",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 1505,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig03_q1_benchmark_metrics.csv",
-      "question": "Q1",
-      "sha256": "dff51f6b9ea9a8d9dad38f143c3854cb6076125721084a2e259d3c3b99e4300c",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 1814,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig06_q2_1_method_properties.csv",
-      "question": "Q2",
-      "sha256": "84b885d33741acfa9e56c61f50761e2c7734b4a4cb29e36a35179cc2320e0468",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 3031,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig07_q2_2_stage_summary.csv",
-      "question": "Q2",
-      "sha256": "fa1b46f0c25eeaae6f3d15c4844af9b3c86913ffdd073b327b208832a5f8aad2",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 779,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig08_q2_3_bootstrap_summary.csv",
-      "question": "Q2",
-      "sha256": "52134c6671c3c39cef3b9eed1a2c87e5b0fedf8501676ed8fc1bee3ffa5e548d",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 1376,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig10_q3_loho_co_metrics.csv",
-      "question": "Q3",
-      "sha256": "e514c2b230ac0758588bfeef7af4b62046f4b4468aaafcdcfaddf9185d30128e",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 2046,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig11_q3_loho_co2_metrics.csv",
-      "question": "Q3",
-      "sha256": "0d89cb3bb10dc93e833c094982dc6624d233009fa979436b65acb53e61b1a696",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 3828,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig12_q3_unified_model_comparison.csv",
-      "question": "Q3",
-      "sha256": "2b920bbb5b3d15cfc2a909edea42ef6c5ab532438a3d96a24a962768fe24263e",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 541,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig13_q3_parity_summary.csv",
-      "question": "Q3",
-      "sha256": "fcd59fdc869fa3bec5c14f98fce68a02b9def25e71b90310bbb86c73dcb073e7",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 11524,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig14_q3_stage_residuals.csv",
-      "question": "Q3",
-      "sha256": "f8f2b227c3732b9211e5da450b57d71c50c37e2da17c595592800885d32d79b3",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 73714,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig15_q3_lead_feedback_2d_h1.csv",
-      "question": "Q3",
-      "sha256": "f090214ce90f58c5035ff4d77ca0b3c9f298f8fb23c2409b8058ce97809e56c3",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 1954,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/figA1_q1_audit_counts.csv",
-      "question": "Q1",
-      "sha256": "d87ea8d994ba35faf0e04e677ac9b5ca211e0cda2543f81576fffb8620e9cd72",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 91275,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/main.tex",
-      "question": "shared",
-      "sha256": "11f843151322f1fef3bdf782f35f8df95086778f8be3d2b2aa53cd62d107461c",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 1993,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/assemble_submission.py",
-      "question": "shared",
-      "sha256": "1a9fd87c67bfc51d8f838ef608ffe48fca84ae829d7c3048fcc8912de45d5560",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 5597,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/build_source_appendix.py",
-      "question": "shared",
-      "sha256": "24713b820982748bda7d541d98a96a9cd684a569581ec1363557f6ae174eaca6",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 6616,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/compile_and_verify.py",
-      "question": "shared",
-      "sha256": "c95806fa7ec51da1a06ce3ba4779b41eb8c1bf8eeef9d0fc55e0e8c4c2f0753b",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 10016,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/generate_all_figures.py",
-      "question": "shared",
-      "sha256": "bf12cdab4ea4f18d223d19a617a40f20d9fdc77e3f16745466a2d96ac2130494",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 53186,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/make_framework_and_q1_q2_figures.py",
-      "question": "Q1",
-      "sha256": "1ade2b8bbba87553219ddcfcccd32aa98f410854765ad999825e72c3ebee3bac",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 39423,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/make_q3_figures.py",
-      "question": "Q3",
-      "sha256": "dbce99f6ad3fbffea02ede4afa0aa9d588f4f04892f06910820d2a2aa292822a",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 2273,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/style.py",
-      "question": "shared",
-      "sha256": "e64b59b14fe5b9dea085ef224783374f3e3dfd322844ccd88a48e8b8f8e682bc",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 1398,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/tables/appendix_folds_co.tex",
-      "question": "shared",
-      "sha256": "db2e2fb2fffe0ad18fb640efdfb61482fcd0ad7c34a18d1cc3b92fe2f8fe19d7",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 1456,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/tables/appendix_folds_co2.tex",
-      "question": "shared",
-      "sha256": "23b2bd25fc0c4cbbfa9cd41a06919b03b5a97a88e20d84b84ca47d0097a0faf4",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 1405,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/tables/listing_index.tex",
-      "question": "shared",
-      "sha256": "684599c851e11362c716cee65692d84d241cb64472a6868ed77dc194727ceb05",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 2918,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/tables/table_q3_unified_models.tex",
-      "question": "Q3",
-      "sha256": "0a2c5e60d7017a235c16022e0b01189fcd60404d541dbc3e7e9e013f3af9d503",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 6073,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/README.md",
-      "question": "shared",
-      "sha256": "900e4f92ba87e556a4f749cbd8a967264bb75285b973ccf43272c6a961b1d560",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 858009,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/lead_feedback_sensitivity/h1_lead_feedback_folds.csv",
-      "question": "Q3",
-      "sha256": "6a289b443800d2bb8587f4aedd6837c2f1fc4c9bb862c896aa5fe14066ee1940",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 74835,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/lead_feedback_sensitivity/h1_lead_feedback_summary.csv",
-      "question": "Q3",
-      "sha256": "56ae69407c72c6b02f16782eabd56ef825aa2489b82113acbc6eff2cf32d261c",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 36692,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/raw_90_H1/fold_metrics.csv",
-      "question": "Q3",
-      "sha256": "9f96c698e3f0dcc57de6d156f473f182d8e213d50d1f5abdb4f269fdb697a8f7",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 2713,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/raw_90_H1/summary.csv",
-      "question": "Q3",
-      "sha256": "2a90a7c0ef1d3fdf72b914a9bb552d78af7c910521d218a4f3a8b790c2bf718e",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 52489,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/residual_diagnostics/q3_fifth_heat_clock_residuals.csv",
-      "question": "Q3",
-      "sha256": "5cb779bfe3f40abc14e69bf8b889d15ef4f817c500d14f888201870f95582252",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 15826,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/residual_diagnostics/q3_residuals_by_concentration_quartile_h1.csv",
-      "question": "Q3",
-      "sha256": "e6555dff79b35f1ef85b91da22545eab9f6b5ad4e24a2c94a0780f725d840347",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 35873,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/residual_diagnostics/q3_residuals_by_dose_decile_h1.csv",
-      "question": "Q3",
-      "sha256": "dc2d40b1a45da69278b7cd7e73e5b897e53e93cb717fdf7abf2ce4d7deb2765a",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 11647,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/residual_diagnostics/q3_residuals_by_stage_h1.csv",
-      "question": "Q3",
-      "sha256": "9fe92c06b56a5f9ec366db9a2d37615cf8d362a5416cdcb9a0d2f664128d50af",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 8664,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/residual_diagnostics/q3_residuals_by_transition_regime_h1.csv",
-      "question": "Q3",
-      "sha256": "53a8c6c91eb2347269e0977f96d4d31aa5fbac0866bd7faeb54b41855f764c10",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 614,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/supplemental_diagnostics/q1_recurring_peak_preservation.csv",
-      "question": "Q1",
-      "sha256": "b51a35629ee4b8233862fca509e22226c9b7a6f71a4c08b1816ece743d1c83de",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 1523,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/supplemental_diagnostics/q1_synthetic_benchmark_metrics.csv",
-      "question": "Q1",
-      "sha256": "60e7879ed163ebf0ce4089d55dda95237b6b4ca71abf7599b2d446cbfbfc7dfc",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 458953,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/supplemental_diagnostics/q2_1_local_flow_comparison.csv",
-      "question": "Q2",
-      "sha256": "14bd6f80a39562de3bdabc3dd3d488f7fcc79e619593b60fc97cfbf0b7700691",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 1828,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/supplemental_diagnostics/q2_1_method_properties.csv",
-      "question": "Q2",
-      "sha256": "43006426c862cbe9a88a3c75b8e4d31cba7dd6a998b57d1ba441bae13cf4a1c1",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 779,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/supplemental_diagnostics/q2_3_heat_bootstrap_summary.csv",
-      "question": "Q2",
-      "sha256": "52134c6671c3c39cef3b9eed1a2c87e5b0fedf8501676ed8fc1bee3ffa5e548d",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 4164,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/supplemental_diagnostics/q2_3_paired_heat_differences.csv",
-      "question": "Q2",
-      "sha256": "ebde65c090065f8887ea66871b7264d0d8243c0eb83d614bc36b48190600b85d",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 138256,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Results/supplemental_diagnostics/q2_3_representative_ccf_curves.csv",
-      "question": "Q2",
-      "sha256": "236ab9ac7fa08f11fcddf126810bfd51328bc7809e4230edf0e62287e20c4d3b",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
-      "bytes": 5030,
-      "evidence": "review candidate",
+      "bytes": 4866,
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md",
       "question": "shared",
-      "sha256": "06e0e06a40f7760f3ba859d23400f844ff2e335af57a40807d82407ba3dc009e",
+      "sha256": "f1d1b701451d8a36bcc03a59570fa47a166cc5978fcfb2dd3cb7fca4db5fa1fc",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "model or method evidence"
     },
     {
-      "bytes": 4022,
-      "evidence": "review candidate",
+      "bytes": 3615,
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/FIFTH_HEAT_TIMEBASE_CLOSURE.md",
       "question": "shared",
-      "sha256": "7a5b08b4a13d3f9c3cbb66be70adc3ab4b4b7c26d4c69411819485dfcd242ead",
+      "sha256": "7da4f516c0b0bd716fade92de5422050a60f6905f5fefe957abc3dd0f00018fb",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "model or method evidence"
     },
     {
-      "bytes": 8922,
-      "evidence": "review candidate",
+      "bytes": 8864,
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/FINAL_MODEL_REGISTER.md",
       "question": "shared",
-      "sha256": "4e44cb84b62471541057cc921baead147414b87a5ea86d0f7ffff23bc58825ca",
+      "sha256": "ceecb1c868136126366d4e6609b35c143772736ee5c82112f943694320033aa8",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "model or method evidence"
     },
     {
-      "bytes": 5283,
-      "evidence": "review candidate",
+      "bytes": 5221,
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/H1_H2_Delivery_Replay_and_Q2_3_V2.md",
       "question": "Q2.3",
-      "sha256": "5b5619427153c017836bd458a88040f4dbe6378ad35b33088e99125175f48105",
+      "sha256": "4b92076a19061648672eb1b2d82c97e6fe15998f1d0ce0d3ec474a6be9843201",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "model or method evidence"
     },
     {
-      "bytes": 5491,
-      "evidence": "review candidate",
+      "bytes": 5425,
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/H1_H2_Delivery_Validation.md",
       "question": "shared",
-      "sha256": "58d4a10ad3c73795f14736ad3dc8f38c8c37501091b36d91f3cf7ef8b0bcb18e",
+      "sha256": "4daa45b9840615a869cfb8caa45f87f158b5e7efa18a49862c9094616021b637",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "model or method evidence"
     },
     {
-      "bytes": 6723,
-      "evidence": "review candidate",
+      "bytes": 6408,
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/Q1_Spectral_Reconstruction.md",
       "question": "Q1",
-      "sha256": "98cf2ec3f891866726ca449855d289ad28fde1ac6c44956204ab40264bb6c8f7",
+      "sha256": "cd963e31548a5df4accddb2c166cd35dd40cb1d4a8825d2007caf89779a65fad",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "model or method evidence"
     },
     {
-      "bytes": 5021,
-      "evidence": "review candidate",
+      "bytes": 5005,
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/Q2_1_Gas_Curve_Reconstruction.md",
       "question": "Q2.1",
-      "sha256": "d1b78bf4000561429fa345d223067e9c9f32b158f5c4cfc5a8d33e0c230f2fe1",
+      "sha256": "8b168e93b5ba0329f26d99b84092acc19009647fcace27271e17c7a85c72a63d",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "model or method evidence"
     },
     {
-      "bytes": 10863,
-      "evidence": "review candidate",
+      "bytes": 10782,
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/Q2_2_Oxygen_Dose_Relationships.md",
       "question": "Q2.2",
-      "sha256": "9ef49dfab05395e01f514573e28d7c6bf69c6585b8af77ff7d526938c29f95ea",
+      "sha256": "dd903b94773b66d50183361b3835bf7c449f86c3e74f67931490a4aaa3f9e9fd",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "model or method evidence"
     },
     {
-      "bytes": 2464,
-      "evidence": "review candidate",
+      "bytes": 2418,
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/Q2_3_Final_Delivery.md",
       "question": "Q2.3",
-      "sha256": "3e769f4afd398cdcd728df859d5822c2447554912d064c5399d5e8c2aab7a106",
+      "sha256": "21968c14e76ebc01f9c169882c0aa48d9042e8d8017eba90d433a03f6a4c7ae9",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "model or method evidence"
     },
     {
-      "bytes": 8930,
-      "evidence": "review candidate",
+      "bytes": 8912,
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/Q2_3_Mechanism_Literature.md",
       "question": "Q2.3",
-      "sha256": "7ad14dbdbf62fe9d3f4a6212f12db4a41e413772d1da32731b77f3e890f1c0d8",
+      "sha256": "9864c753887122a420ce8471dafa2f569198b51c12cb720d7e7f907dcfdd7a21",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "model or method evidence"
     },
     {
       "bytes": 2071,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/Q2_3_V1_Historical_Note.md",
       "question": "Q2.3",
       "sha256": "cff5988a7d4ba20e542c6848996008f90a10c7831d0e75852fce767d7aebdd67",
@@ -1297,17 +559,17 @@
       "usage": "model or method evidence"
     },
     {
-      "bytes": 6962,
-      "evidence": "review candidate",
+      "bytes": 6404,
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/Q2_3_V2_FINAL_VERIFICATION_AND_FREEZE.md",
       "question": "Q2.3",
-      "sha256": "a9834495b06a22eed3ad64d451a300cf6db8c4dbe4e4d7a3afb1ffb17a28fb0f",
+      "sha256": "85494cf9bd509b35ac8d95b680cdf7296c3684fa7a53d4b51ca61f2ffc4832f1",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "model or method evidence"
     },
     {
       "bytes": 7566,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/Q3_Integrated_Validation.md",
       "question": "Q3",
       "sha256": "e7c85b5a2630fa346f4a1e146aa781d63975d85398343e784efc7ea11799711f",
@@ -1316,7 +578,7 @@
     },
     {
       "bytes": 11463,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/Q3_Physical_Chemistry_Audit_V2.md",
       "question": "Q3",
       "sha256": "0cddc429f21db03009ec24dce28fd3ac124cc4fa2655b85753677d1181377a85",
@@ -1324,17 +586,17 @@
       "usage": "model or method evidence"
     },
     {
-      "bytes": 5081,
-      "evidence": "review candidate",
+      "bytes": 1400,
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/README.md",
       "question": "shared",
-      "sha256": "836799030b0c9d23c09742948e9b0597163a236928420fa735c9568f5d4658e2",
+      "sha256": "36149c59555ae3e4da6c446c6546a6cef9833be84e689cd00e5e565bd8f94dce",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "model or method evidence"
     },
     {
       "bytes": 2285,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/SYMBOLS_AND_UNITS.md",
       "question": "shared",
       "sha256": "3aecc8d044550cf6581f03aa36322d61c8db8f5a2efeac78bebdfdc0d152dba0",
@@ -1343,7 +605,7 @@
     },
     {
       "bytes": 2023,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Mathematical_Models/q2_3_mechanism_references.bib",
       "question": "Q2.3",
       "sha256": "060c6e1a116057513bf0a03155af0f6aae211dfa266453faa6b22d8b4e87e424",
@@ -1351,8 +613,17 @@
       "usage": "model or method evidence"
     },
     {
+      "bytes": 449,
+      "evidence": "Supporting evidence",
+      "path": "PACKAGE_VERIFICATION.md",
+      "question": "shared",
+      "sha256": "34fd04e5a6dffe5c2fc1d10bbedeb5aa5eef56abdc5b814fa16fd684d93ffa28",
+      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
+      "usage": "review navigation or runtime"
+    },
+    {
       "bytes": 722,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Processed_Data/README.md",
       "question": "shared",
       "sha256": "b7a7ca1e0a024196e83540433c7587f1e978bf407fd5986341cc16d7554290ed",
@@ -1361,7 +632,7 @@
     },
     {
       "bytes": 1342,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Processed_Data/metadata/audit.csv",
       "question": "shared",
       "sha256": "bdfcc09aa1404ba174c61a495d302df94921a0af46d7b0b1a65de192f37e4eeb",
@@ -1370,7 +641,7 @@
     },
     {
       "bytes": 1394,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Processed_Data/metadata/checksums.sha256",
       "question": "shared",
       "sha256": "137df9e850b28c1a8b5764b8958d6605472d77afd903c12ee7340b33b370bae9",
@@ -1379,7 +650,7 @@
     },
     {
       "bytes": 3472,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Processed_Data/metadata/distributions.csv",
       "question": "shared",
       "sha256": "25fb49219f73090dff6bf075a3c3fdb380f82f35505be222b2072822fa9de571",
@@ -1388,7 +659,7 @@
     },
     {
       "bytes": 1925,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Processed_Data/metadata/manifest.csv",
       "question": "shared",
       "sha256": "1fb458ba531e354ecdcac2db7d9a21246dd7405e3f6d35086f229b1d3facbb7f",
@@ -1397,7 +668,7 @@
     },
     {
       "bytes": 6807,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Processed_Data/metadata/problem_source.txt",
       "question": "shared",
       "sha256": "f9df1fbcf02c596849ddf863edef8fee285beac10a498434f6c4079deee1f870",
@@ -1406,7 +677,7 @@
     },
     {
       "bytes": 2021,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Processed_Data/metadata/q2_source_workbooks.csv",
       "question": "Q2",
       "sha256": "80e7bffe8ba947e9692f78c93b401a376fa5f24b75c05273b0864ed73ab0fabf",
@@ -1414,26 +685,26 @@
       "usage": "data provenance"
     },
     {
-      "bytes": 1507,
-      "evidence": "review candidate",
+      "bytes": 1568,
+      "evidence": "Supporting evidence",
       "path": "README.md",
       "question": "shared",
-      "sha256": "01ae4b1e4acfc82f4d2e10969090055b608de0e4e6c7fbf2b38353248eb6fc29",
+      "sha256": "ca38ab760e80d27cbcd58ed0c35b6805dcccded44fc32ade56e0fdfcf31601a6",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "review navigation or runtime"
     },
     {
-      "bytes": 2694,
-      "evidence": "review candidate",
+      "bytes": 2702,
+      "evidence": "Supporting evidence",
       "path": "REPRODUCIBILITY.md",
       "question": "shared",
-      "sha256": "0c980d6356620ba9ca3cfa3494ae3b81a25ffb308e61fc7bad79f024253355f4",
+      "sha256": "0c733e8f97f14aa8402a1131eceb09015c4cbbb2ceddb96f146eb01655e93ce8",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "review navigation or runtime"
     },
     {
       "bytes": 2018,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q1/q1_full_reconstruction_summary.csv",
       "question": "Q1",
       "sha256": "d715e5ed3938d73e5e01f5447d20921ad479e5832e44b634f6622ab63ba2e4a8",
@@ -1442,7 +713,7 @@
     },
     {
       "bytes": 252,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q2/candidate_axis_protocol.csv",
       "question": "Q2",
       "sha256": "7dfc8c60759584fd6de030830cef4d908082b91b2d28f9fc4bbdfca49886bda6",
@@ -1451,7 +722,7 @@
     },
     {
       "bytes": 5277,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q2/core_validation.csv",
       "question": "Q2",
       "sha256": "0c2d7b113422148c3c0032e81c337a219c89086af64d6a90730f5a61f185f2e4",
@@ -1460,7 +731,7 @@
     },
     {
       "bytes": 1059,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q2/lag_primary_descriptive.csv",
       "question": "Q2",
       "sha256": "ea4fa036ae4e4de69810139b506883589b01e32e16fd28d24840bd55f11852a3",
@@ -1469,7 +740,7 @@
     },
     {
       "bytes": 527,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q2/manifest.json",
       "question": "Q2",
       "sha256": "0a8ec8cf484d91d04d51bd437c262f4a9d9537546ad7418d9539fb2b80ff3c45",
@@ -1478,7 +749,7 @@
     },
     {
       "bytes": 3037,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q2/relationships_summary.csv",
       "question": "Q2",
       "sha256": "021860091673e069e0513eabf7281d2f068289a550f222fa6fe974b11c5ecb50",
@@ -1487,7 +758,7 @@
     },
     {
       "bytes": 562,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/h2_preprocess_qa.csv",
       "question": "Q3",
       "sha256": "fd6971743a817655ca198cb9b0cdec7010cc427aa98d5e34486f78e388d07864",
@@ -1496,7 +767,7 @@
     },
     {
       "bytes": 609,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/independent_qa.csv",
       "question": "Q3",
       "sha256": "c6b28a463c0cafef335ab80809cc7849fa6ba322e600f6de2ad8b7010e956734",
@@ -1505,7 +776,7 @@
     },
     {
       "bytes": 36675,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H1/fold_metrics.csv",
       "question": "Q3",
       "sha256": "598404231746d5919b0228414e6eb78fb5d45d9189a262cec29fd6fd618ed812",
@@ -1514,7 +785,7 @@
     },
     {
       "bytes": 992,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H1/prediction_qa.csv",
       "question": "Q3",
       "sha256": "7a7f85a1cb28d354fa083eb85d3ed4d6146ab2892f11bf63c044b7fa0bc51bf8",
@@ -1523,7 +794,7 @@
     },
     {
       "bytes": 2714,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H1/summary.csv",
       "question": "Q3",
       "sha256": "284b8a0752f14b802dd18a8bf46aad94fd9b4981d71ee6d8e8504648247ddc3c",
@@ -1532,7 +803,7 @@
     },
     {
       "bytes": 36703,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_711/fold_metrics.csv",
       "question": "Q3",
       "sha256": "2af85ac1b8c03be070547f753e633a0f094e622379aae5ed9910fbaeb450480f",
@@ -1541,7 +812,7 @@
     },
     {
       "bytes": 9110,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_711/lag_windows.csv",
       "question": "Q3",
       "sha256": "26bbb2a6bb7604b7c4f49a947d5d9db590ccefcfa530bb3c17f40ab30b7c9501",
@@ -1550,7 +821,7 @@
     },
     {
       "bytes": 906,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_711/prediction_qa.csv",
       "question": "Q3",
       "sha256": "2df53c40bc31ad93645bce24ab83e2700ee25d5e413449ebdbecdb9f31438b11",
@@ -1559,7 +830,7 @@
     },
     {
       "bytes": 2711,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_711/summary.csv",
       "question": "Q3",
       "sha256": "8b75d756fccb271874474c3d81cef8af4037be797cbb4b03740b8442b64ff63d",
@@ -1568,7 +839,7 @@
     },
     {
       "bytes": 36644,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_740/fold_metrics.csv",
       "question": "Q3",
       "sha256": "bdf3fcd3915db72c13f9a86f7f5866fdec78fb0490429195c752e7b3e7032196",
@@ -1577,7 +848,7 @@
     },
     {
       "bytes": 9275,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_740/lag_windows.csv",
       "question": "Q3",
       "sha256": "1b671878a03a654e63ef526d07a29f9b9b2a5a0f8a5e15c7c5a21f380854e70b",
@@ -1586,7 +857,7 @@
     },
     {
       "bytes": 958,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_740/prediction_qa.csv",
       "question": "Q3",
       "sha256": "0ad45fdb6fadc2d79419e24cfb6f120f602660956b825cb101ace7bf6ffe8652",
@@ -1595,7 +866,7 @@
     },
     {
       "bytes": 2709,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_740/summary.csv",
       "question": "Q3",
       "sha256": "9856b0de6865e1783b9ee878485020ff3afbdc4503d9cb616ceda09d4a522e69",
@@ -1604,7 +875,7 @@
     },
     {
       "bytes": 36661,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_763/fold_metrics.csv",
       "question": "Q3",
       "sha256": "05dfc66c638c84b5e6dfec1dfd489e28ea4663e4229966cdafbfe7d3ac892a37",
@@ -1613,7 +884,7 @@
     },
     {
       "bytes": 9282,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_763/lag_windows.csv",
       "question": "Q3",
       "sha256": "fcc6972de3e5a488186a17306036945f4a16b50471eaad20bfebaef59c94bfa6",
@@ -1622,7 +893,7 @@
     },
     {
       "bytes": 941,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_763/prediction_qa.csv",
       "question": "Q3",
       "sha256": "0b5679dc15e9a52a46838b3038ce6ea43cee2f26ab7487ab313541b7da562429",
@@ -1631,7 +902,7 @@
     },
     {
       "bytes": 2705,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_random_763/summary.csv",
       "question": "Q3",
       "sha256": "0389dcaee4ec790e718d67bb6969b96a59dd3b9925b745ddec8ac04e5afcb45f",
@@ -1640,7 +911,7 @@
     },
     {
       "bytes": 36672,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_shortcluster_740/fold_metrics.csv",
       "question": "Q3",
       "sha256": "79001e9b82324b3d9d414acc9fcc738c08cc63da09a716af07000ca83f4cf95c",
@@ -1649,7 +920,7 @@
     },
     {
       "bytes": 9281,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_shortcluster_740/lag_windows.csv",
       "question": "Q3",
       "sha256": "478b312d60df06ab473fd7a9d8f2dce0582e9fbabe28be90a0d796a0b0662064",
@@ -1658,7 +929,7 @@
     },
     {
       "bytes": 981,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_shortcluster_740/prediction_qa.csv",
       "question": "Q3",
       "sha256": "56849e1aa719d3466ad60e7ef7da58c5d0e9eb03cdfcdaed588ac627a9ef2c43",
@@ -1667,7 +938,7 @@
     },
     {
       "bytes": 2709,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/integrated_90_H2_shortcluster_740/summary.csv",
       "question": "Q3",
       "sha256": "82893d9c3a9a5d2fa69318e390618589c13bccf4ad83a0a6643ec062cab542db",
@@ -1676,7 +947,7 @@
     },
     {
       "bytes": 850,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/preprocess_qa.csv",
       "question": "Q3",
       "sha256": "fa38d9b27e6967ed8972a065bcb9e47ff99b09680f5c0526e04a755f9d60f5ea",
@@ -1685,7 +956,7 @@
     },
     {
       "bytes": 106,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/preprocess_qa_h1.csv",
       "question": "Q3",
       "sha256": "1f8259d12dee650c76146b9b5205a7200a0c5d342e9551a5cb75a0a5149a2e5e",
@@ -1694,7 +965,7 @@
     },
     {
       "bytes": 9279,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/Q3/q2_lag_windows_h1.csv",
       "question": "Q3",
       "sha256": "5b60e6dde43f8046c4febe12d1c8d193352dbb29449943ddc3abe7f8ff74e316",
@@ -1703,7 +974,7 @@
     },
     {
       "bytes": 11779,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2/file_manifest.json",
       "question": "shared",
       "sha256": "572894fe1afb1e2fee5fa4773eb0a337662475dfb7351930a42dcce9f93fb86c",
@@ -1712,7 +983,7 @@
     },
     {
       "bytes": 1882,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/e1/events.csv",
       "question": "Q2.3",
       "sha256": "08808055b5d259af024d68294549e1dc715917fcf9a9d7990db9a670196bbb48",
@@ -1721,7 +992,7 @@
     },
     {
       "bytes": 756,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/e1/qa.csv",
       "question": "Q2.3",
       "sha256": "9ffb4e694772b767a13eca25839b8e094ff6346f3c36d0f6464ee7888d41abb5",
@@ -1730,7 +1001,7 @@
     },
     {
       "bytes": 20296,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/e1/regimes.csv",
       "question": "Q2.3",
       "sha256": "a5d033ce36ce898bd398e0c4e2ec756ca0a1fed836d3ea6bc620b6bb2ac31fe5",
@@ -1739,7 +1010,7 @@
     },
     {
       "bytes": 63121,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/e345/loho_folds.csv",
       "question": "Q2.3",
       "sha256": "259c8ca93aac2a42613b31fd4625c78a8173221a3a8c684e72069a65a001e03c",
@@ -1748,7 +1019,7 @@
     },
     {
       "bytes": 11079,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/e345/real_models.csv",
       "question": "Q2.3",
       "sha256": "e6627b85f0aaa6a0834fbae5b99cabbf93846e33a389bee11c5b316d15dc7378",
@@ -1757,7 +1028,7 @@
     },
     {
       "bytes": 4089,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/e345/simulation_summary.csv",
       "question": "Q2.3",
       "sha256": "dbee29aa1879d156c92d8875c4dc24a399423e45ca91421a9ac45e3a22b196e5",
@@ -1766,7 +1037,7 @@
     },
     {
       "bytes": 1324,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/final_check/simulation_summary.csv",
       "question": "Q2.3",
       "sha256": "ea59d74cc9ba83882243ffa6decd11a633f0639c2d2979544169998f5a19952b",
@@ -1775,7 +1046,7 @@
     },
     {
       "bytes": 2960,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/final_check/stage_pairs.csv",
       "question": "Q2.3",
       "sha256": "0e87894018c4f5bf7be9a117b0f0d5748981c1018a3b949278e6b20ecdf8e8ba",
@@ -1784,7 +1055,7 @@
     },
     {
       "bytes": 712,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/final_check/stage_summary.csv",
       "question": "Q2.3",
       "sha256": "f9e455d9bf0fedb2a2744dd85c083fa66104d05a2c34d66aa12fb365b29e9f6a",
@@ -1793,7 +1064,7 @@
     },
     {
       "bytes": 3910,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/final_check/summary.csv",
       "question": "Q2.3",
       "sha256": "2105f51b56d0b3389b122a7c778e953367811d725d79ea4c7b1671160b4672fb",
@@ -1802,7 +1073,7 @@
     },
     {
       "bytes": 226,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/axis_qa.csv",
       "question": "Q2.3",
       "sha256": "6616195a1944d957fcb1948c762f90afac3cd256eb8328f466caa7d98044cb9e",
@@ -1811,7 +1082,7 @@
     },
     {
       "bytes": 4474,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/common650.csv",
       "question": "Q2.3",
       "sha256": "082100f988011deaf9c2208142ec70af52507dbdab6d8c46ec7036874fa6021f",
@@ -1820,7 +1091,7 @@
     },
     {
       "bytes": 21921,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/common650_folds.csv",
       "question": "Q2.3",
       "sha256": "15691a8ed79a8dc1c89c9e76116a018d992c3fd2813a0ada75f8986246713cd5",
@@ -1829,7 +1100,7 @@
     },
     {
       "bytes": 766,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/direct_stage.csv",
       "question": "Q2.3",
       "sha256": "d48ea6abc90d59edcfe453114521c7887edac2c8ef324db9270cb0fd7ee6c9b0",
@@ -1838,7 +1109,7 @@
     },
     {
       "bytes": 2301,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/long_window.csv",
       "question": "Q2.3",
       "sha256": "658b72efc5ff0688d51fe995374831a76d6093dddfad4fe95806f1265d740f89",
@@ -1847,7 +1118,7 @@
     },
     {
       "bytes": 439,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/Q2_3_V2/h1_h2/protocol.json",
       "question": "Q2.3",
       "sha256": "4cf55e72b80c7f455b65b3e7037022116bc22fa78142939f6ce6c3f5b4271a38",
@@ -1856,7 +1127,7 @@
     },
     {
       "bytes": 4461,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/clean_replay_comparison.csv",
       "question": "shared",
       "sha256": "a473011b2933d55e2b4b11b6852736f45831ae8f3df19c773f73cd36c3dfca29",
@@ -1865,7 +1136,7 @@
     },
     {
       "bytes": 609,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/independent_qa.csv",
       "question": "shared",
       "sha256": "c6b28a463c0cafef335ab80809cc7849fa6ba322e600f6de2ad8b7010e956734",
@@ -1874,7 +1145,7 @@
     },
     {
       "bytes": 2918,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Delivery_Validation_H1_H2_Replay/manifest.json",
       "question": "shared",
       "sha256": "92278d63d1136c982e98024124d226d47a68ebea6ad92e6caa2ea444dba86b17",
@@ -1883,7 +1154,7 @@
     },
     {
       "bytes": 21393,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/E2_E6_Reimplementation/E2/events.csv",
       "question": "shared",
       "sha256": "d824eb987b8db04faf6042f3916244360151f5692b44c04a7faba1adc98fde92",
@@ -1892,7 +1163,7 @@
     },
     {
       "bytes": 462,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/E2_E6_Reimplementation/E2/historical_event_comparison.csv",
       "question": "shared",
       "sha256": "05f1cb0a92ee659d7673bf2fb084fbe39704fc676cd43bbbdcec4f037942d8fa",
@@ -1901,7 +1172,7 @@
     },
     {
       "bytes": 1221,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/E2_E6_Reimplementation/E2/historical_sensitivity_comparison.csv",
       "question": "shared",
       "sha256": "405d0b73e6c485541a163f128df7a860017b25350fe0e714530a643ba9d968ae",
@@ -1910,7 +1181,7 @@
     },
     {
       "bytes": 979,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/E2_E6_Reimplementation/E2/summary.csv",
       "question": "shared",
       "sha256": "74ee8c285e2126b782f3ab5a61599a3f9e526cc2acd77dfb8a801bd0ba5819b9",
@@ -1919,7 +1190,7 @@
     },
     {
       "bytes": 1552,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/E2_E6_Reimplementation/E6/historical_comparison.csv",
       "question": "shared",
       "sha256": "922ca0eb836f02df310fdc0a6f16782ef40802c5cc51dd3050cc3f88b1504e58",
@@ -1928,7 +1199,7 @@
     },
     {
       "bytes": 6333,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/E2_E6_Reimplementation/E6/main_loss.csv",
       "question": "shared",
       "sha256": "b99abc3d34ee855f9d392605573845d3b7613e58fd672481263dee68443b2978",
@@ -1937,7 +1208,7 @@
     },
     {
       "bytes": 12103,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/E2_E6_Reimplementation/E6/real_models.csv",
       "question": "shared",
       "sha256": "6692e9c999429627d43c1170c076d9185198bc3dec3906a92094174b4c611d49",
@@ -1946,7 +1217,7 @@
     },
     {
       "bytes": 576,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/E2_E6_Reimplementation/E6/simulation_summary.csv",
       "question": "shared",
       "sha256": "1627ac1504138587f8cb31eefbe1c1560dfa5400633798ba248e962954e28ea2",
@@ -1955,7 +1226,7 @@
     },
     {
       "bytes": 4466,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/E2_E6_Reimplementation/isolated_core_comparison.csv",
       "question": "shared",
       "sha256": "9480f3632c7102a87b169091ad462c29572223241bd559303f032f046c5d1658",
@@ -1964,7 +1235,7 @@
     },
     {
       "bytes": 609,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/E2_E6_Reimplementation/isolated_core_qa.csv",
       "question": "shared",
       "sha256": "c6b28a463c0cafef335ab80809cc7849fa6ba322e600f6de2ad8b7010e956734",
@@ -1973,7 +1244,7 @@
     },
     {
       "bytes": 1127,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/E2_E6_Reimplementation/isolated_e2_e6_comparison.csv",
       "question": "shared",
       "sha256": "b1e0f7a6c311b6f1c0aec00da9ada2b3fdae780ab19eea477cfa06f866166d64",
@@ -1982,7 +1253,7 @@
     },
     {
       "bytes": 352,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/E2_E6_Reimplementation/isolated_environment.txt",
       "question": "shared",
       "sha256": "5687ddf4e62877da6ee12eaf8db1674e1a20ae192757b21ed5a09bcc728f7585",
@@ -1991,7 +1262,7 @@
     },
     {
       "bytes": 3401,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q1/diagnostics/q1_anomaly_allheat.csv",
       "question": "Q1",
       "sha256": "7da0e3f4487173c21f01359fc86c6be29f29bfa1a03dffe6f80d05b8b830cf84",
@@ -2000,7 +1271,7 @@
     },
     {
       "bytes": 2063,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q1/diagnostics/q1_gate_summary.csv",
       "question": "Q1",
       "sha256": "d1b7b3cfdc72d2df775b2ccfb2b2dd7dd480d738c8e4b295b5e41a02bfd08e85",
@@ -2009,7 +1280,7 @@
     },
     {
       "bytes": 1436,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q1/diagnostics/q1_native_basis_summary.csv",
       "question": "Q1",
       "sha256": "a96673ecca0878c748452a75d312dec7fb17dc6af178780a66834f62ca960ab4",
@@ -2018,7 +1289,7 @@
     },
     {
       "bytes": 3152,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q1/diagnostics/q1_peak_masking_local_summary.csv",
       "question": "Q1",
       "sha256": "043165966677d6094ce9dbf1ddca6a58028b529c873049db52fe0ab417b65370",
@@ -2027,7 +1298,7 @@
     },
     {
       "bytes": 3073,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q1/diagnostics/q1_peak_masking_summary.csv",
       "question": "Q1",
       "sha256": "78aa9d14a0db4e8f591c74f3887c94bb6378df5b993c8d542bc8a2beb09aa56d",
@@ -2036,7 +1307,7 @@
     },
     {
       "bytes": 730,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q1/diagnostics/q1_saturation_structure.csv",
       "question": "Q1",
       "sha256": "47ca398ce239cbc4e030685ea302c4d1c2740b8fe62c47383a06aa0e4e52ebe3",
@@ -2045,7 +1316,7 @@
     },
     {
       "bytes": 1038,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q1/finalization/README.md",
       "question": "Q1",
       "sha256": "293ff9719b3aaa60dca9644347ad2365e228932730db1b4367297d2c596eeb09",
@@ -2054,7 +1325,7 @@
     },
     {
       "bytes": 1662,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q1/finalization/q1_full_reconstruction_summary.csv",
       "question": "Q1",
       "sha256": "9f83e86081df8779f06e599c7dce71e250e706341b0517f03507e2b8b396eca7",
@@ -2063,7 +1334,7 @@
     },
     {
       "bytes": 800,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q1/finalization/q1_plot_manifest.csv",
       "question": "Q1",
       "sha256": "732552330f75e48d3a82429aab0cf963b20564b5d92b890606b2078ec3b6ead9",
@@ -2072,7 +1343,7 @@
     },
     {
       "bytes": 625,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q1/finalization/q1_saturation_simulation_medians.csv",
       "question": "Q1",
       "sha256": "f20b346ee6f55be3b9420493aaa2e7b8180a3fc7fe3146fd21ae5cb812fe9d19",
@@ -2081,7 +1352,7 @@
     },
     {
       "bytes": 769,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q1/finalization/q1_saturation_structure.csv",
       "question": "Q1",
       "sha256": "6e0e83ef11d0e9404b19a67c758bf3ae0f600cb88cc93cd3fbdc4ae4a13dcb8a",
@@ -2090,7 +1361,7 @@
     },
     {
       "bytes": 830,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q1/tables/q1_peak_audit.csv",
       "question": "Q1",
       "sha256": "7177903ebce9354f6217f9bc56fba0f1b2c7c32679f33b474990ee6c290e0915",
@@ -2099,7 +1370,7 @@
     },
     {
       "bytes": 7955,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q1/tables/q1_peak_blocked.csv",
       "question": "Q1",
       "sha256": "54598ddb6434fdfe79abf78aa1876007bf828dad3eaa1151942e60c6ae29613b",
@@ -2108,7 +1379,7 @@
     },
     {
       "bytes": 2270,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q1/tables/q1_peak_mask_fit_metrics.csv",
       "question": "Q1",
       "sha256": "ba0227de36978a371df55bcda0efacadcbec21aee8ee9656ab379f46dab16ba8",
@@ -2117,7 +1388,7 @@
     },
     {
       "bytes": 5184,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Results/Q2/instantaneous_flow/v4/flow_summary.csv",
       "question": "Q2",
       "sha256": "447d3f77d8880f0d936c38a393dbe8f3795cf138fcd534670c586138cf7d95a2",
@@ -2125,44 +1396,35 @@
       "usage": "compact audited evidence or required calibration table"
     },
     {
-      "bytes": 725,
-      "evidence": "review candidate",
+      "bytes": 716,
+      "evidence": "Supporting evidence",
       "path": "Results/README.md",
       "question": "shared",
-      "sha256": "567743425aeea1acce30833eb737345d46611c49d80a13a85b0a0ee88146a994",
+      "sha256": "d1ec41ae71a86d60fcfac9f1f4cb4a04c7d3d01a57d068ed03399c0bc7332e36",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "compact audited evidence or required calibration table"
     },
     {
-      "bytes": 689,
-      "evidence": "review candidate",
-      "path": "SUPPORT_HANDOFF.md",
-      "question": "shared",
-      "sha256": "4cfa367612ebe67761dae0bd1cb32523df75d0a5e01c71aa2f3e7ba7fd539673",
-      "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
-      "usage": "review navigation or runtime"
-    },
-    {
-      "bytes": 882,
-      "evidence": "review candidate",
+      "bytes": 878,
+      "evidence": "Supporting evidence",
       "path": "Source_Code/README.md",
       "question": "shared",
-      "sha256": "708e38fb8cca6248253060a86c4a1b81ac54ad522f56899f6596fef043be68db",
+      "sha256": "c614cba472188250a6cddfb2fdb370445c787d7e17c65209c55d4cdc3a89e8c3",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "reproduction source, tests or protocol"
     },
     {
-      "bytes": 3800,
-      "evidence": "review candidate",
+      "bytes": 3750,
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/delivery_validation_h1_h2/README.md",
       "question": "shared",
-      "sha256": "c6a69961daeaf4fefc2919122381127394dcf52fe02d56c86daa259a0616a786",
+      "sha256": "830fbe8ccdd1b1ec15d726428555ecbb39d234817a48e7edcd2134dea95c3d86",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "reproduction source, tests or protocol"
     },
     {
       "bytes": 5327,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/delivery_validation_h1_h2/build_h2_adapter.py",
       "question": "shared",
       "sha256": "8d3eb2ea76ec55e64297250017c40eb13ea2c7a65f9145ebc1a156ddc99f2f49",
@@ -2171,7 +1433,7 @@
     },
     {
       "bytes": 3932,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/delivery_validation_h1_h2/model_core_h2.py",
       "question": "shared",
       "sha256": "c71173e9db7cdf390b5617036e069b8a6d5d064a7fc032863f4bde9f06c271f2",
@@ -2180,7 +1442,7 @@
     },
     {
       "bytes": 2790,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/delivery_validation_h1_h2/prepare_h2.py",
       "question": "shared",
       "sha256": "2508777495f84c9adbc6adf7904c8af2400cf23cb47b23c65355e09fce63b5e5",
@@ -2189,7 +1451,7 @@
     },
     {
       "bytes": 1638,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/delivery_validation_h1_h2/repack_local_wheels.py",
       "question": "shared",
       "sha256": "0e695fde92f2109deb2b48753fbde1236c8f7c04cebf13f46879e3599c8eab33",
@@ -2198,7 +1460,7 @@
     },
     {
       "bytes": 180,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/delivery_validation_h1_h2/requirements.linux-core.lock.txt",
       "question": "shared",
       "sha256": "f3d091b5f1f728d0125dde6cd570f4a1988046db61699a9907c1a3867e052bfa",
@@ -2207,7 +1469,7 @@
     },
     {
       "bytes": 155,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/delivery_validation_h1_h2/requirements.txt",
       "question": "shared",
       "sha256": "042391fcdac57c8e32432936c2679ed8763fcc5a1c237e80d29f0ae711564861",
@@ -2216,7 +1478,7 @@
     },
     {
       "bytes": 9013,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/delivery_validation_h1_h2/run_h2.py",
       "question": "shared",
       "sha256": "f41e23f0894ac813dbbae3b0f2c0d38322549a6de0a979c9b8a174f6debbcc2e",
@@ -2225,7 +1487,7 @@
     },
     {
       "bytes": 5104,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/delivery_validation_h1_h2/run_validation.py",
       "question": "shared",
       "sha256": "84ca4e3953f6e5febebdab5facb359d35a242a3084ab920ed144bdec6ae273bf",
@@ -2234,7 +1496,7 @@
     },
     {
       "bytes": 10534,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/delivery_validation_h1_h2/validate_q2_core.py",
       "question": "Q2",
       "sha256": "165e45f8093d83fef220e2cb9148b599112dd6da4f7002c14a2f37f14fa12430",
@@ -2243,7 +1505,7 @@
     },
     {
       "bytes": 3548,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/delivery_validation_h1_h2/verify_runs.py",
       "question": "shared",
       "sha256": "5dac2f305b38a01b95b060e6edd2f3e0dfb06314387b55a7c5da0bc58ac5a67e",
@@ -2252,7 +1514,7 @@
     },
     {
       "bytes": 3700,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q1_spectral_reconstruction/README.md",
       "question": "Q1",
       "sha256": "f931d40e49f5b45a76aedf93d74f8ce4f6595fd5d4b434003c48cd254f0f709b",
@@ -2261,7 +1523,7 @@
     },
     {
       "bytes": 1997,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q1_spectral_reconstruction/run.py",
       "question": "Q1",
       "sha256": "f61687a016bc67bd30f549dfd594d4247bc4df1a05abe376f37952e0ced899de",
@@ -2270,7 +1532,7 @@
     },
     {
       "bytes": 10914,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q2_instantaneous_flow/v4/run.py",
       "question": "Q2",
       "sha256": "ab7dac71dce766a5516f1f9f38fd28ddf7fc467d153c8eb6c5e37fa6b9149995",
@@ -2279,7 +1541,7 @@
     },
     {
       "bytes": 3906,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q2_regime_delay_v2/README.md",
       "question": "Q2",
       "sha256": "1fcfe9708852a381cdc569d4266791afdfadf61122f5ca460f9c2ae06a84180c",
@@ -2288,7 +1550,7 @@
     },
     {
       "bytes": 4749,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q2_regime_delay_v2/e1.py",
       "question": "Q2",
       "sha256": "1fba00cdc3b7e8cc79db07854b02e5d1dde3c47a7799fe4adb76775bca402c2a",
@@ -2297,7 +1559,7 @@
     },
     {
       "bytes": 4242,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q2_regime_delay_v2/e2_reimplemented.py",
       "question": "Q2",
       "sha256": "e38b3915896fac46e53f4164df14eb0631c693dbc2a0723b37e25efbfbb0061d",
@@ -2306,7 +1568,7 @@
     },
     {
       "bytes": 8992,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q2_regime_delay_v2/e345.py",
       "question": "Q2",
       "sha256": "7f8a707d88df5612fed89b6c82d3e5de940cf512bccfab0c0bd8ebccbfbe0eb5",
@@ -2315,7 +1577,7 @@
     },
     {
       "bytes": 10141,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q2_regime_delay_v2/e6_reimplemented.py",
       "question": "Q2",
       "sha256": "2e9e83eec17ec2330c2fc51b1ebcc41d29830c961135be7e1b55be548172094d",
@@ -2324,7 +1586,7 @@
     },
     {
       "bytes": 6216,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q2_regime_delay_v2/final_check/run.py",
       "question": "Q2",
       "sha256": "37be0ba32f0f80cc6e9314f35d84e596c4637689724ebdfeff45b9c20dc44edf",
@@ -2333,7 +1595,7 @@
     },
     {
       "bytes": 2764,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q2_regime_delay_v2/final_check/stage.py",
       "question": "Q2",
       "sha256": "8e38e232e14235a12048e8235a52baffd56dc1de5c4c011150a028696dfef690",
@@ -2342,7 +1604,7 @@
     },
     {
       "bytes": 7592,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q2_regime_delay_v2/h2_sensitivity.py",
       "question": "Q2",
       "sha256": "d7a0960f388659211b2e40ee0aa2610681fecab93a3d9bb5dc3ca7afcdcc8b61",
@@ -2351,7 +1613,7 @@
     },
     {
       "bytes": 166,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q3_integrated_validation/.gitignore",
       "question": "Q3",
       "sha256": "1a5c9cf25a39768d2c1c612e3b32f71b7765d16e6dca7ffbadce43c80825d85e",
@@ -2360,7 +1622,7 @@
     },
     {
       "bytes": 1847,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q3_integrated_validation/ARCHIVE_NOTE.md",
       "question": "Q3",
       "sha256": "63a78e0fe406ebe867ea9158cf10fec237be731298df9c61594771d9bf038774",
@@ -2369,7 +1631,7 @@
     },
     {
       "bytes": 7537,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q3_integrated_validation/README.md",
       "question": "Q3",
       "sha256": "f4f4f2be30a03793f3412d676e6a6156b34dabbd2146f40f755734aa1c8ded4b",
@@ -2378,7 +1640,7 @@
     },
     {
       "bytes": 1399,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q3_integrated_validation/extract.py",
       "question": "Q3",
       "sha256": "6a57ea4c1c60a48cdd0255724353b1c6fb01de7cdee465e4af077202d4b4e508",
@@ -2387,7 +1649,7 @@
     },
     {
       "bytes": 3865,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q3_integrated_validation/model_core.py",
       "question": "Q3",
       "sha256": "a59601f6faa4a8b7d32df160092bce4df84658f9e7009f0df62bb3b10f74c9e3",
@@ -2396,7 +1658,7 @@
     },
     {
       "bytes": 6989,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q3_integrated_validation/prepare.py",
       "question": "Q3",
       "sha256": "4b7da1df67f03a876c274d1a07a9fafbdc46f271e8bbab4b094af60992c2e1b1",
@@ -2405,7 +1667,7 @@
     },
     {
       "bytes": 2031,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q3_integrated_validation/prepare_h1.py",
       "question": "Q3",
       "sha256": "8a83d2ac194807f92dec80190b828ba1612961b513ac93db1488067c70c1bbf1",
@@ -2414,7 +1676,7 @@
     },
     {
       "bytes": 724,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q3_integrated_validation/prepare_raw_baseline.py",
       "question": "Q3",
       "sha256": "d9b84e3c800da30d6c2a5956753ffdaefd4ec6a77ab91c53208e58e0e784e56e",
@@ -2423,7 +1685,7 @@
     },
     {
       "bytes": 9144,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q3_integrated_validation/run.py",
       "question": "Q3",
       "sha256": "3806872e6d37e447280285a3facea30da839dd3728dd77f2ba1976615ffa5609",
@@ -2432,7 +1694,7 @@
     },
     {
       "bytes": 2419,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/experiments/q3_integrated_validation/verify.py",
       "question": "Q3",
       "sha256": "4c9d2b74f40155091dc2719031df5d4d25ad0591d24ad29cc978d62300739422",
@@ -2440,17 +1702,17 @@
       "usage": "reproduction source, tests or protocol"
     },
     {
-      "bytes": 12986,
-      "evidence": "review candidate",
+      "bytes": 12944,
+      "evidence": "Supporting evidence",
       "path": "Source_Code/scripts/audit_results.py",
       "question": "shared",
-      "sha256": "2fe0eb77783033e29b55ff40af1d030c062a62dcf22f260dd9f932abee2bf260",
+      "sha256": "e4886d6684a2e07f900fc85861d5b012894d14b65e581fa67a6f6f0f87bc49e6",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "reproduction source, tests or protocol"
     },
     {
       "bytes": 2504,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/scripts/build_figures.py",
       "question": "shared",
       "sha256": "355f398d294de9ee701e5295171a56fc8b89741ae53b50b332686b0d4ab91ffa",
@@ -2459,7 +1721,7 @@
     },
     {
       "bytes": 20564,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/scripts/build_h1_h2_remaining_figures.py",
       "question": "shared",
       "sha256": "c51d481ede56bd624e03db0b52f9672c420b93b993103f64873a3b8d8be79f4d",
@@ -2467,17 +1729,17 @@
       "usage": "reproduction source, tests or protocol"
     },
     {
-      "bytes": 11355,
-      "evidence": "review candidate",
+      "bytes": 11330,
+      "evidence": "Supporting evidence",
       "path": "Source_Code/scripts/build_submission_zip.py",
       "question": "shared",
-      "sha256": "3b74879b3ce385029de86f0627c544d4a363192dcaed8996e20cd6c0c1827072",
+      "sha256": "a0c7481714b614710c5381a61b1143769e33625adae4f91cf5c99e1ae4f02cf9",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "reproduction source, tests or protocol"
     },
     {
       "bytes": 2271,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/scripts/prepare_data.py",
       "question": "shared",
       "sha256": "d0453b14bd97c7c739174048ee1d1b6ab7bdc4c4e80670163b396ce835e280cd",
@@ -2486,7 +1748,7 @@
     },
     {
       "bytes": 488,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/scripts/verify_data.py",
       "question": "shared",
       "sha256": "f3efe82a921a550d5ea7566373f3868a3c5a9dbd5405fd091d30d83a0bbc0794",
@@ -2495,7 +1757,7 @@
     },
     {
       "bytes": 7767,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/scripts/verify_q1_outputs.py",
       "question": "Q1",
       "sha256": "8a7bed32f6cc9044fa4fef8d18ccceb448c775a73b3b14beb2774d40ac167070",
@@ -2504,7 +1766,7 @@
     },
     {
       "bytes": 2736,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/scripts/verify_submission.py",
       "question": "shared",
       "sha256": "1338d2a3f3f624da669a9703162e26b2ee51ca310bf4e86db6a830bddb7b1138",
@@ -2513,7 +1775,7 @@
     },
     {
       "bytes": 37,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/src/apmcm/__init__.py",
       "question": "shared",
       "sha256": "c4aedeeb4d2b73931420dabdb415c3b306216e3a36f2d6806711941d42b55b96",
@@ -2522,7 +1784,7 @@
     },
     {
       "bytes": 1427,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/src/apmcm/common/__init__.py",
       "question": "shared",
       "sha256": "902ff94daadfc49d58caa37ec575feb820f818174326daebc33210588ca9380c",
@@ -2531,7 +1793,7 @@
     },
     {
       "bytes": 806,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/src/apmcm/common/paths.py",
       "question": "shared",
       "sha256": "d735e5462128e6f8a7381a583bb30f7eca1841c9f7badf4b48480b5cd57b8639",
@@ -2540,7 +1802,7 @@
     },
     {
       "bytes": 37,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/src/apmcm/data/__init__.py",
       "question": "shared",
       "sha256": "c4aedeeb4d2b73931420dabdb415c3b306216e3a36f2d6806711941d42b55b96",
@@ -2549,7 +1811,7 @@
     },
     {
       "bytes": 3927,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/src/apmcm/data/loader.py",
       "question": "shared",
       "sha256": "f2e1d0e347cee1812f332a2cd3eea2023d7976f58bc0c4bc49cb1a50ef302957",
@@ -2558,7 +1820,7 @@
     },
     {
       "bytes": 1864,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/src/apmcm/data/verify.py",
       "question": "shared",
       "sha256": "81bbfbc5bcb2cc1384d1f8830fd9986d59e60a5d78dd5497520d9db176ce58df",
@@ -2567,7 +1829,7 @@
     },
     {
       "bytes": 37,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/src/apmcm/q1/__init__.py",
       "question": "Q1",
       "sha256": "c4aedeeb4d2b73931420dabdb415c3b306216e3a36f2d6806711941d42b55b96",
@@ -2576,7 +1838,7 @@
     },
     {
       "bytes": 5165,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/src/apmcm/q1/baseline.py",
       "question": "Q1",
       "sha256": "b6f143eeaf1050b9f6aeea41c3c358fb48beeabda476fc166c0f5c6170440a1c",
@@ -2585,7 +1847,7 @@
     },
     {
       "bytes": 7095,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/src/apmcm/q1/figures.py",
       "question": "Q1",
       "sha256": "138ebec4faae5134002e540a20951ebdee7faeb4b3d62015a833213c742ba084",
@@ -2594,7 +1856,7 @@
     },
     {
       "bytes": 4507,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/src/apmcm/q1/peak_fit_metrics.py",
       "question": "Q1",
       "sha256": "7c350c07af1dc0063042cda60f29df435b070899d2fd7f5b504ad078ad5b92e8",
@@ -2603,7 +1865,7 @@
     },
     {
       "bytes": 13631,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/src/apmcm/q1/peak_study.py",
       "question": "Q1",
       "sha256": "8dc47625d5131a7d30f48043d3ef86f032da4a1fef118fee54898da85e08f50d",
@@ -2612,7 +1874,7 @@
     },
     {
       "bytes": 8964,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/src/apmcm/q1/reconstruct.py",
       "question": "Q1",
       "sha256": "ae318c0ab607a03fd4b859c272ca0f95160764b2790aa2c20f88d1d2440201d4",
@@ -2621,7 +1883,7 @@
     },
     {
       "bytes": 1188,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/src/apmcm/q1/render_one.py",
       "question": "Q1",
       "sha256": "2ee5c9eeb0a50d1e8d0349f976ca35bb50b8c055d43578be3a763744a686489e",
@@ -2630,7 +1892,7 @@
     },
     {
       "bytes": 5613,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/src/apmcm/q1/saturation_study.py",
       "question": "Q1",
       "sha256": "c99916ab7b4d38b6f1e1d5916fedba862eec79891018d340e6410454aabb2ea3",
@@ -2639,7 +1901,7 @@
     },
     {
       "bytes": 611,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/tests/test_data_loader.py",
       "question": "shared",
       "sha256": "d25eb72aee806985d353acad4b328974f2ddc6e521983e4505b92f425889c6fd",
@@ -2648,7 +1910,7 @@
     },
     {
       "bytes": 3058,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/tests/test_q1.py",
       "question": "Q1",
       "sha256": "e7f3a30054e9ed676b929f70f87e49896ebf1693c8a9028ae5d666d1cd06a0e6",
@@ -2657,7 +1919,7 @@
     },
     {
       "bytes": 1904,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "Source_Code/tests/test_release_archive.py",
       "question": "shared",
       "sha256": "6e5de0aa57f6823dddbedf5635463c3232fa927f83bcf1f78d9e8306e686036e",
@@ -2665,8 +1927,620 @@
       "usage": "reproduction source, tests or protocol"
     },
     {
+      "bytes": 9026,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Experiments/compute_q3_residual_tables.py",
+      "question": "Q3",
+      "sha256": "093702b6ebc63263f27991df9f27a6f761890a34396e20cee63b47a5dc206903",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 24327,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Experiments/run_q1_q2_supplemental_diagnostics.py",
+      "question": "Q1",
+      "sha256": "6aa3842aa92d01d068b519bccffc1b360e77bea3404b6dee5871b870272fe63c",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 17300,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Experiments/run_q3_lead_feedback_grid.py",
+      "question": "Q3",
+      "sha256": "4bd738836f842f3584418834c540cfecdf9cc543ca074002f4fd05bcf6c3cdae",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 11346,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Experiments/run_q3_unified_comparators.py",
+      "question": "Q3",
+      "sha256": "9fccbea67bf5db41005feda45f0820d2073af750f3ab774dc6f3232b32df5927",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 54405,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig01_overall_framework.pdf",
+      "question": "shared",
+      "sha256": "f155f639578aa1e250a2220fc286c588650346a71d2e971053200a88b9919759",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 28832,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig01_overall_framework.svg",
+      "question": "shared",
+      "sha256": "3f00d68bdec63e5a7fb074013aa5b8bd307b3a2fce915c2fea0e63137cc126f2",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 59209,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig02_fifth_heat_clock_audit.pdf",
+      "question": "shared",
+      "sha256": "906e75780522903b7824ad81e229dfcb69e7559890c4e63d9fc1824a2a2db2e9",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 256237,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig02_fifth_heat_clock_audit.svg",
+      "question": "shared",
+      "sha256": "ca3508646fbccdec6b2b6d63dd3c3e82e3307eb2d8fb385b607974feb5164593",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 330701,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig03_q1_spectral_diagnostics.pdf",
+      "question": "Q1",
+      "sha256": "3e294e02c0febad6862595a1c2eba4b8bcf0d376889ca6d04a20f1be9f9a9aa2",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 488930,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig03_q1_spectral_diagnostics.svg",
+      "question": "Q1",
+      "sha256": "d14bf95da01f9110068e1480d31c476cdab2716080d7eb56dc15c979785e537a",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 169071,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig04_q1_surfaces_plate1.pdf",
+      "question": "Q1",
+      "sha256": "82ef12e56a69333f697d3c5e008e994b9d6544a1621f9ec467be5ab12cc70412",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 308106,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig04_q1_surfaces_plate1.svg",
+      "question": "Q1",
+      "sha256": "8f19e6230cba8faa9b686ca75ee3899075a1ed2896858f9c5502ac040fcbf5e0",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 194339,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig05_q1_surfaces_plate2.pdf",
+      "question": "Q1",
+      "sha256": "dbd66356c8a5f5edd5039b9b260dc5bbdf3987e05f3369b3ea84ce49690a55b9",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 345643,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig05_q1_surfaces_plate2.svg",
+      "question": "Q1",
+      "sha256": "104c3f0edd68981622ddd67644378d1998e4616b648167a774ef649c86de38a6",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 164081,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig06_q2_1_flow_and_six_curves.pdf",
+      "question": "Q2",
+      "sha256": "bc7262e1a63d2da27f8afb4e68a2bf06d949614305de28ff101f9386732f36fd",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 437529,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig06_q2_1_flow_and_six_curves.svg",
+      "question": "Q2",
+      "sha256": "d58ecdfa43d71a66976dde8eac54b62aa50a6c77dba6cde341e2585ed27008db",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 100684,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig07_q2_2_continuous_dose_and_stages.pdf",
+      "question": "Q2",
+      "sha256": "a4c9382ae23410baa8b7165398091653e299590df4bde50ae3b55a07634883fd",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 283925,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig07_q2_2_continuous_dose_and_stages.svg",
+      "question": "Q2",
+      "sha256": "458eba7548ea913ba1072900c6b5a88770bb4a5dfe8a5473cf7fd05a2edbfab8",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 51547,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig08_q2_3_lag_identifiability.pdf",
+      "question": "Q2",
+      "sha256": "7d7b7c4bd67c5b4932a2ac6d25dfe9913e370b8d734d6242c9a58ccf94efdf6d",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 118012,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig08_q2_3_lag_identifiability.svg",
+      "question": "Q2",
+      "sha256": "fa7de78a0644fe53e7ed58e4e59589e8af9748f5d88752cb8776cacd0f13a6b6",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 39014,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig09_q3_information_boundary.pdf",
+      "question": "Q3",
+      "sha256": "26a9102674110530c60e2d1f16fa0cd3548233cfee0878daf9ebcfd923ce6e05",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 19483,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig09_q3_information_boundary.svg",
+      "question": "Q3",
+      "sha256": "fec18012fcbbd43d31b7fa8f88c6b97eb18d8e1d10fbd90230ef35ba2dfb7382",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 193500,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig10_q3_loho_trajectories_co.pdf",
+      "question": "Q3",
+      "sha256": "745b2b8086e32c1060bd02d98160005b964e78dcfe910a0c9cc5657bfaf01f2a",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 516169,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig10_q3_loho_trajectories_co.svg",
+      "question": "Q3",
+      "sha256": "544d6fa01edf1eefd6a687208abc78090a2bc64d4c2fed6fbfb77c160b45bac4",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 194132,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig11_q3_loho_trajectories_co2.pdf",
+      "question": "Q3",
+      "sha256": "e65c03547056d29cc18281aa995d59aea8e980712054b43c68134dbd82e48050",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 522289,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig11_q3_loho_trajectories_co2.svg",
+      "question": "Q3",
+      "sha256": "fd56f6e6865311b1eae8312744e0c41219882829651a98e07e046359c73a7e85",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 37545,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig12_q3_model_comparison_matrix.pdf",
+      "question": "Q3",
+      "sha256": "7bd1ac175fbfd77b9f83b2b8d4b54de91ecf97ef7008b55bb4cd0b4ac487bf4d",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 61803,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig12_q3_model_comparison_matrix.svg",
+      "question": "Q3",
+      "sha256": "42d57ba1cb59b94babca34a2e6ebc202d230edf35a07d93b50d101665925c424",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 101835,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig13_q3_parity_scatter.pdf",
+      "question": "Q3",
+      "sha256": "5a73b5f7b3589bdcea524f7f97b703f21d471c11e230ae2034e39f27309d50b9",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 882875,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig13_q3_parity_scatter.svg",
+      "question": "Q3",
+      "sha256": "55a80b3ae39fa78cdada6aab86783d76e2316c1b2e4155778713337a7868e982",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 49127,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig14_q3_residual_diagnostics.pdf",
+      "question": "Q3",
+      "sha256": "1820f213d4ea2eb34cfc6d57de8e3b4febdfd613ed15b5b640446e9af69d87c3",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 112497,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig14_q3_residual_diagnostics.svg",
+      "question": "Q3",
+      "sha256": "73277e1bb8ea73211042fa6b31531384a0b114cd8850b53fd5e60de1811240c0",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 64996,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig15_q3_lead_feedback_sensitivity_2d.pdf",
+      "question": "Q3",
+      "sha256": "53dc51d5836b0b976e507073640f88fd0323d1fe107b2615a5e82424cb73895d",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 104310,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/fig15_q3_lead_feedback_sensitivity_2d.svg",
+      "question": "Q3",
+      "sha256": "264d139673c9dc2357bcf3d34c408f1f61d7835152a5e05e5cdffa4e833fdd95",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 29572,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/figA1_q1_audit_counts.pdf",
+      "question": "Q1",
+      "sha256": "397ee1b45f1bcd651d80aff0b858e443b7c6b017e7461ba44da5c162e95959cb",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 48885,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/Figures/figA1_q1_audit_counts.svg",
+      "question": "Q1",
+      "sha256": "1b6a8fafa0dbe18cc48cd38b06eccdbd585e66839c21a6ba0b955b6320d5ce90",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 246,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/figures_data/fig02_fifth_heat_h2_axes.csv",
+      "question": "shared",
+      "sha256": "6897ee0e70571bbbc8240da7ea328e38110495848e4461a160d09e7ebd0cf2b6",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 1505,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/figures_data/fig03_q1_benchmark_metrics.csv",
+      "question": "Q1",
+      "sha256": "dff51f6b9ea9a8d9dad38f143c3854cb6076125721084a2e259d3c3b99e4300c",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 1814,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/figures_data/fig06_q2_1_method_properties.csv",
+      "question": "Q2",
+      "sha256": "84b885d33741acfa9e56c61f50761e2c7734b4a4cb29e36a35179cc2320e0468",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 3031,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/figures_data/fig07_q2_2_stage_summary.csv",
+      "question": "Q2",
+      "sha256": "fa1b46f0c25eeaae6f3d15c4844af9b3c86913ffdd073b327b208832a5f8aad2",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 779,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/figures_data/fig08_q2_3_bootstrap_summary.csv",
+      "question": "Q2",
+      "sha256": "52134c6671c3c39cef3b9eed1a2c87e5b0fedf8501676ed8fc1bee3ffa5e548d",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 1376,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/figures_data/fig10_q3_loho_co_metrics.csv",
+      "question": "Q3",
+      "sha256": "e514c2b230ac0758588bfeef7af4b62046f4b4468aaafcdcfaddf9185d30128e",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 2046,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/figures_data/fig11_q3_loho_co2_metrics.csv",
+      "question": "Q3",
+      "sha256": "0d89cb3bb10dc93e833c094982dc6624d233009fa979436b65acb53e61b1a696",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 3828,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/figures_data/fig12_q3_unified_model_comparison.csv",
+      "question": "Q3",
+      "sha256": "2b920bbb5b3d15cfc2a909edea42ef6c5ab532438a3d96a24a962768fe24263e",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 541,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/figures_data/fig13_q3_parity_summary.csv",
+      "question": "Q3",
+      "sha256": "fcd59fdc869fa3bec5c14f98fce68a02b9def25e71b90310bbb86c73dcb073e7",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 11524,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/figures_data/fig14_q3_stage_residuals.csv",
+      "question": "Q3",
+      "sha256": "f8f2b227c3732b9211e5da450b57d71c50c37e2da17c595592800885d32d79b3",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 73714,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/figures_data/fig15_q3_lead_feedback_2d_h1.csv",
+      "question": "Q3",
+      "sha256": "f090214ce90f58c5035ff4d77ca0b3c9f298f8fb23c2409b8058ce97809e56c3",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 1954,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/figures_data/figA1_q1_audit_counts.csv",
+      "question": "Q1",
+      "sha256": "d87ea8d994ba35faf0e04e677ac9b5ca211e0cda2543f81576fffb8620e9cd72",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 53186,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/scripts/make_framework_and_q1_q2_figures.py",
+      "question": "Q1",
+      "sha256": "1ade2b8bbba87553219ddcfcccd32aa98f410854765ad999825e72c3ebee3bac",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 39423,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/scripts/make_q3_figures.py",
+      "question": "Q3",
+      "sha256": "dbce99f6ad3fbffea02ede4afa0aa9d588f4f04892f06910820d2a2aa292822a",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 2273,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Figure_Assets/scripts/style.py",
+      "question": "shared",
+      "sha256": "e64b59b14fe5b9dea085ef224783374f3e3dfd322844ccd88a48e8b8f8e682bc",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 4329,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/README.md",
+      "question": "shared",
+      "sha256": "64908755865803c7bf7d3b8bceed326d8866cb64554c83a43a34f106ee4bd420",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 858009,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/lead_feedback_sensitivity/h1_lead_feedback_folds.csv",
+      "question": "Q3",
+      "sha256": "6a289b443800d2bb8587f4aedd6837c2f1fc4c9bb862c896aa5fe14066ee1940",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 74835,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/lead_feedback_sensitivity/h1_lead_feedback_summary.csv",
+      "question": "Q3",
+      "sha256": "56ae69407c72c6b02f16782eabd56ef825aa2489b82113acbc6eff2cf32d261c",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 36692,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/raw_90_H1/fold_metrics.csv",
+      "question": "Q3",
+      "sha256": "9f96c698e3f0dcc57de6d156f473f182d8e213d50d1f5abdb4f269fdb697a8f7",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 2713,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/raw_90_H1/summary.csv",
+      "question": "Q3",
+      "sha256": "2a90a7c0ef1d3fdf72b914a9bb552d78af7c910521d218a4f3a8b790c2bf718e",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 52489,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/residual_diagnostics/q3_fifth_heat_clock_residuals.csv",
+      "question": "Q3",
+      "sha256": "5cb779bfe3f40abc14e69bf8b889d15ef4f817c500d14f888201870f95582252",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 15826,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/residual_diagnostics/q3_residuals_by_concentration_quartile_h1.csv",
+      "question": "Q3",
+      "sha256": "e6555dff79b35f1ef85b91da22545eab9f6b5ad4e24a2c94a0780f725d840347",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 35873,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/residual_diagnostics/q3_residuals_by_dose_decile_h1.csv",
+      "question": "Q3",
+      "sha256": "dc2d40b1a45da69278b7cd7e73e5b897e53e93cb717fdf7abf2ce4d7deb2765a",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 11647,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/residual_diagnostics/q3_residuals_by_stage_h1.csv",
+      "question": "Q3",
+      "sha256": "9fe92c06b56a5f9ec366db9a2d37615cf8d362a5416cdcb9a0d2f664128d50af",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 8664,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/residual_diagnostics/q3_residuals_by_transition_regime_h1.csv",
+      "question": "Q3",
+      "sha256": "53a8c6c91eb2347269e0977f96d4d31aa5fbac0866bd7faeb54b41855f764c10",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 614,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/supplemental_diagnostics/q1_recurring_peak_preservation.csv",
+      "question": "Q1",
+      "sha256": "b51a35629ee4b8233862fca509e22226c9b7a6f71a4c08b1816ece743d1c83de",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 1523,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/supplemental_diagnostics/q1_synthetic_benchmark_metrics.csv",
+      "question": "Q1",
+      "sha256": "60e7879ed163ebf0ce4089d55dda95237b6b4ca71abf7599b2d446cbfbfc7dfc",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 458953,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/supplemental_diagnostics/q2_1_local_flow_comparison.csv",
+      "question": "Q2",
+      "sha256": "14bd6f80a39562de3bdabc3dd3d488f7fcc79e619593b60fc97cfbf0b7700691",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 1828,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/supplemental_diagnostics/q2_1_method_properties.csv",
+      "question": "Q2",
+      "sha256": "43006426c862cbe9a88a3c75b8e4d31cba7dd6a998b57d1ba441bae13cf4a1c1",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 779,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/supplemental_diagnostics/q2_3_heat_bootstrap_summary.csv",
+      "question": "Q2",
+      "sha256": "52134c6671c3c39cef3b9eed1a2c87e5b0fedf8501676ed8fc1bee3ffa5e548d",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 4164,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/supplemental_diagnostics/q2_3_paired_heat_differences.csv",
+      "question": "Q2",
+      "sha256": "ebde65c090065f8887ea66871b7264d0d8243c0eb83d614bc36b48190600b85d",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
+      "bytes": 138256,
+      "evidence": "Supplementary experiment or figure",
+      "path": "Supplementary_Experiments/Results/supplemental_diagnostics/q2_3_representative_ccf_curves.csv",
+      "question": "Q2",
+      "sha256": "236ab9ac7fa08f11fcddf126810bfd51328bc7809e4230edf0e62287e20c4d3b",
+      "source": "Supplementary results and figures in Submission/",
+      "usage": "experiment or figure reproduction"
+    },
+    {
       "bytes": 1157,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "configs/README.md",
       "question": "shared",
       "sha256": "1039638261ad46eb4f61cba5b9346e34d830b80f61265cc0e0931c454413ae95",
@@ -2675,7 +2549,7 @@
     },
     {
       "bytes": 650,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "configs/data.yaml",
       "question": "shared",
       "sha256": "cdbed9546b6c6213f68df8caa53dbbb5eb5d09b1bc3379197eacbade38fba781",
@@ -2684,7 +2558,7 @@
     },
     {
       "bytes": 213,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "configs/q1.yaml",
       "question": "Q1",
       "sha256": "3171164609aaaac0d5c46f2778e946596c355f12fa9aeae557ee3bb057018c24",
@@ -2693,7 +2567,7 @@
     },
     {
       "bytes": 771,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "pyproject.toml",
       "question": "shared",
       "sha256": "1a7b9489379c07e4de17c3afddf5cef6475058c2f9a8b7eca9d8baa784c1e11d",
@@ -2702,7 +2576,7 @@
     },
     {
       "bytes": 592,
-      "evidence": "review candidate",
+      "evidence": "Supporting evidence",
       "path": "requirements.lock.txt",
       "question": "shared",
       "sha256": "c00a6fb6ed69e9dea1096e6d3d03f95d38ca105b27fadebec5e0793d7d3297af",
@@ -2713,5 +2587,5 @@
   "schema": 2,
   "scope": "APMCM Problem B review candidate",
   "source_baseline": "f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
-  "version": "2026-11-29-grand-prize-final"
+  "version": "2026-11-30-competition-support"
 }

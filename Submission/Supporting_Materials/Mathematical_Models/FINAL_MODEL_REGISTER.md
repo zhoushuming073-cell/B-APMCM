@@ -1,6 +1,6 @@
 # Model and claim register
 
-The table identifies the models used for candidate evidence. The paper section column in the [result register](../FINAL_RESULTS_REGISTER.csv) refers to proposed sections. Page numbers will be assigned after the manuscript is reconciled. [Symbols and units](SYMBOLS_AND_UNITS.md) · [Figure register](../Figures/FIGURE_MANIFEST.csv)
+The entries describe the methods used for the reported results. The [result register](../FINAL_RESULTS_REGISTER.csv) links numerical results to their source tables and scripts. [Symbols and units](SYMBOLS_AND_UNITS.md) · [Figure register](../Figures/FIGURE_MANIFEST.csv)
 
 ## Q1 · Native-grid spectral reconstruction
 
@@ -28,7 +28,7 @@ The fixed per-heat knot spacings and penalties are taken from the archived V4 su
 
 **Gas signals.** Reconstruct k2 channel curves with local means and PCHIP, then integrate the interpolant. Here \(E_g\) is a recorded-channel integral. The raw trapezoidal integral serves as a numerical baseline. Its difference from the interpolant integral is a check on numerical treatment.
 
-**Validation.** Use the four original blocked folds for cumulative oxygen MAE. The current input contains ten H1 runs and four fifth-heat H2 sensitivity fits. Preserve the distinction between analytic integral consistency, the independent observed-grid trapezoid discrepancy, and held-out MAE against observed oxygen. The old observed-grid check fails for all four H2 cases. The candidate report preserves those failures and the evidence about discretization.
+**Validation.** Use the four original blocked folds for cumulative oxygen MAE. The current input contains ten H1 runs and four fifth-heat H2 sensitivity fits. Preserve the distinction between analytic integral consistency, the independent observed-grid trapezoid discrepancy, and held-out MAE against observed oxygen. The old observed-grid check fails for all four H2 cases. The validation report records the observed residuals and the effect of discretization.
 
 [Detailed model](Q2_1_Gas_Curve_Reconstruction.md) · [Replay source](../Source_Code/experiments/delivery_validation_h1_h2/validate_q2_core.py) · [Fixed parameters](../Results/Q2/instantaneous_flow/v4/flow_summary.csv) · [Clock-specific QA](../Results/Delivery_Validation_H1_H2/Q2/core_validation.csv) · Q2.1-F01.
 

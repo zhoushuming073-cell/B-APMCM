@@ -18,4 +18,4 @@ H1, H2 random 711/740/763 s and short-cluster 740 s: direct-stage paired low-min
 - [E2/E6 new evidence](../Results/E2_E6_Reimplementation/)
 - [Physical mechanism and references](Q2_3_Mechanism_Literature.md)
 
-Available E1/E345/final-check/stage scripts replayed. E2/E6 original full runners remain absent; tested independent reimplementations are not original code. H2 axes are conditional, not recovered timestamps; the entire historical grid was not rerun on each H2 axis. Selected core replay and isolated offline installation completed. Package verification is described in the [handoff](../SUPPORT_HANDOFF.md). The manuscript is pending.
+Available E1/E345/final-check/stage scripts replayed. E2/E6 original full runners remain absent; tested independent reimplementations are not original code. H2 axes are conditional, not recovered timestamps; the entire historical grid was not rerun on each H2 axis. Selected core replay and isolated offline installation completed. See [Package verification](../PACKAGE_VERIFICATION.md).

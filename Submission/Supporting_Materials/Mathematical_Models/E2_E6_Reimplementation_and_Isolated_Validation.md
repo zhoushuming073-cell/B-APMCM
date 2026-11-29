@@ -4,7 +4,7 @@ Date: 2026-11-29 (Beijing). Source snapshot: `e1036978c2135c1640e306d59132fa8f87
 
 ## Scope and provenance
 
-The original E2 and E6 full runners and original complete ZIPs were not recovered from accessible repository history or prior files. The two new scripts are independently reconstructed from the historical written procedures and verified E1 input, not falsely labelled original source. Original reports and results remain untouched. The historical H0 branch is included for comparison only; H1/H2 policy and physical-delay identifiability limits are unchanged. This is not a manuscript or final-release update.
+The original E2 and E6 full runners and original complete ZIPs were not recovered from accessible repository history or prior files. The two new scripts are independently reconstructed from the historical written procedures and verified E1 input, not falsely labelled original source. Original reports and results remain untouched. The historical H0 branch is included for comparison only; H1/H2 policy and physical-delay identifiability limits are unchanged.
 
 ## Actual E2/E6 runs
 
@@ -36,4 +36,4 @@ python "$V2/e6_reimplemented.py" --input-dir /path/to/e1 --raw-cache /path/to/em
 ```
 For the offline installation experiment only, run repack_local_wheels.py in the already provisioned, version-matched Linux environment, then install with `pip install --no-index --find-links /path/to/wheelhouse -r requirements.linux-core.lock.txt` in the new venv. This is not a recommendation to distribute repacked wheels or a substitute for official wheel verification.
 
-[Evidence directory](../Results/E2_E6_Reimplementation/) contains historical comparison CSVs, actual logs, independent QA, locked versions, and SHA-256 comparisons. [E2 runner](../Source_Code/experiments/q2_regime_delay_v2/e2_reimplemented.py) · [E6 runner](../Source_Code/experiments/q2_regime_delay_v2/e6_reimplemented.py) · [Linux core lock](../Source_Code/experiments/delivery_validation_h1_h2/requirements.linux-core.lock.txt). Paper, physical-time Q1 figure review, remaining candidate experiments and final ZIP/release checks are separate.
+[Evidence directory](../Results/E2_E6_Reimplementation/) contains historical comparison CSVs, actual logs, independent QA, locked versions, and SHA-256 comparisons. [E2 runner](../Source_Code/experiments/q2_regime_delay_v2/e2_reimplemented.py) · [E6 runner](../Source_Code/experiments/q2_regime_delay_v2/e6_reimplemented.py) · [Linux core lock](../Source_Code/experiments/delivery_validation_h1_h2/requirements.linux-core.lock.txt).
