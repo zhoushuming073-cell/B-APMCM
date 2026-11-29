@@ -4,10 +4,10 @@
 
 | 赛氪提交项 | 赛事文件名 | 状态 |
 | --- | --- | --- |
-| 英文论文 | [Bapmcm26314736.pdf](Bapmcm26314736.pdf) | H1/H2 英文审阅稿。第 1 页摘要，第 2 页目录，第 13 页结论与参考文献，第 14 页起为附录。[可编辑 LaTeX 源包](Manuscript_Source/Paper_source.zip) |
+| 英文论文 | [Bapmcm26314736.pdf](Bapmcm26314736.pdf) | 特等奖优化定稿版（共 178 页：第 1 页摘要，第 2 页目录，第 3–23 页正文与参考文献，第 24–26 页附录 A–D，第 27–178 页完整匿名源码附录）。[紧凑审阅稿](Reading_copy_optimized.pdf) · [可编辑 LaTeX 源包](Manuscript_Source/Paper_source.zip) · [LaTeX 源码工作区](Manuscript_Source/GrandPrize_Workspace/) |
 | 签署控制页／承诺书 | `Bapmcm26314736cns.pdf` 或 `.jpg` | 由队员打印并签署英文姓名。 |
-| 支撑材料（可选） | `Bapmcm26314736fj.zip` | [支撑 ZIP](Bapmcm26314736fj.zip) · [验收收据](SUPPORT_PACKAGE_RECEIPT.json) · [SHA-256](SUPPORT_PACKAGE_SHA256.txt) |
-| AI 使用披露 | 以本届组委会通知和赛氪上传栏为准 | 队员按真实使用情况核对。历史草稿留在档案区。 |
+| 支撑材料（可选） | `Bapmcm26314736fj.zip` | 已整合全部新增灵敏度实验与图件复现资产（302 个载荷文件 + 内嵌清单）：[支撑 ZIP](Bapmcm26314736fj.zip) · [验收收据](SUPPORT_PACKAGE_RECEIPT.json) · [SHA-256](SUPPORT_PACKAGE_SHA256.txt) |
+| AI 使用披露 | [AI工具使用详情.pdf](AI工具使用详情.pdf) | 已按 2026 APMCM 官方规范完成正文标注、参考文献引用、附录 C 声明及独立说明文档，队员提交前复核即可。 |
 
 **提交前检查**：摘要放在第一页并标明 B 题和队号。摘要与正文保留匿名性。英文正文与图表的版式、命名和大小按本届规则及实际上传栏核对。官方截止时间 **2026-11-30 09:00（北京时间）**。 [提交方式](https://m.saikr.com/contest/notice_detail/50843) · [论文规范与承诺书](https://m.saikr.com/contest/notice_detail/50844)
 

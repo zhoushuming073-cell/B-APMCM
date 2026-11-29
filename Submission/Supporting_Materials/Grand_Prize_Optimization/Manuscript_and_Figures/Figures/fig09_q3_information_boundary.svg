@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="777.24pt" height="350.928pt" viewBox="0 0 777.24 350.928" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-29T08:33:40.631573</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 350.928 
+L 777.24 350.928 
+L 777.24 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 17.46072 334.768708 
+L 759.77928 334.768708 
+Q 766.70964 334.768708 766.70964 328.819569 
+L 766.70964 181.413138 
+Q 766.70964 175.464 759.77928 175.464 
+L 17.46072 175.464 
+Q 10.53036 175.464 10.53036 181.413138 
+L 10.53036 328.819569 
+Q 10.53036 334.768708 17.46072 334.768708 
+z
+" clip-path="url(#p3d30b9cf21)" style="fill: #ffffff; stroke: #cbd5e0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 42.102 299.734892 
+L 465.624 299.734892 
+L 465.624 225.701169 
+L 42.102 225.701169 
+z
+" clip-path="url(#p3d30b9cf21)" style="fill: #e6fffa; opacity: 0.75"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 465.624 299.734892 
+L 665.8344 299.734892 
+L 665.8344 225.701169 
+L 465.624 225.701169 
+z
+" clip-path="url(#p3d30b9cf21)" style="fill: #fff5f5; opacity: 0.85"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 17.46072 157.616585 
+L 240.77232 157.616585 
+Q 247.70268 157.616585 247.70268 151.667446 
+L 247.70268 37.311785 
+Q 247.70268 31.362646 240.77232 31.362646 
+L 17.46072 31.362646 
+Q 10.53036 31.362646 10.53036 37.311785 
+L 10.53036 151.667446 
+Q 10.53036 157.616585 17.46072 157.616585 
+z
+" clip-path="url(#p3d30b9cf21)" style="fill: #f0f4f8; stroke: #0b3c5d; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 271.57392 157.616585 
+L 517.98672 157.616585 
+Q 524.91708 157.616585 524.91708 151.667446 
+L 524.91708 37.311785 
+Q 524.91708 31.362646 517.98672 31.362646 
+L 271.57392 31.362646 
+Q 264.64356 31.362646 264.64356 37.311785 
+L 264.64356 151.667446 
+Q 264.64356 157.616585 271.57392 157.616585 
+z
+" clip-path="url(#p3d30b9cf21)" style="fill: #fff8eb; stroke: #e17c05; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 548.78832 157.616585 
+L 759.77928 157.616585 
+Q 766.70964 157.616585 766.70964 151.667446 
+L 766.70964 37.311785 
+Q 766.70964 31.362646 759.77928 31.362646 
+L 548.78832 31.362646 
+Q 541.85796 31.362646 541.85796 37.311785 
+L 541.85796 151.667446 
+Q 541.85796 157.616585 548.78832 157.616585 
+z
+" clip-path="url(#p3d30b9cf21)" style="fill: #f5f0ff; stroke: #5f4690; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0b3c5d" x="388.62" y="17.69359" transform="rotate(-0 388.62 17.69359)">Question 3 Nested-LOHO Training &amp; Non-Anticipative Online Publication Protocol</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 17.614728 57.010043 
+L 240.618312 57.010043 
+Q 246.778632 57.010043 246.778632 51.72192 
+L 246.778632 37.443988 
+Q 246.778632 32.155865 240.618312 32.155865 
+L 17.614728 32.155865 
+Q 11.454408 32.155865 11.454408 37.443988 
+L 11.454408 51.72192 
+Q 11.454408 57.010043 17.614728 57.010043 
+z
+" clip-path="url(#p3d30b9cf21)" style="fill: #0b3c5d; stroke: #0b3c5d; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 271.727928 57.010043 
+L 517.832712 57.010043 
+Q 523.993032 57.010043 523.993032 51.72192 
+L 523.993032 37.443988 
+Q 523.993032 32.155865 517.832712 32.155865 
+L 271.727928 32.155865 
+Q 265.567608 32.155865 265.567608 37.443988 
+L 265.567608 51.72192 
+Q 265.567608 57.010043 271.727928 57.010043 
+z
+" clip-path="url(#p3d30b9cf21)" style="fill: #e17c05; stroke: #e17c05; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 548.942328 57.010043 
+L 759.625272 57.010043 
+Q 765.785592 57.010043 765.785592 51.72192 
+L 765.785592 37.443988 
+Q 765.785592 32.155865 759.625272 32.155865 
+L 548.942328 32.155865 
+Q 542.782008 32.155865 542.782008 37.443988 
+L 542.782008 51.72192 
+Q 542.782008 57.010043 548.942328 57.010043 
+z
+" clip-path="url(#p3d30b9cf21)" style="fill: #5f4690; stroke: #5f4690; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b3c5d" x="26.7012" y="191.328369" transform="rotate(-0 26.7012 191.328369)">D. Strict Temporal Causality Axis on Held-Out Heat h (Example: 5 s Feedback, Lead d_g = 14 s)</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 40.25395 262.718031 
+Q 388.620195 262.718031 735.197585 262.718031 
+" style="fill: none; stroke: #102a43; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 731.797585 261.018031 
+L 735.197585 262.718031 
+L 731.797585 264.418031 
+z
+" style="fill: #102a43; stroke: #102a43; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="742.8384" y="264.925531" transform="rotate(-0 742.8384 264.925531)">Time</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0f8554" x="253.863" y="219.752031" transform="rotate(-0 253.863 219.752031)">ELIGIBLE ONLINE PREFIX I_h(t_pub): Spectra &amp; Oxygen &lt;= t_pub</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #a51c30" x="565.7292" y="219.752031" transform="rotate(-0 565.7292 219.752031)">FORBIDDEN AT ISSUE (t_pub, tau_det]</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #0b3c5d" transform="translate(44.3583 289.341398)">t = 0 s</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #0b3c5d" transform="translate(32.511488 297.403823)">Startup pref</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #0b3c5d" transform="translate(27.48555 305.466248)">(1st spectrum)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #4a5568" transform="translate(172.760288 289.341398)">t = 60 s</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #4a5568" transform="translate(164.2806 297.403823)">First scored</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #4a5568" transform="translate(162.388913 305.466248)">detector tick</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #0f8554" transform="translate(331.53615 289.341398)">s_h &lt;= t_pub</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #0f8554" transform="translate(323.142525 297.604073)">Latest scheduled</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #0f8554" transform="translate(323.653275 305.666498)">analyzer reading</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #cc503e" transform="translate(422.657438 289.341398)">t_pub = tau_det - d_g</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #cc503e" transform="translate(428.409562 297.604073)">FORECAST ISSUED</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #cc503e" transform="translate(436.124813 305.666498)">(causal cutoff)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #5f4690" transform="translate(621.34515 289.341398)">tau_det = t_pub + d_g</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #5f4690" transform="translate(616.85865 297.604073)">RAW TARGET G(tau_det)</text>
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #5f4690" transform="translate(616.940775 305.866748)">(scored retrospectively)</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 468.966645 242.887569 
+Q 565.730126 242.887569 662.493607 242.887569 
+" style="fill: none; stroke: #a51c30; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 472.366645 244.587569 
+L 468.966645 242.887569 
+L 472.366645 241.187569 
+" style="fill: none; stroke: #a51c30; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 659.093607 241.187569 
+L 662.493607 242.887569 
+L 659.093607 244.587569 
+" style="fill: none; stroke: #a51c30; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 7.3px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #a51c30" x="565.7292" y="237.861289" transform="rotate(-0 565.7292 237.861289)">Forecast lead d_g (13-14 s on H1)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="129.11652" y="46.653001" transform="rotate(-0 129.11652 46.653001)">A. Outer Training Fold (9 Heats H_tr)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(20.15586 66.389253)">- Lead d_g = round(median 90 s lag peak in H_tr)</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(20.15586 74.787502)">  (H1: 14 s CO; 13-14 s CO2; zero test peeking)</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(20.15586 82.992455)">- Shared dose curve m(u) on G in [0, 5000] m^3</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(20.15586 91.197408)">- Startup optical prior: Ridge(alpha=10) from</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(20.15586 99.402361)">  first-frame pref -&gt; similarity or 2-mode fPCA</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(20.15586 107.607313)">- Inner 8-vs-1 LOHO selects candidate variant,</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(20.15586 115.812266)">  ridge alpha, strength s, and feedback gain gamma</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="394.78032" y="46.653001" transform="rotate(-0 394.78032 46.653001)">B. Held-Out Heat h at t_pub = tau_det - d_g</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(274.26906 66.389253)">- Latest feature index i_h: t_{h,i_h} &lt;= t_pub</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(274.26906 74.787502)">- One-sided spectral repair (offsets 1,3,5 frames)</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(274.26906 82.992455)">  -&gt; trailing 3/15/60 s band &amp; contrast features</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(274.26906 91.197408)">- Trailing 30 s nonnegative spline -&gt; monotone</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(274.26906 99.402361)">  online dose O_tilde_h(t) &amp; extrapolated u_h</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(274.26906 107.80061)">- Optional scheduled analyzer read at s_h &lt;= t_pub</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(274.26906 116.19886)">  (s_h &gt;= 60 s; disabled in open-loop mode)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="654.2838" y="46.732001" transform="rotate(-0 654.2838 46.732001)">C. Forecast Publication &amp; Scoring</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(551.48346 66.389253)">- Base forecast at target tau_det = t_pub + d_g:</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(551.48346 74.787502)">  v_hat(tau_det) = [m(u_h) + s * x_tilde^T beta]_+</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(551.48346 83.185752)">- Sparse feedback update (when Delta &gt; 0):</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(551.48346 91.390705)">  G_hat(tau_det) = [v_hat(tau_det) +</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(551.48346 99.788954)">      gamma * (G(s_h) - v_hat(s_h))]_+</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(551.48346 108.187204)">- Scored on raw G(tau_det) for tau_det &gt;= 60 s</text>
+    <text style="font-size: 6.95px; font-family: 'DejaVu Sans'; fill: #102a43" transform="translate(551.48346 116.585454)">  (0 clock violations across 1,742,412 records)</text>
+   </g>
+   <g id="line2d_1">
+    <path d="M 57.5028 277.260369 
+L 57.5028 248.175692 
+" clip-path="url(#p3d30b9cf21)" style="fill: none; stroke: #0b3c5d; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 188.4096 277.260369 
+L 188.4096 248.175692 
+" clip-path="url(#p3d30b9cf21)" style="fill: none; stroke: #4a5568; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 357.8184 277.260369 
+L 357.8184 248.175692 
+" clip-path="url(#p3d30b9cf21)" style="fill: none; stroke: #0f8554; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 465.624 277.260369 
+L 465.624 248.175692 
+" clip-path="url(#p3d30b9cf21)" style="fill: none; stroke: #cc503e; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 665.8344 277.260369 
+L 665.8344 248.175692 
+" clip-path="url(#p3d30b9cf21)" style="fill: none; stroke: #5f4690; stroke-width: 2.2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 247.391731 94.820123 
+Q 255.401695 94.820123 262.070018 94.820123 
+" clip-path="url(#p3d30b9cf21)" style="fill: none; stroke: #0b3c5d; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 257.670018 92.620123 
+L 262.070018 94.820123 
+L 257.670018 97.020123 
+z
+" clip-path="url(#p3d30b9cf21)" style="fill: #0b3c5d; stroke: #0b3c5d; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 524.606131 94.820123 
+Q 532.616095 94.820123 539.284418 94.820123 
+" clip-path="url(#p3d30b9cf21)" style="fill: none; stroke: #5f4690; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 534.884418 92.620123 
+L 539.284418 94.820123 
+L 534.884418 97.020123 
+z
+" clip-path="url(#p3d30b9cf21)" style="fill: #5f4690; stroke: #5f4690; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m325967d6a2" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #0b3c5d"/>
+    </defs>
+    <g clip-path="url(#p3d30b9cf21)">
+     <use xlink:href="#m325967d6a2" x="57.5028" y="262.718031" style="fill: #0b3c5d; stroke: #0b3c5d"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m7a08506285" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #4a5568"/>
+    </defs>
+    <g clip-path="url(#p3d30b9cf21)">
+     <use xlink:href="#m7a08506285" x="188.4096" y="262.718031" style="fill: #4a5568; stroke: #4a5568"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="m1b273820c2" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #0f8554"/>
+    </defs>
+    <g clip-path="url(#p3d30b9cf21)">
+     <use xlink:href="#m1b273820c2" x="357.8184" y="262.718031" style="fill: #0f8554; stroke: #0f8554"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <defs>
+     <path id="m616eecc81c" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #cc503e"/>
+    </defs>
+    <g clip-path="url(#p3d30b9cf21)">
+     <use xlink:href="#m616eecc81c" x="465.624" y="262.718031" style="fill: #cc503e; stroke: #cc503e"/>
+    </g>
+   </g>
+   <g id="PathCollection_5">
+    <defs>
+     <path id="mffeb864223" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #5f4690"/>
+    </defs>
+    <g clip-path="url(#p3d30b9cf21)">
+     <use xlink:href="#mffeb864223" x="665.8344" y="262.718031" style="fill: #5f4690; stroke: #5f4690"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3d30b9cf21">
+   <rect x="3.6" y="3.6" width="770.04" height="343.728"/>
+  </clipPath>
+ </defs>
+</svg>
