@@ -49,12 +49,12 @@ All 12 references in `Submission/Manuscript_Source/GrandPrize_Workspace/main.tex
 - **[8]** S. Li, X. L. Wei, L. X. Yu, *Fuel*, 2011, 90(4): 1350–1360, `doi:10.1016/j.fuel.2011.01.022`.
 - **[9]** S. Sandlöbes, D. Senk, L. Sancho, A. Diaz, *Steel Res. Int.*, 2011, 82(6): 632–637, `doi:10.1002/srin.201000223`.
 - **[10]** B. Mitas, J. Schenk, *Metall. Mater. Trans. B*, 2024, 55(3): 1680–1689, `doi:10.1007/s11663-024-03058-6`.
-- **[11, 12]** Compliant AI tool citations (`OpenAI Codex`, `Google Antigravity / Gemini`) per 2026 APMCM AI Notice 50212.
+- **[11, 12]** Compliant AI tool citations (`OpenAI Codex`, 2026-11-26 to 2026-11-29; `Google Antigravity / Gemini`, 2026-11-28 to 2026-11-29) per 2026 APMCM AI Notice 50212.
 
 ---
 
 ## 5. 2026 APMCM Format & Anonymity Compliance Audit
 
-- **Main Body Page Limit ($\le 25$ pages)**: Verified — Page 1 = Summary Sheet, Page 2 = Contents, Main Body + References = Pages 3–24 (**24 pages total**, strictly $\le 25$); Appendices A–D = Pages 25–27, and Anonymized Python Source Supplement = Pages 28–178 (**178 total pages** in `Submission/Bapmcm26314736.pdf`; **27 pages** in `Submission/Reading_copy_optimized.pdf`).
+- **Main Body Page Limit ($\le 25$ pages)**: Verified — Page 1 = Summary Sheet, Page 2 = Contents, Main Body + References = Pages 3–23 (**23 pages total**, strictly $\le 25$); Appendices A–D = Pages 24–26, and Anonymized Python Source Supplement = Pages 27–178 (**178 total pages** in `Submission/Bapmcm26314736.pdf`; **26 pages** in `Submission/Reading_copy_optimized.pdf`).
 - **Language & Font**: 11 pt Times (`newtxtext`/`newtxmath`), English only; **zero Chinese characters** (`Pages with CJK characters: []`) appear anywhere in `Bapmcm26314736.pdf`, `Reading_copy_optimized.pdf`, or any figure PDF/SVG.
-- **Anonymity**: Header contains only `Team # apmcm26314736` and `Page X`; PDF metadata author/creator fields are blank; repository owner (`zhoushuming073-cell`) and local paths (`/home/antigravity`) are scrubbed from both prose and all 151 pages of Appendix D Python source listings (`Pages with anonymity leaks: []`).
+- **Anonymity**: Header contains only `Team # apmcm26314736` and `Page X`; PDF metadata author/creator fields are blank; repository owner identifiers (including partial substrings) and local workstation paths are dynamically scrubbed from both prose and all Appendix D Python source listings (`Pages with anonymity leaks: []`).

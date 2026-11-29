@@ -629,7 +629,7 @@ def build_fig15_lead_feedback_sensitivity_2d() -> None:
         ax.set_xticks(np.arange(len(intervals)), int_labels)
         ax.set_yticks(np.arange(len(leads)), [f"{ld} s" + (" *" if ld == 14 else "") for ld in leads])
         ax.set_xlabel("Scheduled analyzer feedback interval Delta (% of 2 Hz reads)")
-        ax.set_ylabel("Forecast lead horizon d (s)  [* primary fold lead]")
+        ax.set_ylabel("Fixed forecast lead d (s)  [* reference lead]")
         ax.grid(False)
         panel_label(ax, let, fam_title)
 
@@ -650,13 +650,9 @@ def build_fig15_lead_feedback_sensitivity_2d() -> None:
             ax.plot(read_pcts, y_r2, color=col, marker=mk, ls=ls, lw=1.6, ms=5.0, label=f"Lead d = {ld} s (H1)")
 
             if ld == 14:
-                # Overlay exact verified H2 min-max error bars at 0%, 3.33% (15 s), and 10% (5 s)
-                for iv_h2, r_pct in [(0.0, 0.0), (15.0, 100.0 * 0.5 / 15.0), (5.0, 10.0)]:
-                    hs = h2_frozen[(h2_frozen.gas == gas_name) & (h2_frozen.family == fam_name) & (np.isclose(h2_frozen.interval_s, iv_h2))]
-                    val_h1 = float(sub.loc[iv_h2, "macro_r2"])
-                    yerr = np.array([[max(0.0, val_h1 - float(hs.macro_r2.min()))], [max(0.0, float(hs.macro_r2.max()) - val_h1)]])
-                    ax.errorbar([r_pct], [val_h1], yerr=yerr, fmt="none", ecolor="#000000", elinewidth=1.4, capsize=3.5, zorder=6)
-
+                # No H2 whiskers here: the archived H2 runs used training-fold-selected leads,
+                # whereas every curve in this panel uses a fixed lead d. Mixing the two
+                # protocols on one error bar would not be a like-for-like comparison.
                 p_sub = h1_sum[(h1_sum.gas == gas_name) & (h1_sum.family == "persistence") & (h1_sum.lead_s == 14)].set_index("interval_s").reindex(intervals[1:])
                 ax.plot(read_pcts[1:], p_sub["macro_r2"].to_numpy(float), color=PALETTE["gray"], marker="x", ls=":", lw=1.2, ms=5.0, label="Persistence baseline (d = 14 s)")
 

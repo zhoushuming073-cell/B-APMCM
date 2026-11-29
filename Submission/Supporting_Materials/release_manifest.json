@@ -460,6 +460,753 @@
       "usage": "figure or generation metadata"
     },
     {
+      "bytes": 11986,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Audit_Reports/01_CHANGELOG_VS_GEMINI_22P.md",
+      "question": "shared",
+      "sha256": "4c378bbedbf85afd12a37be92a68978f8b893dbb4ea3365e4bc73841a10598b8",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 7141,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Audit_Reports/02_FINAL_PAPER_QUALITY_AUDIT.md",
+      "question": "shared",
+      "sha256": "f532340c32decec69f5b6504fce10191821448a7b290403d7ea093e5834fb581",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 5878,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Audit_Reports/03_UNRESOLVED_AND_UNVERIFIABLE_ISSUES.md",
+      "question": "shared",
+      "sha256": "01e72fb99cb4d59f9351c12c75df4deb6ddb58107eb9eb0a15f3b5512652d650",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 9026,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Experiments/compute_q3_residual_tables.py",
+      "question": "Q3",
+      "sha256": "093702b6ebc63263f27991df9f27a6f761890a34396e20cee63b47a5dc206903",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 24327,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Experiments/run_q1_q2_supplemental_diagnostics.py",
+      "question": "Q1",
+      "sha256": "6aa3842aa92d01d068b519bccffc1b360e77bea3404b6dee5871b870272fe63c",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 16536,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Experiments/run_q3_lead_feedback_grid.py",
+      "question": "Q3",
+      "sha256": "345265e93595c8bc9ad364de1c2adda85ca6f59c52df980bdae117a777cb74d4",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 11346,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Experiments/run_q3_unified_comparators.py",
+      "question": "Q3",
+      "sha256": "9fccbea67bf5db41005feda45f0820d2073af750f3ab774dc6f3232b32df5927",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 5416,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Details_of_AI_Tool_Use.pdf",
+      "question": "shared",
+      "sha256": "1b4b3ad824f134a8d36d4159e999bbb203c86e139fb4ec08a29ab572807f8290",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 54405,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig01_overall_framework.pdf",
+      "question": "shared",
+      "sha256": "f155f639578aa1e250a2220fc286c588650346a71d2e971053200a88b9919759",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 28832,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig01_overall_framework.svg",
+      "question": "shared",
+      "sha256": "3f00d68bdec63e5a7fb074013aa5b8bd307b3a2fce915c2fea0e63137cc126f2",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 59209,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig02_fifth_heat_clock_audit.pdf",
+      "question": "shared",
+      "sha256": "906e75780522903b7824ad81e229dfcb69e7559890c4e63d9fc1824a2a2db2e9",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 256237,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig02_fifth_heat_clock_audit.svg",
+      "question": "shared",
+      "sha256": "ca3508646fbccdec6b2b6d63dd3c3e82e3307eb2d8fb385b607974feb5164593",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 330701,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig03_q1_spectral_diagnostics.pdf",
+      "question": "Q1",
+      "sha256": "3e294e02c0febad6862595a1c2eba4b8bcf0d376889ca6d04a20f1be9f9a9aa2",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 488930,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig03_q1_spectral_diagnostics.svg",
+      "question": "Q1",
+      "sha256": "d14bf95da01f9110068e1480d31c476cdab2716080d7eb56dc15c979785e537a",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 169071,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig04_q1_surfaces_plate1.pdf",
+      "question": "Q1",
+      "sha256": "82ef12e56a69333f697d3c5e008e994b9d6544a1621f9ec467be5ab12cc70412",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 308106,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig04_q1_surfaces_plate1.svg",
+      "question": "Q1",
+      "sha256": "8f19e6230cba8faa9b686ca75ee3899075a1ed2896858f9c5502ac040fcbf5e0",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 194339,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig05_q1_surfaces_plate2.pdf",
+      "question": "Q1",
+      "sha256": "dbd66356c8a5f5edd5039b9b260dc5bbdf3987e05f3369b3ea84ce49690a55b9",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 345643,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig05_q1_surfaces_plate2.svg",
+      "question": "Q1",
+      "sha256": "104c3f0edd68981622ddd67644378d1998e4616b648167a774ef649c86de38a6",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 164081,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig06_q2_1_flow_and_six_curves.pdf",
+      "question": "Q2",
+      "sha256": "bc7262e1a63d2da27f8afb4e68a2bf06d949614305de28ff101f9386732f36fd",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 437529,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig06_q2_1_flow_and_six_curves.svg",
+      "question": "Q2",
+      "sha256": "d58ecdfa43d71a66976dde8eac54b62aa50a6c77dba6cde341e2585ed27008db",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 100684,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig07_q2_2_continuous_dose_and_stages.pdf",
+      "question": "Q2",
+      "sha256": "a4c9382ae23410baa8b7165398091653e299590df4bde50ae3b55a07634883fd",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 283925,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig07_q2_2_continuous_dose_and_stages.svg",
+      "question": "Q2",
+      "sha256": "458eba7548ea913ba1072900c6b5a88770bb4a5dfe8a5473cf7fd05a2edbfab8",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 51547,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig08_q2_3_lag_identifiability.pdf",
+      "question": "Q2",
+      "sha256": "7d7b7c4bd67c5b4932a2ac6d25dfe9913e370b8d734d6242c9a58ccf94efdf6d",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 118012,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig08_q2_3_lag_identifiability.svg",
+      "question": "Q2",
+      "sha256": "fa7de78a0644fe53e7ed58e4e59589e8af9748f5d88752cb8776cacd0f13a6b6",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 39014,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig09_q3_information_boundary.pdf",
+      "question": "Q3",
+      "sha256": "26a9102674110530c60e2d1f16fa0cd3548233cfee0878daf9ebcfd923ce6e05",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 19483,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig09_q3_information_boundary.svg",
+      "question": "Q3",
+      "sha256": "fec18012fcbbd43d31b7fa8f88c6b97eb18d8e1d10fbd90230ef35ba2dfb7382",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 193500,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig10_q3_loho_trajectories_co.pdf",
+      "question": "Q3",
+      "sha256": "745b2b8086e32c1060bd02d98160005b964e78dcfe910a0c9cc5657bfaf01f2a",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 516169,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig10_q3_loho_trajectories_co.svg",
+      "question": "Q3",
+      "sha256": "544d6fa01edf1eefd6a687208abc78090a2bc64d4c2fed6fbfb77c160b45bac4",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 194132,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig11_q3_loho_trajectories_co2.pdf",
+      "question": "Q3",
+      "sha256": "e65c03547056d29cc18281aa995d59aea8e980712054b43c68134dbd82e48050",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 522289,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig11_q3_loho_trajectories_co2.svg",
+      "question": "Q3",
+      "sha256": "fd56f6e6865311b1eae8312744e0c41219882829651a98e07e046359c73a7e85",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 37545,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig12_q3_model_comparison_matrix.pdf",
+      "question": "Q3",
+      "sha256": "7bd1ac175fbfd77b9f83b2b8d4b54de91ecf97ef7008b55bb4cd0b4ac487bf4d",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 61803,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig12_q3_model_comparison_matrix.svg",
+      "question": "Q3",
+      "sha256": "42d57ba1cb59b94babca34a2e6ebc202d230edf35a07d93b50d101665925c424",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 101835,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig13_q3_parity_scatter.pdf",
+      "question": "Q3",
+      "sha256": "5a73b5f7b3589bdcea524f7f97b703f21d471c11e230ae2034e39f27309d50b9",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 882875,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig13_q3_parity_scatter.svg",
+      "question": "Q3",
+      "sha256": "55a80b3ae39fa78cdada6aab86783d76e2316c1b2e4155778713337a7868e982",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 49127,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig14_q3_residual_diagnostics.pdf",
+      "question": "Q3",
+      "sha256": "1820f213d4ea2eb34cfc6d57de8e3b4febdfd613ed15b5b640446e9af69d87c3",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 112497,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig14_q3_residual_diagnostics.svg",
+      "question": "Q3",
+      "sha256": "73277e1bb8ea73211042fa6b31531384a0b114cd8850b53fd5e60de1811240c0",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 64996,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig15_q3_lead_feedback_sensitivity_2d.pdf",
+      "question": "Q3",
+      "sha256": "53dc51d5836b0b976e507073640f88fd0323d1fe107b2615a5e82424cb73895d",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 104310,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig15_q3_lead_feedback_sensitivity_2d.svg",
+      "question": "Q3",
+      "sha256": "264d139673c9dc2357bcf3d34c408f1f61d7835152a5e05e5cdffa4e833fdd95",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 29572,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/figA1_q1_audit_counts.pdf",
+      "question": "Q1",
+      "sha256": "397ee1b45f1bcd651d80aff0b858e443b7c6b017e7461ba44da5c162e95959cb",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 48885,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/figA1_q1_audit_counts.svg",
+      "question": "Q1",
+      "sha256": "1b6a8fafa0dbe18cc48cd38b06eccdbd585e66839c21a6ba0b955b6320d5ce90",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 2156284,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Reading_copy_optimized.pdf",
+      "question": "shared",
+      "sha256": "e5e1d8939c528b16e2333802b36f471768c84b5ad6cd5445082f2300b52c704b",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 246,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig02_fifth_heat_h2_axes.csv",
+      "question": "shared",
+      "sha256": "6897ee0e70571bbbc8240da7ea328e38110495848e4461a160d09e7ebd0cf2b6",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 1505,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig03_q1_benchmark_metrics.csv",
+      "question": "Q1",
+      "sha256": "dff51f6b9ea9a8d9dad38f143c3854cb6076125721084a2e259d3c3b99e4300c",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 1814,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig06_q2_1_method_properties.csv",
+      "question": "Q2",
+      "sha256": "84b885d33741acfa9e56c61f50761e2c7734b4a4cb29e36a35179cc2320e0468",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 3031,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig07_q2_2_stage_summary.csv",
+      "question": "Q2",
+      "sha256": "fa1b46f0c25eeaae6f3d15c4844af9b3c86913ffdd073b327b208832a5f8aad2",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 779,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig08_q2_3_bootstrap_summary.csv",
+      "question": "Q2",
+      "sha256": "52134c6671c3c39cef3b9eed1a2c87e5b0fedf8501676ed8fc1bee3ffa5e548d",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 1376,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig10_q3_loho_co_metrics.csv",
+      "question": "Q3",
+      "sha256": "e514c2b230ac0758588bfeef7af4b62046f4b4468aaafcdcfaddf9185d30128e",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 2046,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig11_q3_loho_co2_metrics.csv",
+      "question": "Q3",
+      "sha256": "0d89cb3bb10dc93e833c094982dc6624d233009fa979436b65acb53e61b1a696",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 3828,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig12_q3_unified_model_comparison.csv",
+      "question": "Q3",
+      "sha256": "2b920bbb5b3d15cfc2a909edea42ef6c5ab532438a3d96a24a962768fe24263e",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 541,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig13_q3_parity_summary.csv",
+      "question": "Q3",
+      "sha256": "fcd59fdc869fa3bec5c14f98fce68a02b9def25e71b90310bbb86c73dcb073e7",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 11524,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig14_q3_stage_residuals.csv",
+      "question": "Q3",
+      "sha256": "f8f2b227c3732b9211e5da450b57d71c50c37e2da17c595592800885d32d79b3",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 73714,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/fig15_q3_lead_feedback_2d_h1.csv",
+      "question": "Q3",
+      "sha256": "f090214ce90f58c5035ff4d77ca0b3c9f298f8fb23c2409b8058ce97809e56c3",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 1954,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/figures_data/figA1_q1_audit_counts.csv",
+      "question": "Q1",
+      "sha256": "d87ea8d994ba35faf0e04e677ac9b5ca211e0cda2543f81576fffb8620e9cd72",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 91275,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/main.tex",
+      "question": "shared",
+      "sha256": "11f843151322f1fef3bdf782f35f8df95086778f8be3d2b2aa53cd62d107461c",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 1993,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/assemble_submission.py",
+      "question": "shared",
+      "sha256": "1a9fd87c67bfc51d8f838ef608ffe48fca84ae829d7c3048fcc8912de45d5560",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 8005,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/build_ai_disclosure_pdf.py",
+      "question": "shared",
+      "sha256": "a04b640bf700b8983777429d885a11c2705443fa5ffc44a1b2da3d27179640a6",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 5597,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/build_source_appendix.py",
+      "question": "shared",
+      "sha256": "24713b820982748bda7d541d98a96a9cd684a569581ec1363557f6ae174eaca6",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 6705,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/compile_and_verify.py",
+      "question": "shared",
+      "sha256": "faac94dcda2e48af6d715d602b389f52c771dd0f1e1defa1e5a921a77decd1ca",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 10016,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/generate_all_figures.py",
+      "question": "shared",
+      "sha256": "bf12cdab4ea4f18d223d19a617a40f20d9fdc77e3f16745466a2d96ac2130494",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 53186,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/make_framework_and_q1_q2_figures.py",
+      "question": "Q1",
+      "sha256": "1ade2b8bbba87553219ddcfcccd32aa98f410854765ad999825e72c3ebee3bac",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 38597,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/make_q3_figures.py",
+      "question": "Q3",
+      "sha256": "f92f49d3694e815aabf2eac7a01888fcd173627f1af3a49cd8b190bfaa129a35",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 2273,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/style.py",
+      "question": "shared",
+      "sha256": "e64b59b14fe5b9dea085ef224783374f3e3dfd322844ccd88a48e8b8f8e682bc",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 1398,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/tables/appendix_folds_co.tex",
+      "question": "shared",
+      "sha256": "db2e2fb2fffe0ad18fb640efdfb61482fcd0ad7c34a18d1cc3b92fe2f8fe19d7",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 1456,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/tables/appendix_folds_co2.tex",
+      "question": "shared",
+      "sha256": "23b2bd25fc0c4cbbfa9cd41a06919b03b5a97a88e20d84b84ca47d0097a0faf4",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 1405,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/tables/listing_index.tex",
+      "question": "shared",
+      "sha256": "684599c851e11362c716cee65692d84d241cb64472a6868ed77dc194727ceb05",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 2918,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/tables/table_q3_unified_models.tex",
+      "question": "Q3",
+      "sha256": "0a2c5e60d7017a235c16022e0b01189fcd60404d541dbc3e7e9e013f3af9d503",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 4425,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/README.md",
+      "question": "shared",
+      "sha256": "b8a955bc24793ca00f3b46c3f48478986748f84f8768d036c808f26cd1f19a8e",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 858009,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/lead_feedback_sensitivity/h1_lead_feedback_folds.csv",
+      "question": "Q3",
+      "sha256": "6a289b443800d2bb8587f4aedd6837c2f1fc4c9bb862c896aa5fe14066ee1940",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 74835,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/lead_feedback_sensitivity/h1_lead_feedback_summary.csv",
+      "question": "Q3",
+      "sha256": "56ae69407c72c6b02f16782eabd56ef825aa2489b82113acbc6eff2cf32d261c",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 36692,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/raw_90_H1/fold_metrics.csv",
+      "question": "Q3",
+      "sha256": "9f96c698e3f0dcc57de6d156f473f182d8e213d50d1f5abdb4f269fdb697a8f7",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 2713,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/raw_90_H1/summary.csv",
+      "question": "Q3",
+      "sha256": "2a90a7c0ef1d3fdf72b914a9bb552d78af7c910521d218a4f3a8b790c2bf718e",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 52489,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/residual_diagnostics/q3_fifth_heat_clock_residuals.csv",
+      "question": "Q3",
+      "sha256": "5cb779bfe3f40abc14e69bf8b889d15ef4f817c500d14f888201870f95582252",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 15826,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/residual_diagnostics/q3_residuals_by_concentration_quartile_h1.csv",
+      "question": "Q3",
+      "sha256": "e6555dff79b35f1ef85b91da22545eab9f6b5ad4e24a2c94a0780f725d840347",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 35873,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/residual_diagnostics/q3_residuals_by_dose_decile_h1.csv",
+      "question": "Q3",
+      "sha256": "dc2d40b1a45da69278b7cd7e73e5b897e53e93cb717fdf7abf2ce4d7deb2765a",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 11647,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/residual_diagnostics/q3_residuals_by_stage_h1.csv",
+      "question": "Q3",
+      "sha256": "9fe92c06b56a5f9ec366db9a2d37615cf8d362a5416cdcb9a0d2f664128d50af",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 8664,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/residual_diagnostics/q3_residuals_by_transition_regime_h1.csv",
+      "question": "Q3",
+      "sha256": "53a8c6c91eb2347269e0977f96d4d31aa5fbac0866bd7faeb54b41855f764c10",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 614,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/supplemental_diagnostics/q1_recurring_peak_preservation.csv",
+      "question": "Q1",
+      "sha256": "b51a35629ee4b8233862fca509e22226c9b7a6f71a4c08b1816ece743d1c83de",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 1523,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/supplemental_diagnostics/q1_synthetic_benchmark_metrics.csv",
+      "question": "Q1",
+      "sha256": "60e7879ed163ebf0ce4089d55dda95237b6b4ca71abf7599b2d446cbfbfc7dfc",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 458953,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/supplemental_diagnostics/q2_1_local_flow_comparison.csv",
+      "question": "Q2",
+      "sha256": "14bd6f80a39562de3bdabc3dd3d488f7fcc79e619593b60fc97cfbf0b7700691",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 1828,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/supplemental_diagnostics/q2_1_method_properties.csv",
+      "question": "Q2",
+      "sha256": "43006426c862cbe9a88a3c75b8e4d31cba7dd6a998b57d1ba441bae13cf4a1c1",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 779,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/supplemental_diagnostics/q2_3_heat_bootstrap_summary.csv",
+      "question": "Q2",
+      "sha256": "52134c6671c3c39cef3b9eed1a2c87e5b0fedf8501676ed8fc1bee3ffa5e548d",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 4164,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/supplemental_diagnostics/q2_3_paired_heat_differences.csv",
+      "question": "Q2",
+      "sha256": "ebde65c090065f8887ea66871b7264d0d8243c0eb83d614bc36b48190600b85d",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
+      "bytes": 138256,
+      "evidence": "Grand-Prize optimization deliverable",
+      "path": "Grand_Prize_Optimization/Results/supplemental_diagnostics/q2_3_representative_ccf_curves.csv",
+      "question": "Q2",
+      "sha256": "236ab9ac7fa08f11fcddf126810bfd51328bc7809e4230edf0e62287e20c4d3b",
+      "source": "Grand-Prize optimization in Submission/",
+      "usage": "manuscript, figure, or sensitivity reproduction"
+    },
+    {
       "bytes": 5030,
       "evidence": "review candidate",
       "path": "Mathematical_Models/E2_E6_Reimplementation_and_Isolated_Validation.md",
@@ -676,11 +1423,11 @@
       "usage": "data provenance"
     },
     {
-      "bytes": 1267,
+      "bytes": 1507,
       "evidence": "review candidate",
       "path": "README.md",
       "question": "shared",
-      "sha256": "c65c77af6072ef4691c1e0001bfacc5bc30ab1ceefe24e9d85aadef422bef39b",
+      "sha256": "01ae4b1e4acfc82f4d2e10969090055b608de0e4e6c7fbf2b38353248eb6fc29",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "review navigation or runtime"
     },
@@ -1975,5 +2722,5 @@
   "schema": 2,
   "scope": "APMCM Problem B review candidate",
   "source_baseline": "f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
-  "version": "2026-11-29-submission-only"
+  "version": "2026-11-29-grand-prize-final"
 }

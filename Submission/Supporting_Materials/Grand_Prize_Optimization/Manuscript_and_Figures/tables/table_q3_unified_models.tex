@@ -1,0 +1,35 @@
+\begin{table}[!htbp]
+\centering
+\caption{Unified Question~3 outer-LOHO comparison ($N=12{,}449$ raw targets/gas on H1; matched training-fold leads $13$--$14\,\mathrm{s}$). Open-Loop and Sparse-Feedback protocols are separated strictly by information availability.}
+\label{tab:q3_models}
+\scriptsize
+\renewcommand{\arraystretch}{1.05}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrlrrl@{}}\toprule
+ & & \multicolumn{3}{c}{\textbf{$\CO$ (10 Held-Out Heats)}} & \multicolumn{3}{c}{\textbf{$\CD$ (10 Held-Out Heats)}} \\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Model Family / Information Set & Feedback & H1 $\Rsq$ & RMSE & H2 $\Rsq$ $[\min,\max]$ & H1 $\Rsq$ & RMSE & H2 $\Rsq$ $[\min,\max]$ \\\midrule
+Ongoing spectra only & Off & 0.3023 & 13.75 & [0.293, 0.308] & 0.0425 & 3.93 & [0.038, 0.054] \\
+Process (oxygen) only & Off & 0.8307 & 6.69 & [0.829, 0.835] & 0.5622 & 2.55 & [0.561, 0.570] \\
+Unrepaired raw-feature fusion & Off & 0.8733 & 5.85 & -- (H1 baseline) & 0.6752 & 2.22 & -- (H1 baseline) \\
+Initial spectrum prior & Off & 0.8577 & 6.21 & [0.856, 0.858] & \textbf{0.6966} & 2.10 & [0.693, 0.698] \\
+Full ridge fusion & Off & \textbf{0.8690} & 5.92 & [0.866, 0.873] & 0.6783 & 2.21 & [0.658, 0.682] \\
+Nested Inner-CV Selector & Off & \textbf{0.8690} & 5.92 & [0.866, 0.873] & 0.6865 & 2.16 & [0.660, 0.687] \\
+\midrule
+Persistence (last reading) & $5\,\mathrm{s}$ ($10\%$) & 0.8748 & 5.84 & [0.870, 0.878] & 0.7314 & 2.04 & [0.734, 0.749] \\
+Ongoing spectra + FB & $5\,\mathrm{s}$ ($10\%$) & 0.9174 & 4.59 & [0.915, 0.924] & 0.7721 & 1.84 & [0.773, 0.785] \\
+Process (oxygen) + FB & $5\,\mathrm{s}$ ($10\%$) & 0.9659 & 2.79 & [0.965, 0.969] & 0.9062 & 1.12 & [0.904, 0.912] \\
+Unrepaired raw fusion + FB & $5\,\mathrm{s}$ ($10\%$) & 0.9744 & 2.41 & -- (H1 baseline) & 0.9120 & 1.08 & -- (H1 baseline) \\
+Full ridge fusion + FB & $5\,\mathrm{s}$ ($10\%$) & \textbf{0.9750} & 2.39 & [0.974, 0.977] & 0.9115 & 1.08 & [0.911, 0.918] \\
+Initial spectrum prior + FB & $5\,\mathrm{s}$ ($10\%$) & 0.9749 & 2.40 & [0.974, 0.977] & \textbf{0.9313} & 0.97 & [0.928, 0.936] \\
+Nested Inner-CV Selector + FB & $5\,\mathrm{s}$ ($10\%$) & \textbf{0.9750} & 2.39 & [0.974, 0.977] & \textbf{0.9313} & 0.97 & [0.928, 0.936] \\
+\midrule
+Persistence (last reading) & $15\,\mathrm{s}$ ($3.3\%$) & 0.8509 & 6.37 & [0.843, 0.855] & 0.6346 & 2.37 & [0.649, 0.657] \\
+Process (oxygen) + FB & $15\,\mathrm{s}$ ($3.3\%$) & 0.9550 & 3.25 & [0.956, 0.962] & 0.8708 & 1.31 & [0.875, 0.896] \\
+Full ridge fusion + FB & $15\,\mathrm{s}$ ($3.3\%$) & 0.9678 & 2.78 & [0.968, 0.971] & 0.8854 & 1.22 & [0.889, 0.903] \\
+Initial spectrum prior + FB & $15\,\mathrm{s}$ ($3.3\%$) & 0.9671 & 2.83 & [0.968, 0.970] & \textbf{0.9082} & 1.11 & [0.910, 0.923] \\
+Nested Inner-CV Selector + FB & $15\,\mathrm{s}$ ($3.3\%$) & \textbf{0.9679} & 2.78 & [0.968, 0.971] & \textbf{0.9082} & 1.11 & [0.910, 0.923] \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

@@ -16,7 +16,7 @@ To uphold strict scientific honesty at an APMCM Grand-Prize standard, the follow
    - *Known*: $14{,}805$ cells hit the 16-bit ADC ceiling ($65{,}535$), bounding true intensity from below under hard clipping ($I^{\mathrm{true}}_{i,j}\ge 65{,}535$).
    - *Unresolvable without dual-exposure / neutral-density channels*: Neighbor-shoulder templates ($19.6\%$ median height error in artificial censoring tests) provide only conditional reconstructions $Z_{i,j}=\max(\widehat{I}^{\mathrm{tmpl}}_{i,j},65{,}535)$, **never** verified physical peak maxima ($432$ persistently saturated core cells lack clean local neighbors altogether).
 4. **Precision / False-Discovery Rate on Unlabeled Natural Spectral Spikes**:
-   - *Known*: Balanced synthetic positive/untouched-negative controls verify $1.000$ precision ($0.00\%$ FPR) and $0.822$--$0.979$ recall on injected artifacts.
+   - *Known*: On balanced patch controls ($n_\pm=1{,}507/1{,}500$ at $\Delta z=0.12/0.40$), the formal `proposed_bilateral_gate` achieves $0.998/1.000$ precision ($1$ and $0$ false positives) with conservative recall $0.386/0.193$ (while the historical `archived_joint` temporal peak screen on $n_\pm=1{,}575/1{,}561$ pairs reaches $1.000$ precision and $0.822/0.979$ recall prior to shoulder-offset gating).
    - *Unverifiable on natural pixels*: Because the ten industrial workbooks carry no ground-truth artifact annotations, an isolated one-frame physical flash with identical spatio-temporal support to a cosmic-ray/readout spike cannot be separated with $100\%$ certainty without synchronized dual-spectrometer hardware.
 
 ---

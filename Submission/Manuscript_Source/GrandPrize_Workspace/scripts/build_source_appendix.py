@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from pathlib import Path
 import re
+import subprocess
 import textwrap
 from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import A4
@@ -14,10 +15,34 @@ SUBMISSION = WORKSPACE.parents[1]
 TABLES_DIR = WORKSPACE / "tables"
 
 
+def _dynamic_redactions() -> list[tuple[str, str]]:
+    pairs: list[tuple[str, str]] = [(str(Path.home()), "[workspace]")]
+    owner_dir = SUBMISSION.parent.parent.name
+    if owner_dir and owner_dir.lower() not in {"home", "users", "workspace", "tmp", "opt"}:
+        pairs.append((owner_dir, "[repository-owner]"))
+    try:
+        remote_url = subprocess.check_output(
+            ["git", "-C", str(SUBMISSION), "remote", "get-url", "origin"],
+            stderr=subprocess.DEVNULL,
+            text=True,
+        ).strip()
+        m = re.search(r"github\.com[:/]([^/\s]+)/", remote_url)
+        if m:
+            pairs.append((m.group(1), "[repository-owner]"))
+    except Exception:
+        pass
+    return pairs
+
+
+REDACTIONS = _dynamic_redactions()
+
+
 def sanitize_line(line: str) -> str:
     s = re.sub(r"(github\.com/)[^/\s]+(/B-APMCM)", r"\1[repository-owner]\2", line)
-    s = s.replace("zhoushuming073-cell", "[repository-owner]")
-    s = s.replace("/home/antigravity", "[workspace]")
+    s = re.sub(r"/home/[A-Za-z0-9_.-]+", "[workspace]", s)
+    for target, repl in REDACTIONS:
+        if target:
+            s = s.replace(target, repl)
     return s.expandtabs(4).encode("ascii", "backslashreplace").decode("ascii")
 
 

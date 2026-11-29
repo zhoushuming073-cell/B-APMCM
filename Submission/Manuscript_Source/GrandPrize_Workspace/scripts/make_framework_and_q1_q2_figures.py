@@ -232,8 +232,8 @@ def build_fig01_overall_framework() -> None:
         76.5, 31.8, 22.3, 24.2,
         "3. Mechanism & Identifiability",
         [
-            "- Synthetic spike & untouched controls:",
-            "  Precision 1.000, FPR 0.000 (joint gate)",
+            "- Formal repair gate, spike controls:",
+            "  Prec. 0.998/1.000, recall 0.386/0.193",
             "- Blocked counter CV: 2.397 m^3 (H1);",
             "  analytic vs grid trapezoid separated",
             "- Circular-shift null (4,200 panels) &",
@@ -497,26 +497,41 @@ def build_fig03_q1_spectral_diagnostics() -> None:
 
     # Panel F: Quantitative Synthetic Benchmark (Precision, Recall, F1, 1 - FPR)
     bench = pd.read_csv(OPT_RES / "supplemental_diagnostics/q1_synthetic_benchmark_metrics.csv")
+    # Formal pipeline benchmark (same patches, same positives/negatives for all three methods)
+    # is shown with solid bars; the historical archived joint temporal screen, evaluated on a
+    # different patch sample by an earlier peak-classification study, is shown hatched and
+    # separated by a vertical divider so the two benchmarks are never read as one result.
     methods_show = [
-        ("archived_joint", "Joint temporal gate (0.12)", 0.12, PALETTE["navy"]),
-        ("archived_joint", "Joint temporal gate (0.40)", 0.40, PALETTE["teal"]),
-        ("multiscale_screen_only", "Multiscale screen (0.12)", 0.12, PALETTE["blue"]),
-        ("separable_median2d", "2D median filter (0.12)", 0.12, PALETTE["coral"]),
+        ("proposed_bilateral_gate", "Formal repair gate", PALETTE["navy"], ""),
+        ("multiscale_screen_only", "Multiscale screen only", PALETTE["blue"], ""),
+        ("separable_median2d", "3x5 median filter", PALETTE["coral"], ""),
+        ("archived_joint", "Archived joint screen\n(historical, other sample)", PALETTE["slate"], "////"),
     ]
-    x_idx = np.arange(3)
+    amps = [0.12, 0.40]
     width = 0.19
-    for idx_m, (m_key, lbl, amp, col) in enumerate(methods_show):
-        r = bench[(bench.method == m_key) & (np.isclose(bench.amplitude, amp))].iloc[0]
-        vals = [float(r.precision), float(r.recall), float(r.f1_score)]
-        bars = axF.bar(x_idx + (idx_m - 1.5) * width, vals, width=width, color=col, label=lbl)
-        for b_rect, v in zip(bars, vals):
-            axF.text(b_rect.get_x() + b_rect.get_width() / 2, v + 0.015, f"{v:.2f}", ha="center", va="bottom", fontsize=5.8, rotation=35)
-    axF.set_xticks(x_idx, ["Precision\n(FPR=0% joint)", "Recall\n(Injected spikes)", "F1-Score\n(Balanced control)"])
-    axF.set_ylim(0, 1.22)
-    axF.set_ylabel("Score")
+    centers = np.array([0.0, 1.18])
+    for idx_m, (m_key, lbl, col, hatch) in enumerate(methods_show):
+        recs, precs = [], []
+        for amp in amps:
+            r = bench[(bench.method == m_key) & (np.isclose(bench.amplitude, amp))].iloc[0]
+            recs.append(float(r.recall))
+            precs.append(float(r.precision))
+        n_pos = [int(bench[(bench.method == m_key) & np.isclose(bench.amplitude, a)].iloc[0].n_positive) for a in amps]
+        offs = (idx_m - 1.5) * width + (0.06 if idx_m == 3 else 0.0)
+        bars = axF.bar(centers + offs, recs, width=width, color=col, hatch=hatch,
+                       edgecolor="white" if not hatch else "0.25",
+                       linewidth=0.4, label=f"{lbl} (n+={n_pos[0]:,}/{n_pos[1]:,})")
+        for b_rect, rv, pv in zip(bars, recs, precs):
+            axF.text(b_rect.get_x() + b_rect.get_width() / 2, rv + 0.022,
+                     f"R {rv:.3f}\nP {pv:.3f}", ha="center", va="bottom", fontsize=4.8, linespacing=1.18)
+    for c in centers:
+        axF.axvline(c + 0.5 * width + 0.5 * width + 0.03, color="0.55", lw=0.7, ls=":")
+    axF.set_xticks(centers, ["Spike amplitude dz = 0.12", "Spike amplitude dz = 0.40"])
+    axF.set_ylim(0, 1.44)
+    axF.set_ylabel("Recall (labels: R recall, P precision)")
     clean_ax(axF, "y")
-    axF.legend(loc="lower right", frameon=True, facecolor="white", fontsize=6.4)
-    panel_label(axF, "F", "Controlled positive/negative spike benchmark")
+    axF.legend(loc="upper left", frameon=True, facecolor="white", fontsize=5.3, ncol=2)
+    panel_label(axF, "F", "Synthetic spike controls: formal gate vs archived screen")
 
     bench.to_csv(DATA_DIR / "fig03_q1_benchmark_metrics.csv", index=False)
     save_dual(fig, FIG_DIR, "fig03_q1_spectral_diagnostics")

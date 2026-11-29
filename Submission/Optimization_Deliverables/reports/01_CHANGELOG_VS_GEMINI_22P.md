@@ -2,7 +2,7 @@
 
 - **Team Number**: `apmcm26314736` (2026 APMCM Problem B)
 - **Baseline Manuscript**: `Submission/Archive/Bapmcm26314736_gemini_22p_baseline.pdf` (22-page reading body + source listings, commit `a17afb1` on `Gemini-paper`)
-- **Optimized Manuscript**: `Submission/Manuscript_Source/GrandPrize_Workspace/main.tex` $\to$ `Submission/Reading_copy_optimized.pdf` (27 pages) & assembled `Submission/Bapmcm26314736.pdf` (178 pages)
+- **Optimized Manuscript**: `Submission/Manuscript_Source/GrandPrize_Workspace/main.tex` $\to$ `Submission/Reading_copy_optimized.pdf` (26 pages) & assembled `Submission/Bapmcm26314736.pdf` (178 pages)
 
 ---
 
@@ -10,10 +10,10 @@
 
 | Component | 22-Page Gemini Baseline | Optimized Grand-Prize Edition | Rationale |
 | --- | --- | --- | --- |
-| **Main Body + References** | 20 pages (pp. 1–20) | **24 pages (`pp. 1–24`, strictly within $\le 25$-page official limit)**: Summary = p. 1, Contents = p. 2, Main Body + References = pp. 3–24 | Fully utilizes the 2026 APMCM 25-page main-body allowance without artificial compression |
+| **Main Body + References** | 20 pages (pp. 1–20) | **23 pages (`pp. 1–23`, strictly within $\le 25$-page official limit)**: Summary = p. 1, Contents = p. 2, Main Body + References = pp. 3–23 | Fully utilizes the 2026 APMCM 25-page main-body allowance without artificial compression |
 | **Overall Framework Diagram** | Absent (only Q3 boundary diagram in Sec. 7) | **Added `fig01_overall_framework.pdf` in Sec. 1 (p. 3)** while retaining & refining Q3 boundary diagram (`fig09_q3_information_boundary.pdf`, p. 14) | Establishes end-to-end multimodal flow and strict offline-vs-online information firewall upfront |
-| **Q3 Visual Centerpiece** | 4 small summary plots (Figs. 10–13); **zero** heat-level trajectory plots, parity plots, residual plots, or 2D lead–feedback maps | **7 publication-grade Q3 figures (Figs. 9–15, pp. 14–22)**, including **two full-page $5\times 2$ 10-heat LOHO trajectory plates** (`CO` p. 18 & `CO2` p. 19), separated model matrix, parity density, stage/shock residuals, and $42$-cell 2D lead $\times$ feedback grid | Makes Question 3 the unmistakable visual and empirical centerpiece of the paper |
-| **Appendices** | 2 text pages (pp. 21–22) + raw listings | **4 structured Appendices (A–D, pp. 25–27 + 151 source pages = pp. 28–178)**: separate `CO` & `CO2` fold tables (`Tables A.1–A.2`), Q1 audit chart (`Fig. A.1`), H0 exploration record, shift-aliasing/OVB proofs & replay ledger, compliant AI disclosure, and complete anonymized Python listings | Unlimited appendix under 2026 APMCM rules used to maximize auditability and transparency |
+| **Q3 Visual Centerpiece** | 4 small summary plots (Figs. 10–13); **zero** heat-level trajectory plots, parity plots, residual plots, or 2D lead–feedback maps | **7 publication-grade Q3 figures (Figs. 9–15, pp. 14–21)**, including **two full-page $5\times 2$ 10-heat LOHO trajectory plates** (`CO` p. 17 & `CO2` p. 18), separated model matrix, parity density, stage/shock residuals, and $42$-cell H1 fixed-lead 2D lead $\times$ feedback grid | Makes Question 3 the unmistakable visual and empirical centerpiece of the paper |
+| **Appendices** | 2 text pages (pp. 21–22) + raw listings | **4 structured Appendices (A–D, pp. 24–26 + 152 source pages = pp. 27–178)**: separate `CO` & `CO2` fold tables (`Tables A.1–A.2`), Q1 audit chart (`Fig. A.1`), H0 exploration record, shift-aliasing/OVB proofs & replay ledger, compliant AI disclosure, and complete anonymized Python listings | Unlimited appendix under 2026 APMCM rules used to maximize auditability and transparency |
 
 ---
 

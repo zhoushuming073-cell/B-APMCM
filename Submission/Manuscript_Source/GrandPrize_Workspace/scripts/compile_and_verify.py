@@ -36,12 +36,38 @@ def compile_latex(with_listings: bool, out_pdf: Path) -> None:
         flag.unlink()
 
 
+def _forbidden_patterns() -> list[re.Pattern[str]]:
+    tokens: set[str] = {str(Path.home()), f"/Users/{Path.home().name}"}
+    repo_owner_dir = SUBMISSION.parent.parent.name
+    if repo_owner_dir and repo_owner_dir.lower() not in {"home", "users", "workspace", "tmp", "opt"}:
+        tokens.add(repo_owner_dir)
+        for chunk in re.findall(r"[A-Za-z]{6,}|\d{3,}-[A-Za-z]+", repo_owner_dir):
+            if chunk.lower() not in {"submission", "workspace", "project"}:
+                tokens.add(chunk)
+    try:
+        remote_url = subprocess.check_output(
+            ["git", "-C", str(SUBMISSION), "remote", "get-url", "origin"],
+            stderr=subprocess.DEVNULL,
+            text=True,
+        ).strip()
+        m = re.search(r"github\.com[:/]([^/\s]+)/", remote_url)
+        if m:
+            owner = m.group(1)
+            tokens.add(owner)
+            for chunk in re.findall(r"[A-Za-z]{6,}|\d{3,}-[A-Za-z]+", owner):
+                if chunk.lower() not in {"submission", "workspace", "project"}:
+                    tokens.add(chunk)
+    except Exception:
+        pass
+    pats = [re.compile(re.escape(tok), re.IGNORECASE) for tok in sorted(tokens, key=len, reverse=True) if tok]
+    pats.append(re.compile(r"/home/[A-Za-z0-9_.-]+", re.IGNORECASE))
+    return pats
+
+
 def audit_pdf(pdf_path: Path, expect_listings: bool) -> dict:
     doc = pymupdf.open(pdf_path)
     cjk_re = re.compile(r"[\u4e00-\u9fff]")
-    leak_name = "zhoushuming" + "073-cell"
-    leak_path = "/home/" + "antigravity"
-    leak_re = re.compile(f"{leak_name}|{leak_path}", re.IGNORECASE)
+    leak_pats = _forbidden_patterns()
     bad_ref = "?" * 2
 
     appendix_start_page = None
@@ -59,7 +85,7 @@ def audit_pdf(pdf_path: Path, expect_listings: bool) -> dict:
             listings_start_page = idx + 1
         if cjk_re.search(txt):
             cjk_hits.append(idx + 1)
-        if leak_re.search(txt):
+        if any(p.search(txt) for p in leak_pats):
             leak_hits.append(idx + 1)
         if (listings_start_page is None or (idx + 1) < listings_start_page) and (bad_ref in txt):
             unresolved_refs.append(idx + 1)

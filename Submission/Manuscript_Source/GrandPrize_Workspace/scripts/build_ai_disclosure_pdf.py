@@ -13,19 +13,20 @@ REPO = HERE.parent.parent
 
 
 def build_pdf(out_path: Path) -> None:
+    import pymupdf
     out_path.parent.mkdir(parents=True, exist_ok=True)
     doc = SimpleDocTemplate(
         str(out_path), pagesize=A4,
-        leftMargin=20 * mm, rightMargin=20 * mm,
-        topMargin=16 * mm, bottomMargin=16 * mm,
+        leftMargin=19 * mm, rightMargin=19 * mm,
+        topMargin=12.5 * mm, bottomMargin=12.5 * mm,
         title="Details of AI Tool Use - Team apmcm26314736",
         author="",
     )
     styles = getSampleStyleSheet()
-    h1 = ParagraphStyle("H1", parent=styles["Heading1"], fontName="Helvetica-Bold", fontSize=14.5, leading=18, textColor=HexColor("#0B3C5D"), spaceAfter=6)
-    h2 = ParagraphStyle("H2", parent=styles["Heading2"], fontName="Helvetica-Bold", fontSize=10.5, leading=13, textColor=HexColor("#102A43"), spaceBefore=8, spaceAfter=3)
-    body = ParagraphStyle("Body", parent=styles["Normal"], fontName="Helvetica", fontSize=9.0, leading=12.4, textColor=HexColor("#1A202C"), spaceAfter=4)
-    small = ParagraphStyle("Small", parent=body, fontSize=8.2, leading=11.4, textColor=HexColor("#4A5568"))
+    h1 = ParagraphStyle("H1", parent=styles["Heading1"], fontName="Helvetica-Bold", fontSize=14.0, leading=17, textColor=HexColor("#0B3C5D"), spaceAfter=4)
+    h2 = ParagraphStyle("H2", parent=styles["Heading2"], fontName="Helvetica-Bold", fontSize=10.0, leading=12.2, textColor=HexColor("#102A43"), spaceBefore=5.5, spaceAfter=2)
+    body = ParagraphStyle("Body", parent=styles["Normal"], fontName="Helvetica", fontSize=8.5, leading=11.4, textColor=HexColor("#1A202C"), spaceAfter=2.5)
+    small = ParagraphStyle("Small", parent=body, fontSize=8.0, leading=10.8, textColor=HexColor("#4A5568"))
 
     story = [
         Paragraph("Details of AI Tool Use (2026 APMCM Problem B — Team apmcm26314736)", h1),
@@ -35,34 +36,35 @@ def build_pdf(out_path: Path) -> None:
             "([11], [12]) and disclosed in Appendix C, and AI-assisted exposition is marked in the manuscript.",
             small,
         ),
-        Spacer(1, 4),
+        Spacer(1, 3),
         Paragraph("1. Tools, Models, Developers, and Dates of Use", h2),
     ]
 
-    th_s = ParagraphStyle("TH", parent=body, fontName="Helvetica-Bold", fontSize=8.0, leading=10.5, textColor=HexColor("#FFFFFF"), spaceAfter=0)
-    td_s = ParagraphStyle("TD", parent=body, fontName="Helvetica", fontSize=8.0, leading=10.8, textColor=HexColor("#1A202C"), spaceAfter=0)
+    th_s = ParagraphStyle("TH", parent=body, fontName="Helvetica-Bold", fontSize=7.8, leading=10.0, textColor=HexColor("#FFFFFF"), spaceAfter=0)
+    td_s = ParagraphStyle("TD", parent=body, fontName="Helvetica", fontSize=7.8, leading=10.2, textColor=HexColor("#1A202C"), spaceAfter=0)
     raw_rows = [
         ["Ref", "Tool &amp; Version / Model", "Developer", "Dates of Use", "Primary Scope"],
-        ["[11]", "OpenAI Codex (GPT-5 / Codex CLI)", "OpenAI", "2026-11-26 to 2026-11-28", "Initial codebase scaffolding, exploratory Q1--Q3 runners, H1/H2 replay harness, initial draft"],
-        ["[12]", "Google Antigravity Agent (Gemini)", "Google DeepMind", "2026-11-28 to 2026-11-29", "Supplemental statistical diagnostics, 42-cell 2D sensitivity grid, raw-feature comparator, vector figures, LaTeX optimization &amp; QA audit"],
+        ["[11]", "OpenAI Codex (GPT-5 / Codex CLI)", "OpenAI", "2026-11-26 to 2026-11-29", "Codebase scaffolding, exploratory Q1--Q3 runners, H1/H2 replay harness, initial draft; 2026-11-29: Submission curation, support-ZIP assembly and hash receipts, English manuscript rewrite, review of the merged draft"],
+        ["[12]", "Google Antigravity Agent (Gemini)", "Google DeepMind", "2026-11-28 to 2026-11-29", "Supplemental statistical diagnostics, 42-cell 2D sensitivity grid, raw-feature comparator, vector figures, LaTeX optimization &amp; QA audit; pre-merge corrections (Q1 benchmark separation, Fig. 15 protocol alignment, listing anonymization, support-ZIP rebuild)"],
     ]
     tbl_data = [
         [Paragraph(c, th_s if r_i == 0 else td_s) for c in row]
         for r_i, row in enumerate(raw_rows)
     ]
-    tbl = Table(tbl_data, colWidths=[11 * mm, 41 * mm, 27 * mm, 30 * mm, 57 * mm])
+    tbl = Table(tbl_data, colWidths=[11 * mm, 41 * mm, 27 * mm, 29 * mm, 64 * mm])
     tbl.setStyle(TableStyle([
         ("BACKGROUND", (0, 0), (-1, 0), HexColor("#0B3C5D")),
         ("GRID", (0, 0), (-1, -1), 0.4, HexColor("#CBD5E0")),
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
         ("BACKGROUND", (0, 1), (-1, -1), HexColor("#F7FAFC")),
-        ("PADDING", (0, 0), (-1, -1), 4.5),
+        ("PADDING", (0, 0), (-1, -1), 3.8),
     ]))
     story.append(tbl)
 
     sections = [
         ("2. Key Interactions and Prompts Across Research Stages",
          "<b>Stage A — Data Audit, Clock Hypotheses, and Core Modeling ([11]):</b> Prompts requested auditing the ten corrected XLSB workbooks, diagnosing the fifth-heat (6C02057) sampling anomaly, implementing multiscale spectral screening and bilateral shoulder repair (Q1), nonnegative integral cubic B-spline oxygen reconstruction (Q2a), equal-oxygen-dose stage analysis (Q2b), V2 rolling-detrended cross-correlation with circular-shift null and semi-synthetic recovery controls (Q2c), and causal cross-heat functional-prior + equal-heat ridge forecasting under H1 and four conditional H2 time axes (Q3).<br/>"
+         "<b>Stage A2 — 2026-11-29 Submission Curation and Review ([11]):</b> Prompts requested curating the Submission tree, whitelisting and hash-verifying the support ZIP, rewriting the English manuscript with H1/H2 evidence, and reviewing the merged draft.<br/>"
          "<b>Stage B — Grand-Prize Optimization, Supplemental Experiments, and Rigor Audit ([12]):</b> Prompts requested acting as competition judge, applied mathematician, scientific visualization designer, and LaTeX editor to: (i) replay exact outer-LOHO point-by-point trajectories across all 10 heats without altering frozen models; (ii) add the unified-H1 unrepaired raw-feature baseline, 42-cell 2D forecast-lead (5-60 s) x feedback-interval (Off-60 s) sensitivity grid, stage/transition residual diagnostics, Q1 untouched-negative peak-preservation benchmarks, Q2 local counter stall comparisons, and 10,000-replicate heat-level bootstrap CIs; (iii) verify all mathematical formulas against Python code; and (iv) verify every bibliographic citation and DOI."),
         ("3. Verification, Corrections, and Human Scientific Governance",
          "Every numerical value, curve, scatter point, and statistical metric in the paper was generated by deterministic execution of Python scripts on the official dataset (SHA-256 cb662ce5...a727) and cross-checked against archived CSV ledgers:<br/>"
@@ -77,7 +79,9 @@ def build_pdf(out_path: Path) -> None:
         story.append(Paragraph(content, body))
 
     doc.build(story)
-    print(f"Generated compliant AI disclosure PDF at {out_path}", flush=True)
+    with pymupdf.open(out_path) as check_doc:
+        assert len(check_doc) == 1, f"Expected 1-page AI disclosure PDF, got {len(check_doc)} pages!"
+    print(f"Generated compliant 1-page AI disclosure PDF at {out_path}", flush=True)
 
 
 def main() -> None:
