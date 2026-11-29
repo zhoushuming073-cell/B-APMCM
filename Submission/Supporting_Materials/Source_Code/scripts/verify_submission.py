@@ -8,6 +8,7 @@ from urllib.parse import unquote
 from build_submission_zip import ALLOWLIST, ROOT, check_content, load_entries, require
 
 LOCAL_LINK = re.compile(r"!?\[[^\]\n]*\]\((?:<([^>\n]+)>|([^ )\n]+))(?: [^\n)]*)?\)")
+TEXT_SUFFIXES = {".md", ".txt", ".csv", ".json", ".py", ".yaml", ".toml", ".bib", ".sha256", ".svg", ".tex"}
 RUNTIME = (
     "Source_Code/scripts/build_h1_h2_remaining_figures.py",
     "Source_Code/experiments/delivery_validation_h1_h2/prepare_h2.py",
@@ -47,7 +48,7 @@ def main():
                 f"Missing or nonportable file: {row['path']}")
         data = path.read_bytes()
         # A Windows Git checkout may apply autocrlf. Extracted ZIPs always use committed bytes.
-        if local.is_file() and path.suffix in {".md",".txt",".csv",".json",".py",".yaml",".toml",".bib",".sha256",".svg"}:
+        if local.is_file() and (path.suffix in TEXT_SUFFIXES or path.name == ".gitignore"):
             data = data if len(data)==row["bytes"] else data.replace(b"\r\n",b"\n")
         check_content(row,data)
         paths.append(path)

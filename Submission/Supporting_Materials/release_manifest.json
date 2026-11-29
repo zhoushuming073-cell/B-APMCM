@@ -505,11 +505,11 @@
       "usage": "manuscript, figure, or sensitivity reproduction"
     },
     {
-      "bytes": 16536,
+      "bytes": 17300,
       "evidence": "Grand-Prize optimization deliverable",
       "path": "Grand_Prize_Optimization/Experiments/run_q3_lead_feedback_grid.py",
       "question": "Q3",
-      "sha256": "345265e93595c8bc9ad364de1c2adda85ca6f59c52df980bdae117a777cb74d4",
+      "sha256": "4bd738836f842f3584418834c540cfecdf9cc543ca074002f4fd05bcf6c3cdae",
       "source": "Grand-Prize optimization in Submission/",
       "usage": "manuscript, figure, or sensitivity reproduction"
     },
@@ -1000,11 +1000,11 @@
       "usage": "manuscript, figure, or sensitivity reproduction"
     },
     {
-      "bytes": 38597,
+      "bytes": 39423,
       "evidence": "Grand-Prize optimization deliverable",
       "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/make_q3_figures.py",
       "question": "Q3",
-      "sha256": "f92f49d3694e815aabf2eac7a01888fcd173627f1af3a49cd8b190bfaa129a35",
+      "sha256": "dbce99f6ad3fbffea02ede4afa0aa9d588f4f04892f06910820d2a2aa292822a",
       "source": "Grand-Prize optimization in Submission/",
       "usage": "manuscript, figure, or sensitivity reproduction"
     },
@@ -1054,11 +1054,11 @@
       "usage": "manuscript, figure, or sensitivity reproduction"
     },
     {
-      "bytes": 4425,
+      "bytes": 6041,
       "evidence": "Grand-Prize optimization deliverable",
       "path": "Grand_Prize_Optimization/README.md",
       "question": "shared",
-      "sha256": "b8a955bc24793ca00f3b46c3f48478986748f84f8768d036c808f26cd1f19a8e",
+      "sha256": "9a739586eff79d242cddee86a1215d1b4930549cbe40c28523ce3f794b01f435",
       "source": "Grand-Prize optimization in Submission/",
       "usage": "manuscript, figure, or sensitivity reproduction"
     },
@@ -1432,11 +1432,11 @@
       "usage": "review navigation or runtime"
     },
     {
-      "bytes": 2368,
+      "bytes": 2694,
       "evidence": "review candidate",
       "path": "REPRODUCIBILITY.md",
       "question": "shared",
-      "sha256": "fd8f3b6be763b07797c4a6d4d324781c756d338c1fa4d101b9465fa5b5f200fa",
+      "sha256": "0c980d6356620ba9ca3cfa3494ae3b81a25ffb308e61fc7bad79f024253355f4",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "review navigation or runtime"
     },
@@ -2512,11 +2512,11 @@
       "usage": "reproduction source, tests or protocol"
     },
     {
-      "bytes": 2658,
+      "bytes": 2736,
       "evidence": "review candidate",
       "path": "Source_Code/scripts/verify_submission.py",
       "question": "shared",
-      "sha256": "f2464b850de83968569bb3cc317a9e140f6a3247782dd349890df4a99938d671",
+      "sha256": "1338d2a3f3f624da669a9703162e26b2ee51ca310bf4e86db6a830bddb7b1138",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "reproduction source, tests or protocol"
     },

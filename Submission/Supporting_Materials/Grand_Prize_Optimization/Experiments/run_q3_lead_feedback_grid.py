@@ -12,6 +12,7 @@ from __future__ import annotations
 
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
+import argparse
 import sys
 import numpy as np
 import pandas as pd
@@ -19,8 +20,17 @@ from scipy.ndimage import uniform_filter1d
 from threadpoolctl import threadpool_limits
 
 REPO = Path(__file__).resolve().parents[2]
-REPLAY = REPO / "results" / "h1_h2_replay_q3"
-OUT = REPO / "results" / "q3" / "lead_feedback_sensitivity"
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--replay-dir", type=Path, default=REPO / "results" / "h1_h2_replay_q3")
+parser.add_argument("--output-dir", type=Path, default=REPO / "results" / "q3" / "lead_feedback_sensitivity")
+parser.add_argument("--workers", type=int, default=2)
+parser.add_argument("--h1-only", action="store_true", help="Reproduce the H1 grid used in Figure 15.")
+parser.add_argument("--force", action="store_true", help="Recompute the H1 grid even when a summary exists.")
+args = parser.parse_args()
+REPLAY = args.replay_dir.resolve()
+OUT = args.output_dir.resolve()
+if not (REPLAY / "model_core.py").is_file() or not (REPLAY / "cache_h1").is_dir():
+    parser.error(f"Replay modules or caches absent in {REPLAY}. Run run_validation.py --part q3 first.")
 
 LEADS = (5, 10, 14, 20, 30, 45, 60)
 INTERVALS = (0.0, 5.0, 10.0, 15.0, 30.0, 60.0)
@@ -339,10 +349,10 @@ def eval_h2_scen(scen: str):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    if "--force" in sys.argv or not (OUT / "h1_lead_feedback_summary.csv").exists():
+    if args.force or not (OUT / "h1_lead_feedback_summary.csv").exists():
         tasks = [(d, h, g) for d in LEADS for h in HEATS for g in (0, 1)]
         all_rows = []
-        with ProcessPoolExecutor(max_workers=2) as ex:
+        with ProcessPoolExecutor(max_workers=args.workers) as ex:
             for i, rows in enumerate(ex.map(eval_h1_lead_fold, tasks), 1):
                 all_rows.extend(rows)
                 if i % 20 == 0:
@@ -371,9 +381,12 @@ def main():
         print("Reusing existing verified h1_lead_feedback_summary.csv", flush=True)
         summary_h1 = pd.read_csv(OUT / "h1_lead_feedback_summary.csv")
 
+    if args.h1_only:
+        return
+
     h2_scenarios = ("H2_random_711", "H2_random_740", "H2_random_763", "H2_shortcluster_740")
     h2_rows = []
-    with ProcessPoolExecutor(max_workers=2) as ex:
+    with ProcessPoolExecutor(max_workers=args.workers) as ex:
         for rows in ex.map(eval_h2_scen, h2_scenarios):
             h2_rows.extend(rows)
     df_h2 = pd.DataFrame(h2_rows)

@@ -10,7 +10,7 @@
 | --- | --- |
 | Bapmcm26314736.pdf | 最终英文论文 |
 | Bapmcm26314736cns.pdf | 队员真实签署的承诺书 |
-| Bapmcm26314736fj.zip | 最终验收通过的支撑材料 |
+| Bapmcm26314736fj.zip | 正式支撑材料，含 Q3 独立解压复现入口。[复现说明](../Supporting_Materials/Grand_Prize_Optimization/README.md#reproduce-q3-figures-and-the-h1-lead-grid-from-the-zip) · [SHA-256](../SUPPORT_PACKAGE_SHA256.txt) · [验收收据](../SUPPORT_PACKAGE_RECEIPT.json) |
 | AI工具使用详情.pdf | 队员核对后的 AI 使用披露 |
 | README.md | 本目录管理规范（不上传赛氪） |
 

@@ -19,8 +19,9 @@ def main():
     for script in ("verify_submission.py","audit_results.py"):
         subprocess.run([sys.executable,"-B",str(CODE/script)],check=True)
     if a.zip:
+        receipt_dir = ROOT if a.zip.resolve().parent == ROOT / "Final_Release" else a.zip.parent
         subprocess.run([sys.executable,"-B",str(CODE/"build_submission_zip.py"),
-                        "--verify-only",str(a.zip),"--receipt",str(a.zip.with_name("SUPPORT_PACKAGE_RECEIPT.json")),
+                        "--verify-only",str(a.zip),"--receipt",str(receipt_dir/"SUPPORT_PACKAGE_RECEIPT.json"),
                         "--allowlist",str(ROOT/"Supporting_Materials/release_manifest.json")],check=True)
     state = (ROOT/"RELEASE_STATUS.txt").read_text(encoding="utf8").strip()
     allowed = {"READY_FOR_HUMAN_FINAL_APPROVAL","BLOCKED_PENDING_HUMAN_INPUT",

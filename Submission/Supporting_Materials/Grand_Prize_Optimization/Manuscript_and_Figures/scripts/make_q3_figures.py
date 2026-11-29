@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+import argparse
 import sys
 import numpy as np
 import pandas as pd
@@ -16,6 +17,10 @@ WORKSPACE = HERE.parent
 SUBMISSION = WORKSPACE.parents[1]
 SUPP = SUBMISSION / "Supporting_Materials"
 OPT_RES = SUBMISSION / "Optimization_Deliverables" / "results"
+if (WORKSPACE.parent / "Results").is_dir():
+    SUPP = WORKSPACE.parents[1]
+    OPT_RES = WORKSPACE.parent / "Results"
+PREDICTIONS = OPT_RES / "predictions_H1.csv.gz"
 FIG_DIR = WORKSPACE / "Figures"
 DATA_DIR = WORKSPACE / "figures_data"
 
@@ -174,7 +179,7 @@ def build_fig09_q3_information_boundary() -> None:
 
 def build_fig10_loho_trajectories_co() -> None:
     """Figure 10: Full-page 5x2 grid of ALL 10 held-out heats for CO (Open-Loop & 5 s Feedback)."""
-    pred = pd.read_csv(OPT_RES / "predictions_H1.csv.gz")
+    pred = pd.read_csv(PREDICTIONS)
     folds = pd.read_csv(Q3_FROZEN / "integrated_90_H1" / "fold_metrics.csv")
 
     h2_co_r2 = []
@@ -244,7 +249,7 @@ def build_fig10_loho_trajectories_co() -> None:
 
 def build_fig11_loho_trajectories_co2() -> None:
     """Figure 11: Full-page 5x2 grid of ALL 10 held-out heats for CO2 (Open-Loop, 5 s Fusion & 5 s Prior)."""
-    pred = pd.read_csv(OPT_RES / "predictions_H1.csv.gz")
+    pred = pd.read_csv(PREDICTIONS)
     folds = pd.read_csv(Q3_FROZEN / "integrated_90_H1" / "fold_metrics.csv")
 
     h2_co2_prior = []
@@ -415,7 +420,7 @@ def build_fig12_model_comparison_matrix() -> None:
 
 def build_fig13_parity_scatter() -> None:
     """Figure 13: Out-of-Sample Observed vs Predicted Parity Density Plots (N = 12,449 per gas)."""
-    pred = pd.read_csv(OPT_RES / "predictions_H1.csv.gz")
+    pred = pd.read_csv(PREDICTIONS)
     folds = pd.read_csv(Q3_FROZEN / "integrated_90_H1" / "fold_metrics.csv")
 
     fig, axes = plt.subplots(2, 2, figsize=(9.8, 8.2), layout="constrained")
@@ -492,7 +497,7 @@ def build_fig14_residual_diagnostics() -> None:
     stg_df = pd.read_csv(OPT_RES / "residual_diagnostics" / "q3_residuals_by_stage_h1.csv")
     trn_df = pd.read_csv(OPT_RES / "residual_diagnostics" / "q3_residuals_by_transition_regime_h1.csv")
     f5_df = pd.read_csv(OPT_RES / "residual_diagnostics" / "q3_fifth_heat_clock_residuals.csv")
-    pred = pd.read_csv(OPT_RES / "predictions_H1.csv.gz")
+    pred = pd.read_csv(PREDICTIONS)
 
     fig, axes = plt.subplots(3, 2, figsize=(10.4, 8.8), layout="constrained")
     axA, axB, axC, axD, axE, axF = axes.flat
@@ -669,7 +674,6 @@ def build_fig15_lead_feedback_sensitivity_2d() -> None:
 
 
 def main(force: bool = False) -> None:
-    force = force or ("--force" in sys.argv)
     apply_style()
     FIG_DIR.mkdir(parents=True, exist_ok=True)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -692,4 +696,16 @@ def main(force: bool = False) -> None:
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--replay-dir", type=Path, help="Output directory of run_validation.py --part q3.")
+    parser.add_argument("--output-dir", type=Path, help="Save rebuilt figures and plot CSVs below this directory.")
+    parser.add_argument("--force", action="store_true")
+    args = parser.parse_args()
+    if args.replay_dir:
+        PREDICTIONS = args.replay_dir / "integrated_90_H1" / "predictions.csv.gz"
+    if args.output_dir:
+        FIG_DIR = args.output_dir / "Figures"
+        DATA_DIR = args.output_dir / "figures_data"
+    if (args.force or args.output_dir) and not PREDICTIONS.is_file():
+        parser.error(f"Missing {PREDICTIONS}. Rebuild the Q3 replay and pass --replay-dir.")
+    main(force=args.force)
