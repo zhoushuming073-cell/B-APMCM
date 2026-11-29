@@ -54,11 +54,11 @@ def main() -> None:
     files = []
     for base, prefix in [
         (support_code, "Source_Code"),
-        (ext_code, "Grand_Prize_Extensions"),
+        (ext_code, "Supplementary_Experiments"),
         (HERE, "Manuscript_Figure_And_Build_Scripts"),
     ]:
         for f in sorted(base.rglob("*.py")):
-            if "__pycache__" in f.parts:
+            if "__pycache__" in f.parts or f == HERE / "build_ai_disclosure_pdf.py":
                 continue
             rel = f"{prefix}/{f.relative_to(base).as_posix()}"
             files.append((rel, f))

@@ -4,7 +4,7 @@
 
 | 赛氪提交项 | 赛事文件名 | 状态 |
 | --- | --- | --- |
-| 英文论文 | [Bapmcm26314736.pdf](Final_Release/Bapmcm26314736.pdf) | 正式论文（共 178 页：第 1 页摘要，第 2 页目录，第 3–23 页正文与参考文献，第 24–26 页附录 A–D，第 27–178 页完整匿名源码附录）。[紧凑审阅稿](Reading_copy_optimized.pdf) · [可编辑 LaTeX 源包](Manuscript_Source/Paper_source.zip) |
+| 英文论文 | [Bapmcm26314736.pdf](Final_Release/Bapmcm26314736.pdf) | 正式论文（共 176 页：第 1 页摘要，第 2 页目录，第 3–23 页正文与参考文献，第 24–26 页附录 A–D，第 27–176 页完整匿名源码附录）。[紧凑审阅稿](Reading_copy_optimized.pdf) · [可编辑 LaTeX 源包](Manuscript_Source/Paper_source.zip) |
 | 签署控制页／承诺书 | [Bapmcm26314736cns.pdf](Final_Release/Bapmcm26314736cns.pdf) | 已归档队员签署的单页 PDF。 |
 | 支撑材料（可选） | `Bapmcm26314736fj.zip` | 已整合全部新增灵敏度实验与图件复现资产（文件清单内嵌于 ZIP）：[支撑 ZIP](Final_Release/Bapmcm26314736fj.zip) · [验收收据](SUPPORT_PACKAGE_RECEIPT.json) · [SHA-256](SUPPORT_PACKAGE_SHA256.txt) |
 | AI 使用披露 | [AI工具使用详情.pdf](Final_Release/AI工具使用详情.pdf) | 采用队员提供的新版披露文档。 |

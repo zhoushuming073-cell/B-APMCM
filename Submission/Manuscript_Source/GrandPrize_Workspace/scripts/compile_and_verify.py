@@ -118,6 +118,8 @@ def package_manuscript_source_zip(zip_path: Path) -> None:
             if not folder.exists():
                 continue
             for f in sorted(folder.rglob("*")):
+                if f == HERE / "build_ai_disclosure_pdf.py":
+                    continue
                 if f.is_file() and "__pycache__" not in f.parts:
                     zf.write(f, f.relative_to(WORKSPACE).as_posix())
     print(f"Packaged editable LaTeX & figure source archive: {zip_path}", flush=True)
@@ -126,7 +128,6 @@ def package_manuscript_source_zip(zip_path: Path) -> None:
 def main() -> None:
     run_step([sys.executable, str(HERE / "generate_all_figures.py")], cwd=SUBMISSION)
     run_step([sys.executable, str(HERE / "build_source_appendix.py")], cwd=SUBMISSION)
-    run_step([sys.executable, str(HERE / "build_ai_disclosure_pdf.py")], cwd=SUBMISSION)
 
     reading_pdf = SUBMISSION / "Reading_copy_optimized.pdf"
     compile_latex(with_listings=False, out_pdf=reading_pdf)
