@@ -86,8 +86,7 @@ def build_pdf(out_path: Path) -> None:
 
 def main() -> None:
     workspace = HERE.parent
-    submission = workspace.parents[1]
-    build_pdf(submission / "AI工具使用详情.pdf")
+    # The team supplies the official disclosure separately.
     build_pdf(workspace / "Details_of_AI_Tool_Use.pdf")
 
 

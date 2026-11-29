@@ -6,7 +6,7 @@ This directory packages all newly added sensitivity experiments, supplemental di
 
 | Component | Entry Points |
 | --- | --- |
-| Compact reading PDF & AI disclosure | [Reading_copy_optimized.pdf](Manuscript_and_Figures/Reading_copy_optimized.pdf) · [Details_of_AI_Tool_Use.pdf](Manuscript_and_Figures/Details_of_AI_Tool_Use.pdf) |
+| Compact reading PDF & AI disclosure | [Reading_copy_optimized.pdf](Manuscript_and_Figures/Reading_copy_optimized.pdf) · [AI工具使用详情.pdf](../AI工具使用详情.pdf), the team's disclosure as supplied in the final release |
 | Editable LaTeX manuscript & generated tables | [main.tex](Manuscript_and_Figures/main.tex) · [Q3 unified models table](Manuscript_and_Figures/tables/table_q3_unified_models.tex) · [CO folds](Manuscript_and_Figures/tables/appendix_folds_co.tex) · [CO2 folds](Manuscript_and_Figures/tables/appendix_folds_co2.tex) |
 | All 16 vector figures (`fig01`--`fig15`, `figA1`) & companion CSVs | [Figures directory](Manuscript_and_Figures/Figures) · [Companion plot CSVs](Manuscript_and_Figures/figures_data) |
 | Figure & compilation scripts | [generate_all_figures.py](Manuscript_and_Figures/scripts/generate_all_figures.py) · [make_framework_and_q1_q2_figures.py](Manuscript_and_Figures/scripts/make_framework_and_q1_q2_figures.py) · [make_q3_figures.py](Manuscript_and_Figures/scripts/make_q3_figures.py) · [compile_and_verify.py](Manuscript_and_Figures/scripts/compile_and_verify.py) |

@@ -10,6 +10,15 @@
       "usage": "review navigation or runtime"
     },
     {
+      "bytes": 382218,
+      "evidence": "identical to the standalone PDF",
+      "path": "AI工具使用详情.pdf",
+      "question": "shared",
+      "sha256": "67c5d89333ae3d9b79bcb37302d16360c5e35341d4933e7657237ca2ed4a4403",
+      "source": "Team-supplied Final_Release PDF",
+      "usage": "official AI disclosure"
+    },
+    {
       "bytes": 1071,
       "evidence": "review candidate",
       "path": "DATA_ACCESS.md",
@@ -523,15 +532,6 @@
       "usage": "manuscript, figure, or sensitivity reproduction"
     },
     {
-      "bytes": 5416,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Details_of_AI_Tool_Use.pdf",
-      "question": "shared",
-      "sha256": "1b4b3ad824f134a8d36d4159e999bbb203c86e139fb4ec08a29ab572807f8290",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
       "bytes": 54405,
       "evidence": "Grand-Prize optimization deliverable",
       "path": "Grand_Prize_Optimization/Manuscript_and_Figures/Figures/fig01_overall_framework.pdf",
@@ -955,15 +955,6 @@
       "usage": "manuscript, figure, or sensitivity reproduction"
     },
     {
-      "bytes": 8005,
-      "evidence": "Grand-Prize optimization deliverable",
-      "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/build_ai_disclosure_pdf.py",
-      "question": "shared",
-      "sha256": "a04b640bf700b8983777429d885a11c2705443fa5ffc44a1b2da3d27179640a6",
-      "source": "Grand-Prize optimization in Submission/",
-      "usage": "manuscript, figure, or sensitivity reproduction"
-    },
-    {
       "bytes": 5597,
       "evidence": "Grand-Prize optimization deliverable",
       "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/build_source_appendix.py",
@@ -973,11 +964,11 @@
       "usage": "manuscript, figure, or sensitivity reproduction"
     },
     {
-      "bytes": 6705,
+      "bytes": 6616,
       "evidence": "Grand-Prize optimization deliverable",
       "path": "Grand_Prize_Optimization/Manuscript_and_Figures/scripts/compile_and_verify.py",
       "question": "shared",
-      "sha256": "faac94dcda2e48af6d715d602b389f52c771dd0f1e1defa1e5a921a77decd1ca",
+      "sha256": "c95806fa7ec51da1a06ce3ba4779b41eb8c1bf8eeef9d0fc55e0e8c4c2f0753b",
       "source": "Grand-Prize optimization in Submission/",
       "usage": "manuscript, figure, or sensitivity reproduction"
     },
@@ -1054,11 +1045,11 @@
       "usage": "manuscript, figure, or sensitivity reproduction"
     },
     {
-      "bytes": 6041,
+      "bytes": 6073,
       "evidence": "Grand-Prize optimization deliverable",
       "path": "Grand_Prize_Optimization/README.md",
       "question": "shared",
-      "sha256": "9a739586eff79d242cddee86a1215d1b4930549cbe40c28523ce3f794b01f435",
+      "sha256": "900e4f92ba87e556a4f749cbd8a967264bb75285b973ccf43272c6a961b1d560",
       "source": "Grand-Prize optimization in Submission/",
       "usage": "manuscript, figure, or sensitivity reproduction"
     },
@@ -2480,7 +2471,7 @@
       "evidence": "review candidate",
       "path": "Source_Code/scripts/build_submission_zip.py",
       "question": "shared",
-      "sha256": "fdd19f9effa635f087811ea751838a126777687d2998c1e6fdfa10ec10f2bc55",
+      "sha256": "3b74879b3ce385029de86f0627c544d4a363192dcaed8996e20cd6c0c1827072",
       "source": "Submission curated from baseline f8403ec3e3a2c454f19c179cfa21656ba0948bd3",
       "usage": "reproduction source, tests or protocol"
     },

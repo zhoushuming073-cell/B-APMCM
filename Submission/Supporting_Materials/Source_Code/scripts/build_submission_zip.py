@@ -196,8 +196,8 @@ def build(output, receipt, qa=None):
         report.update(branch=branch, python=platform.python_version(),
                       build_time_utc=datetime.now(timezone.utc).isoformat(timespec="seconds"),
                       qa=checks, excluded_support_files=len(set(modes)-set(names)-{ALLOWLIST}),
-                      excluded_reasons=["Historical archive and research workspace are outside the whitelist",
-                                        "Original observations, local caches and administrative files are excluded"])
+                  excluded_reasons=["Historical archive and research workspace are outside the whitelist",
+                                        "Original observations, local caches and the signed control sheet are excluded"])
         os.replace(candidate, output)
     receipt.write_bytes(json_bytes(report))
     verify_receipt(output, receipt, allowlist_path=ROOT/ALLOWLIST)

@@ -3,6 +3,7 @@ import argparse
 from pathlib import Path
 import subprocess
 import sys
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parent
 CODE = ROOT/"Supporting_Materials/Source_Code/scripts"
@@ -23,6 +24,16 @@ def main():
         subprocess.run([sys.executable,"-B",str(CODE/"build_submission_zip.py"),
                         "--verify-only",str(a.zip),"--receipt",str(receipt_dir/"SUPPORT_PACKAGE_RECEIPT.json"),
                         "--allowlist",str(ROOT/"Supporting_Materials/release_manifest.json")],check=True)
+        disclosure = ROOT / "Final_Release" / "AI工具使用详情.pdf"
+        with ZipFile(a.zip) as archive:
+            member = f"Supporting_Materials/{disclosure.name}"
+            disclosure_names = {disclosure.name, "Details_of_AI_Tool_Use.pdf"}
+            matches = [name for name in archive.namelist() if name.rsplit("/", 1)[-1] in disclosure_names]
+            if matches != [member]:
+                raise ValueError("The ZIP must contain exactly the official AI disclosure")
+            packaged = archive.read(member)
+        if packaged != disclosure.read_bytes():
+            raise ValueError("Packaged AI disclosure differs from the Final_Release PDF")
     state = (ROOT/"RELEASE_STATUS.txt").read_text(encoding="utf8").strip()
     allowed = {"READY_FOR_HUMAN_FINAL_APPROVAL","BLOCKED_PENDING_HUMAN_INPUT",
                "BLOCKED_TECHNICAL_QA","BLOCKED_SCIENTIFIC_REVIEW"}
