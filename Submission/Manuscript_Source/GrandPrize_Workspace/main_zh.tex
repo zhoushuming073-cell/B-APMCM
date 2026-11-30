@@ -1,0 +1,705 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=20mm,bottom=20mm,left=22mm,right=22mm,headheight=14.5pt]{geometry}
+\usepackage{amsmath,amssymb,bm,graphicx,booktabs,tabularx,multirow,array,xcolor,fancyhdr,enumitem,caption,placeins}
+\usepackage[UTF8,fontset=none,heading=true,linespread=1.14]{ctex}
+\setmainfont{TeX Gyre Termes}
+\setsansfont{TeX Gyre Heros}
+\setmonofont{TeX Gyre Cursor}
+\setCJKmainfont{Noto Serif CJK SC}[
+  BoldFont={Noto Serif CJK SC Bold},
+  ItalicFont={Noto Serif CJK SC},
+  ItalicFeatures={FakeSlant=0.16}
+]
+\setCJKsansfont{Noto Sans CJK SC}[BoldFont={Noto Sans CJK SC Bold}]
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\usepackage{hyperref}
+
+\definecolor{navy}{HTML}{0B3C5D}
+\definecolor{steelblue}{HTML}{1D6996}
+\definecolor{slate}{HTML}{334E68}
+
+\ctexset{
+  section = {
+    name = {,},
+    number = \arabic{section},
+    format = \Large\bfseries\color{navy},
+    beforeskip = 7pt plus 2pt minus 1pt,
+    afterskip = 3.5pt plus 1pt
+  },
+  subsection = {
+    format = \large\bfseries\color{slate},
+    beforeskip = 5pt plus 1.5pt minus 1pt,
+    afterskip = 2.5pt plus 1pt
+  }
+}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=navy,
+  citecolor=steelblue,
+  urlcolor=steelblue,
+  pdfauthor={},
+  pdftitle={不确定时钟下基于炉口火焰光谱与供氧记录的延迟转炉烟气通道预测建模}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small 队号 \# apmcm26314736}
+\rhead{\small 第 \thepage\ 页}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\setlength{\parindent}{2em}
+\setlength{\parskip}{2.0pt plus 0.6pt minus 0.3pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\textfloatsep}{6.5pt plus 2pt minus 2pt}
+\setlength{\floatsep}{5pt plus 2pt minus 1pt}
+\setlength{\intextsep}{5.5pt plus 2pt minus 1pt}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.88}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.82}
+\setcounter{tocdepth}{2}
+
+\captionsetup{font={footnotesize},labelfont={bf,color=navy},skip=3pt}
+\setlist[itemize]{topsep=1.5pt,itemsep=1pt,parsep=0pt,leftmargin=1.8em}
+\setlist[enumerate]{topsep=1.5pt,itemsep=1pt,parsep=0pt,leftmargin=2.0em}
+
+\newcommand{\CO}{\mathrm{CO}}
+\newcommand{\CD}{\mathrm{CO_2}}
+\newcommand{\OT}{\mathrm{O_2}}
+\newcommand{\Rsq}{R^2}
+
+\newtheorem{proposition}{命题}
+
+\begin{document}
+
+% ==================== 第 1 页：摘要页 ====================
+\thispagestyle{fancy}
+\begin{center}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{0.56\linewidth}{|l|X|}
+\hline
+\textbf{参赛队号（Team Number）} & apmcm26314736 \\
+\hline
+\textbf{所选题目（Problem Chosen）} & B \\
+\hline
+\end{tabularx}
+\par\vspace{2pt}
+\noindent\rule{\linewidth}{1.4pt}\par\vspace{2pt}
+{\normalsize\bfseries 2026 APMCM 论文摘要页（中文完整阅读版）}\par\vspace{2.5pt}
+{\Large\bfseries\color{navy} 不确定时钟下基于炉口火焰光谱与供氧记录的\\[1pt]
+延迟转炉烟气通道预测建模}\par\vspace{2.5pt}
+{\normalsize\bfseries 摘\quad 要}
+\end{center}
+\vspace{-5pt}
+{\fontsize{9.3pt}{12.2pt}\selectfont\setlength{\parskip}{1.4pt}\setlength{\parindent}{2em}
+在碱性氧气转炉（BOF）炼钢过程中，转炉炉口火焰辐射几乎瞬时响应熔池脱碳反应，而下游烟道气体分析仪需经历炉口二次燃烧、烟道输运与取样响应滞后才能记录到 $\CO$ 与 $\CD$ 信号。针对更正版十个生产炉次（共 $13{,}589$ 帧 $\times$ $2{,}047$ 个原生波长通道），基础数据与化学计量审计揭示了贯穿全部后续建模的三项结构性约束：（1）$6\mathrm{B}$ 族（$340.535$--$1027.963\,\mathrm{nm}$）与 $6\mathrm{C}$ 族（$339.390$--$1023.303\,\mathrm{nm}$）光谱仪具有不同的波长标定网格；（2）若将烟气列按题面同基准体积流量（$\mathrm{m^3/s}$）解释，折算出的烟气含氧当量高达氧枪总供氧量的 $5.46$--$6.53$ 倍，故本文严格以原始记录通道单位（channel units）及“通道单位$\times\mathrm{s}$”建模解释；（3）附件 5（第五炉 \texttt{6C02057}，仅 $775$ 行，净供氧量 $3{,}536.60\,\mathrm{m^3}$）与均匀 $0.5\,\mathrm{s}$/行假设矛盾（隐含平均流量达异常的 $9.14\,\mathrm{m^3/s}$），且其 $31.3\%$ 的累计表零增量步长与 $0.5\,\mathrm{s}$ 底层网格发生不规则缺帧（零步长率 $24.9\%$--$32.3\%$）高度吻合。因此，所有依赖时间尺度的结论均在均匀近似假设 \textbf{H1}（\texttt{6C02057} 取 $1.0\,\mathrm{s}$/行）与四个预先设定的条件缺帧时间轴 \textbf{H2}（\texttt{R711}、\texttt{R740}、\texttt{R763}、\texttt{C740}）下双重检验。
+
+\textbf{问题一（连续火焰光谱重构）。}在各炉次原生网格的对数变换域 $\log(1+I)$ 上，双侧多尺度时空残差筛查共标记 $51{,}236$ 个候选异常点（占总像素的 $0.184\%$）。保守的双侧肩部对齐模板门控（\texttt{proposed\_bilateral\_gate}）最终批准修复 $5{,}074$ 个点（占筛查候选点的 $9.90\%$）：在平衡局部块合成对照实验（$\Delta z=0.12/0.40$，$n_\pm=1{,}507/1{,}500$）中，该正式修复门控实现了 $0.998/1.000$ 的极高精确率（未扰动阴性对照仅 $1/1{,}507$ 与 $0/1{,}500$ 次误修）及刻意保持保守的召回率（$0.386/0.193$），直接解释了为何火焰肩部剧烈波动处 $90.10\%$ 的候选点被保守保留而不被误改；同时将十炉多像素末期扰动注入实验的修复 MAE 从 $1{,}713.1$ 降至 $694.5$（独立历史峰分类样本 $n_\pm=1{,}575/1{,}561$ 上的时间非重现筛查 \texttt{archived\_joint} 在施加偏移门控前的精确率为 $1.000$、召回率为 $0.822/0.979$）。全部 $14{,}805$ 个探测器量程上限读数（$65{,}535$）均作为右删失（right-censored）观测处理；在满足硬截顶约束的条件重构节点矩阵 $Z_{ij}=\max(\widehat{I}^{\mathrm{tmpl}}_{ij},65{,}535)$ 上构造 $C^0$ 分片双线性张量积曲面 $F_h(t,\lambda)$，既完整保留窄原子发射谱线，又避免吉布斯过冲或不可验证的峰顶外推。
+
+\textbf{问题二（过程曲线重构、氧剂量耦合关系与表观响应时滞）。}采用 Huber 迭代重加权非负积分三次 B 样条，通过解析原函数直接拟合累计耗氧读数以反演瞬时供氧流量 $\hat{q}_h(t)\ge 0$。其解析积分与拟合累计端点的偏差 $\le 1.82\times 10^{-12}\,\mathrm{m^3}$（观测网格梯形积分差在 H1 下 $\le 0.0773\,\mathrm{m^3}$、H2 下为 $0.503$--$1.371\,\mathrm{m^3}$，证实源于粗不等距网格求积离散误差），H1 十炉留块交叉验证平均 MAE 为 $2.397\,\mathrm{m^3}$，同时明确区分累计量插值精度与未直接测量的亚秒级瞬时流量脉动。烟气曲线采用 $2\,\mathrm{s}$ 节点局部均值结合保形分段三次 Hermite 插值（PCHIP）及解析分片积分重构，与原始梯形积分相对偏差在 $0.021\%$ 以内。以十炉共同净氧剂量 $x\in[0,3{,}164.6]\,\mathrm{m^3}$ 为横坐标，$\CO$ 边际产率增长逾十倍（$0.828\to 8.812$）并维持在约 $44.2$ 单位的主吹炼平台，而 $\CD$ 在第二氧剂量四分位阶段达峰（$17.68$ 单位，边际产率 $3.507$）后回落，并在全部 $10/10$ 个炉次的末期最后 $60\,\mathrm{s}$ 出现协同反转（$\CO$ 骤降、$\CD$ 回升）。滑动去趋势长窗口互相关（V2）测得供氧—烟气表观响应时滞约为 $30$--$50\,\mathrm{s}$（$\CO$）和 $40$--$60\,\mathrm{s}$（$\CD$）：低/中/高流量三分位中位数在 9 炉主样本下为 $28/47/38\,\mathrm{s}$ 与 $46/59/39\,\mathrm{s}$（H1 十炉为 $34/47/40\,\mathrm{s}$ 与 $46/61/39\,\mathrm{s}$），炉内低减高配对差中位数为 $-5.5\,\mathrm{s}$（$95\%$ 炉次级 Bootstrap 置信区间 $[-32,+9]\,\mathrm{s}$）和 $-15.0\,\mathrm{s}$（$[-42,-2]\,\mathrm{s}$）。平移混叠（shift-aliasing）不可识别定理、遗漏吹炼阶段混杂偏误、$4{,}200$ 组循环移位零检验及 $2{,}400$ 组半合成信噪比恢复实验共同阐明了为何纯粹物理输运延迟不可唯一识别，以及经验表观时滞为何不随氧枪流量单调递减。
+
+\textbf{问题三（跨炉次实时烟气预测）。}严格隔离离线双侧重构与发布时刻 $t_{\mathrm{pub}}=\tau_{\mathrm{det}}-d_g$ 的单侧非预见（因果）在线特征，融合跨炉氧剂量函数先验、等炉权岭回归正规方程、九炉专家均值及可选的定时稀疏分析仪反馈。在十炉嵌套留一炉验证（Nested LOHO，H1 每种气体 $N=12{,}449$ 个 $\tau_{\mathrm{det}}\ge 60\,\mathrm{s}$ 原始目标点，训练折标定提前量 $13$--$14\,\mathrm{s}$；$1{,}742{,}412$ 条记录与 $300$ 次截断前缀复算保持 $0$ 时钟违规）中，无反馈开环全融合取得炉均 $\Rsq=\mathbf{0.8690}$（$\CO$，RMSE $5.92$）和 $\mathbf{0.6783}$（$\CD$，RMSE $2.21$）。尤为关键的是，仅凭首帧火焰光谱自适应两阶函数主成分剂量先验的\textbf{初始光谱先验模型（Initial Spectrum Prior）}在开环下达 $\mathbf{0.6966}$，在 $5\,\mathrm{s}$ 稀疏反馈（仅读取 $10\%$ 的 $2\,\mathrm{Hz}$ 分析仪数据）下达 $\mathbf{0.9313}$（RMSE $0.973$，H2 区间 $[0.9280,0.9364]$），\textbf{在全部五种时钟情景及预测提前量（$5$--$60\,\mathrm{s}$）$\times$ 反馈间隔（$\mathrm{Off}$--$60\,\mathrm{s}$）二维网格的全部 $42/42$ 个单元中均一致优于全融合模型（$\mathbf{0.9115}$，H2 $[0.9107,0.9177]$）}；而全融合在 $5\,\mathrm{s}$ 反馈下以 $\mathbf{0.9750}$（RMSE $2.392$，H2 $[0.9738,0.9768]$）领跑 $\CO$。零窥探嵌套内层交叉验证选择器自动恢复 $\mathbf{0.9750}$（$\CO$）与 $\mathbf{0.9313}$（$\CD$），显著超越持续性基线（$0.8748 / 0.7314$）与未修复原始特征基线，并清晰刻画了吹炼末期 $\CD$ 反转与第五炉时钟不确定性两类主要误差边界。
+
+\vspace{1pt}
+\noindent\textbf{关键词：}转炉炼钢；右删失光谱重构；非负积分 B 样条；表观时滞不可识别性；函数先验跨炉迁移；嵌套留一炉预测
+}
+
+% ==================== 第 2 页：目录 ====================
+\clearpage
+{\fontsize{9.4pt}{12.0pt}\selectfont\setlength{\parskip}{0.2pt}\setlength{\parindent}{0pt}
+\makeatletter
+\renewcommand*\l@section[2]{%
+  \ifnum \c@tocdepth >\z@
+    \addpenalty\@secpenalty
+    \addvspace{2.2pt \@plus\p@}%
+    \setlength\@tempdima{3.6em}%
+    \begingroup
+      \parindent \z@ \rightskip \@pnumwidth
+      \parfillskip -\@pnumwidth
+      \leavevmode \bfseries
+      \advance\leftskip\@tempdima
+      \hskip -\leftskip
+      #1\nobreak\hfil \nobreak\hb@xt@\@pnumwidth{\hss #2}\par
+    \endgroup
+  \fi}
+\makeatother
+\tableofcontents}
+\vfill
+\noindent\rule{\linewidth}{0.35pt}\par\vspace{2pt}
+{\footnotesize\noindent\textit{AI 辅助研究透明性说明。}依据 2026 年 APMCM 人工智能工具使用规范，ChatGPT~\cite{chatgpt2026}、OpenAI Codex~\cite{codex2026} 与 Google Antigravity (Gemini)~\cite{antigravity2026} 在人工主导与核验下分别参与了建模与统计方法讨论、Python 程序实现与验证运行、以及论文修订与排版校核（相关段落已按实际工具添加文献引用标记；完整使用范围与人工审查边界见附录~C 及独立《AI工具使用详情》文档；本文为英文正式提交版的完整中文阅读译本，省去百页级原始代码清单以便审阅）。文中全部公式、曲线与评价指标均由官方数据集确定性运行产生。}
+
+% ==================== 第 3 页起：正文 ====================
+\clearpage
+\section{引言与总体建模框架}
+\subsection{工业背景与问题重述}
+在顶吹碱性氧气转炉（BOF）炼钢过程中，超音速氧气射流（$\OT$）在剧烈湍动的渣—金乳化相中氧化铁水中的碳、硅、锰、磷等元素~\cite{kattenbelt2008,mitas2024}。转炉炉口火焰的光学辐射几乎瞬时反映熔池脱碳反应与高温火焰激发状态；相比之下，位于烟罩及煤气净化烟道下游的抽取式烟气分析仪所测得的 $\CO$ 与 $\CD$ 信号，因烟气混合、炉口二次燃烧、管道驻留与分析仪响应而显著滞后于熔池事件~\cite{dering2020,li2011,sandlobes2011}。近年研究尝试利用校正后的炉口火焰光谱自编码器与循环神经网络~\cite{wu2026}，或融合机理约束的对齐脱碳预测框架~\cite{an2026}实现炉口光谱与烟气序列联合建模。2026 APMCM B 题~\cite{problem2026}围绕十个工业生产炉次（附件 1--10）提出了三项紧密递进的建模任务：
+\begin{itemize}
+  \item \textbf{问题一：}在保护真实物理发射谱峰的前提下识别并修复光谱异常点，重构关于时间与波长的二维连续光谱函数 $F_h(t,\lambda)$，并绘制全部十个炉次的三维连续光谱曲面。
+  \item \textbf{问题二：}审查异常值并重构每炉六条连续过程曲线（氧枪 $\OT$ 瞬时流量、累计耗氧量、$\CD$、$\CO$、$\CD$ 累计积分与 $\CO$ 累计积分）；定量刻画累计耗氧量与烟气水平及其累计积分之间的耦合规律；评估不同供氧流量工况下的烟气表观响应时滞，检验“供氧流量越大、输运延迟越短”的物理预期。
+  \item \textbf{问题三：}利用瞬时炉口光谱与滞后烟气测量之间的时间互补性，在无反馈开环及稀疏分析仪反馈条件下实现跨炉次未来烟气读数预测，将单炉信息整合为统一可泛化的预测模型并在全部十炉上严格验证。
+\end{itemize}
+
+\subsection{总体建模架构与离线—在线信息防火墙}
+本文最核心的方法论设计是在\textbf{离线回顾性重构与机理审计}（问题一与问题二，允许合法利用双侧相邻时间帧信息）和\textbf{时间非预见（non-anticipative）在线预测}（问题三，在发布时刻 $t_{\mathrm{pub}}=\tau_{\mathrm{det}}-d_g$ 发出的预测仅允许访问 $t_{\mathrm{pub}}$ 及之前已记录的观测数据）之间建立严格的数学信息防火墙。全文中，滤波与预测语境下的“因果（causal）”一词严格指代\textbf{单侧时间非预见性}（绝不使用未来帧或测试炉未来标签），而非观测统计意义上的结构因果推断。图~\ref{fig:overall} 展示了贯穿三问的总体建模框架~\cite{chatgpt2026,antigravity2026}。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\linewidth]{Figures/fig01_overall_framework.pdf}
+  \caption{多模态总体建模框架与离线—在线严格信息防火墙：上半支路为双侧离线连续重构与物理/统计可识别性审计（问题一、二），下半支路为严格单侧在线特征提取与嵌套留一炉（LOHO）跨炉泛化预测（问题三）。}
+  \label{fig:overall}
+\end{figure}
+
+\section{数据审计、第五炉时钟假设与基本符号}
+\subsection{多模态数据审计与双光谱仪波长族}
+官方更正版数据包（\texttt{Data.zip}，SHA-256 校验值 \texttt{cb662ce5\dots a727}）包含十个工作簿，共 $13{,}589$ 行观测记录（每行 $2{,}047$ 个波长通道，总计 $27{,}816{,}683$ 个光谱网格点），并同步记录序列号、累计耗氧量读数 $O_h$ 及两路烟气分析仪通道（$\CD$ 与 $\CO$）。程序化完整性核查确认：全库无缺失值（NaN）、无重复序号、无负光强、无负烟气读数、亦无累计耗氧倒退。然而，波长表头将十个炉次严格划分为两套不同的光谱仪标定族：四个 \texttt{6B} 炉次覆盖 $340.535$--$1027.963\,\mathrm{nm}$（通道步长 $\Delta\lambda\approx 0.336\,\mathrm{nm}$），六个 \texttt{6C} 炉次覆盖 $339.390$--$1023.303\,\mathrm{nm}$（$\Delta\lambda\approx 0.334\,\mathrm{nm}$）。若跨炉直接按列号对齐，窄碱金属原子谱线将产生高达 $4.7\,\mathrm{nm}$ 的错位；因此，问题一严格在各炉原生 $(\text{frame},\lambda)$ 网格上重构，问题三则在匹配的物理波长区间上积分提取跨炉特征。
+
+\subsection{第五炉时钟不确定性：假设 H1 与条件缺帧轴 H2}
+其余九个常规炉次各含 $1{,}311$--$1{,}555$ 行记录，与题面所述的 $0.5\,\mathrm{s}$ 采样间隔完全一致（吹炼历时 $655.0$--$777.0\,\mathrm{s}$，平均供氧速率 $4.59$--$5.07\,\mathrm{m^3/s}$）。唯独附件 5（第五炉 \texttt{6C02057}）仅有 $775$ 行，却输送了与其他炉相当的 $3{,}536.60\,\mathrm{m^3}$ 净氧气量。若机械套用 $0.5\,\mathrm{s}$/行（已淘汰的历史口径 \textbf{H0}），隐含的平均供氧速率高达违背工业物理常识的 $9.14\,\mathrm{m^3/s}$——几乎是其余九炉的两倍，而其烟气演化幅值却与常规炉一致（图~\ref{fig:clock}A）。此外，\texttt{6C02057} 中有 $31.3\%$（$242/774$）的相邻步长出现 $\Delta O=0$，同时伴随最高达 $54.91\,\mathrm{m^3}$ 的正向跳变（图~\ref{fig:clock}B）。对九个常规炉做降采样对照表明：均匀 $1\,\mathrm{s}$ 抽稀仅产生 $6.6\%$--$8.6\%$ 的零步长（$5\%$--$95\%$ 分位区间），而在底层 $0.5\,\mathrm{s}$ 网格上发生不规则丢帧则重现出 $24.9\%$--$32.3\%$ 的零步长率。由于联合时间戳恢复模型未能通过预设精度门槛（位置 MAE $9.384\,\mathrm{s}>5\,\mathrm{s}$；区间覆盖率 $69.8\%<85\%$），真实缺帧位置无法由现有附件唯一识别。为此，本文完整保留全部 $775$ 条真实观测（绝不插造虚假观测行），并将两类显式时钟假设贯穿问题二与问题三~\cite{chatgpt2026,codex2026}：
+\begin{itemize}
+  \item \textbf{H1（均匀 $1.0\,\mathrm{s}$ 近似时基）：}\texttt{6C02057} 取 $\tau_i = 1.0(i-1)\,\mathrm{s}$（总时长 $774.0\,\mathrm{s}$，平均流量 $4.57\,\mathrm{m^3/s}$），其余九炉取 $0.5(i-1)\,\mathrm{s}$。
+  \item \textbf{H2（潜在 $0.5\,\mathrm{s}$ 网格不规则缺帧机制情景）：}观测行落在严格递增的半秒时刻 $\tau_i = 0.5\,k_i$（$0=k_1<k_2<\dots<k_{775}=2D$）上，由比较分数前采用固定整数随机种子（\texttt{20261128}--\texttt{20261131}）生成的四条条件时间轴代表：覆盖三种条件总时长估计 $D\in\{711,740,763\}\,\mathrm{s}$ 的均匀随机缺帧掩码（\texttt{R711}、\texttt{R740}、\texttt{R763}）以及 $D=740\,\mathrm{s}$ 的几何短簇连续缺帧掩码（\texttt{C740}，图~\ref{fig:clock}C--D）。四轴波动范围用于度量条件时钟敏感性，而非统计置信区间。
+\end{itemize}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\linewidth]{Figures/fig02_fifth_heat_clock_audit.pdf}
+  \caption{第五炉 \texttt{6C02057} 数据与时钟审计。（A）淘汰的 $0.5\,\mathrm{s}$/行（H0）与均匀 $1.0\,\mathrm{s}$/行（H1）及九个常规炉运行区间的隐含平均供氧速率对比。（B）相邻步长增量 $\Delta O$ 显示 $31.3\%$ 零步长率，与 $0.5\,\mathrm{s}$ 网格不规则缺帧（H2）一致。（C）H1 与四条预设 H2 条件轴下的累计耗氧拟合曲线。（D）原生行号下的烟气演化曲线，突出第 753 行骤降与末期 $\CD$ 抬升。}
+  \label{fig:clock}
+\end{figure}
+
+\subsection{核心建模假设与符号体系}
+\begin{enumerate}[label=\textbf{A\arabic*.}]
+  \item \textbf{光谱仪有序性与量程上限右删失：}各工作簿内行序保持真实采集先后顺序，原生波长坐标稳定，光强为未绝对辐射定标的探测器计数，且 $I_{\max}=65{,}535$（$2^{16}-1$）代表探测器硬截顶右删失（真实光强仅满足观测不等式 $I^{\mathrm{true}}_{h,i,j}\ge 65{,}535$）。
+  \item \textbf{累计流量计单调物理性：}真实累计供氧量单调不减（$\dot{O}^{\mathrm{true}}_h(t)=q^{\mathrm{true}}_h(t)\ge 0$）；观测到的平台停滞与阶跃跳变源于流量计字长量化与遥测缓冲刷新。
+  \item \textbf{烟气绝对物理单位待定边界：}由于工作簿表头标注为浓度而题面正文写为 $\mathrm{m^3/s}$，且缺少独立的烟道总烟气流量测量，分析仪序列统一按原始记录通道单位建模（详见第 4.2 节）。
+  \item \textbf{以整炉为基本统计验证单元：}同一吹炼炉次内的时间步具有强序列自相关性，跨炉迁移与泛化评估严格以整炉（$H=10$）作为独立留出验证单元。
+  \item \textbf{在线信息非预见边界：}在 $t_{\mathrm{pub}}$ 时刻发布的预测仅允许使用历史训练炉次，以及测试炉在 $\le t_{\mathrm{pub}}$ 已记录的光谱、累计耗氧和（开启反馈时）已到达的定时分析仪采样值。
+\end{enumerate}
+
+\begin{table}[!htbp]
+\centering
+\caption{主要数学符号与测量单位约定。}
+\label{tab:notation}
+\footnotesize
+\renewcommand{\arraystretch}{1.10}
+\begin{tabularx}{\linewidth}{@{}llX@{}}
+\toprule
+\textbf{符号} & \textbf{单位} & \textbf{物理或数学定义} \\
+\midrule
+$h \in \{1,\dots,10\},\; g \in \{\CD,\CO\}$ & -- & 转炉炉次索引与下游烟气分析仪通道索引 \\
+$I_{h,i,j},\; z_{h,i,j}=\log(1+I_{h,i,j})$ & counts, -- & 第 $i$ 帧、第 $j$ 个原生波长通道的原始光强与方差稳定对数变换 \\
+$F_h(t,\lambda),\; Z_{h,i,j}$ & counts & $C^0$ 连续重构二维光谱曲面与节点光强矩阵 \\
+$O_h(t_i),\; \widehat{O}_h(t),\; \hat{q}_h(t)$ & $\mathrm{m^3},\,\mathrm{m^3},\,\mathrm{m^3/s}$ & 原始累计耗氧表读数、解析 B 样条累计积分曲线与重构瞬时供氧流量 \\
+$Q_h(t)=\widehat{O}_h(t)-\widehat{O}_h(t_0),\; Q^\star$ & $\mathrm{m^3}$ & 相对首行的净累计氧剂量与十炉共享氧剂量支撑上限（$3{,}164.6\,\mathrm{m^3}$） \\
+$G_{h,g}(t),\; E_{h,g}(t)=\int_{t_0}^t \widehat{G}_{h,g}(s)\,ds$ & ch., $\text{ch.}\times\mathrm{s}$ & 烟气通道观测值与分段三次多项式解析时间累计积分 \\
+$\hat{\tau}_{W,g},\; d_g,\; \Delta$ & $\mathrm{s}$ & 离线 V2 表观响应时滞、在线预测提前量（horizon）与定时反馈采样间隔 \\
+$t_{\mathrm{pub}}=\tau_{\mathrm{det}}-d_g,\; s_h(\tau_{\mathrm{det}})\le t_{\mathrm{pub}}$ & $\mathrm{s}$ & 预测发布时刻、目标检测时刻 $\tau_{\mathrm{det}}$ 及最近一次可用反馈采样时刻 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{问题一：转炉炉口火焰光谱异常修复与连续曲面重构}
+\subsection{问题分析与数学模型建立}
+\textbf{瞬态伪影与真实窄原子发射谱线的物理区分。}转炉炉口火焰光谱由宽带热辐射连续背景与强烈、极窄的原子发射谱线（尤其是 $589\,\mathrm{nm}$ 附近的 $\mathrm{Na}$ 双线和 $766.5/769.9\,\mathrm{nm}$ 附近的 $\mathrm{K}$ 双线）叠加而成。朴素二维中值滤波或 Hampel 滤波会严重削平真实窄发射谱线，而全局低秩投影则会模糊快速火焰跃迁。物理上，真实原子发射峰即使随连续背景亮度起伏，仍会在相邻时间帧上持续重现；而宇宙射线或读出毛刺伪影相对于局部光谱肩部在时间上是孤立突变的。
+
+\textbf{步骤一：双侧多尺度时空残差筛查。}在方差稳定尺度 $z_{i,j}=\log(1+I_{i,j})$ 上（省略炉次下标 $h$），对每个时空尺度 $(w_t,w_\lambda)\in\{1,3,5\}\times\{1,3,5\}$，先扣除局部光谱肩部基线，再将 $(i,j)$ 邻域块与紧邻的前后时间块比较。记 $r_-$ 与 $r_+$ 为前后有符号肩部对齐对数残差，构造复合异常打分分子：
+\begin{equation}
+  S_{i,j}(w_t,w_\lambda) = 0.65\,\left|\frac{r_- + r_+}{2}\right| + 0.35\,\mathbb{I}\{r_- r_+ > 0\}\min(|r_-|,|r_+|),
+  \label{eq:q1_screen}
+\end{equation}
+并除以局部尺度 $\max(\hat{\sigma}^{\mathrm{chan}}_j,\hat{\sigma}^{\mathrm{sh}}_{i,j})$ 进行归一化，其中 $\hat{\sigma}^{\mathrm{chan}}_j$ 由每炉前 $55\%$ 帧的稳健中位绝对偏差（MAD）标定。跨尺度最大归一化得分超过标定区 $99.9\%$ 分位数的像素（排除首尾 $15$ 帧时间边界和两侧 $40$ 个通道波长边界）进入筛查候选集 $\mathcal{C}_h$。
+
+\textbf{步骤二：保守的双侧肩部对齐修复门控。}对每段连续候选区间（宽度 $\le 25$ 个通道），分别向前、向后搜索最多 $12$ 帧，寻找未标记的干净邻帧模板 $p_-,p_+$，并用至少 $8$ 个干净肩部通道的对数中位偏移加以对齐。记 $D=\min(|z_{i,j}-p_-|,|z_{i,j}-p_+|)$，当且仅当同时满足以下三条不等式时，批准将其修复为 $\widehat{I}^{\mathrm{rep}}_{i,j}=\exp[(p_-+p_+)/2]-1$：
+\begin{equation}
+  (z_{i,j}-p_-)(z_{i,j}-p_+) > 0, \qquad D > 0.12, \qquad D > 2\,|p_- - p_+|.
+  \label{eq:q1_gate}
+\end{equation}
+第三个不等式尤为关键：当火焰发生剧烈物理过渡（$|p_--p_+|$ 较大）或处于持续重现的窄发射谱峰（$r_-r_+\le 0$）时，$D\le 2|p_--p_+|$ 自动阻断错误覆写。
+
+\textbf{步骤三：右删失探测器饱和上限（$65{,}535$）与条件重构。}在饱和像素（$I_{i,j}=65{,}535$）处，硬件截顶仅给出观测不等式 $I^{\mathrm{true}}_{i,j}\ge 65{,}535$。若存在干净未饱和的时空/肩部邻域，局部模板外推可给出无约束估值 $\widehat{I}^{\mathrm{tmpl}}_{i,j}$；一旦 $\widehat{I}^{\mathrm{tmpl}}_{i,j}<65{,}535$，无约束模板便与硬截顶观测下界相矛盾。因此我们分层归档四种节点情景——原始值 $I$、仅修复非饱和异常、无约束模板 $\widehat{I}^{\mathrm{tmpl}}$ 以及\textbf{满足硬截顶观测约束的条件重构}：
+\begin{equation}
+  Z_{i,j} = \begin{cases}
+    \max\bigl(\widehat{I}^{\mathrm{tmpl}}_{i,j},\, 65{,}535\bigr), & \text{若 } I_{i,j}=65{,}535 \text{ 且邻域模板 } \widehat{I}^{\mathrm{tmpl}}_{i,j} \text{ 有支撑},\\
+    65{,}535, & \text{若 } I_{i,j}=65{,}535 \text{ 且持续饱和无干净邻域},\\
+    \widehat{I}^{\mathrm{rep}}_{i,j}, & \text{若 } (i,j)\in\mathcal{A}_h \text{（获批修复的非饱和异常点）},\\
+    I_{i,j}, & \text{其他情况。}
+  \end{cases}
+  \label{eq:q1_ceiling}
+\end{equation}
+本文严格强调：$65{,}535$ 是硬件截顶带来的观测下界，而 $Z_{i,j}=\max(\widehat{I}^{\mathrm{tmpl}}_{i,j},65{,}535)$ 是与截顶约束相容的条件模型重构值——\emph{绝非}真实物理峰顶强度的确定性下界。
+
+\textbf{步骤四：$C^0$ 分片双线性张量积连续曲面。}在每个原生网格单元 $[t_i,t_{i+1}]\times[\lambda_j,\lambda_{j+1}]$ 上定义局部归一化坐标 $u=(t-t_i)/(t_{i+1}-t_i)\in[0,1]$ 与 $v=(\lambda-\lambda_j)/(\lambda_{j+1}-\lambda_j)\in[0,1]$，构造连续光谱曲面：
+\begin{equation}
+  F_h(t,\lambda) = (1-u)(1-v)Z_{i,j} + u(1-v)Z_{i+1,j} + (1-u)v Z_{i,j+1} + uv Z_{i+1,j+1}.
+  \label{eq:q1_bilinear}
+\end{equation}
+凸组合性质保证了 $\min_{a,b\in\{0,1\}}Z_{i+a,j+b}\le F_h(t,\lambda)\le \max_{a,b\in\{0,1\}}Z_{i+a,j+b}$，从数学上杜绝了高阶样条在尖锐碱金属谱线附近产生的吉布斯振荡或负向过冲。由于 $F_h(t_i,\lambda_j)=Z_{i,j}$ 在网格节点处精确插值，节点拟合 $\Rsq=1$ 属于恒等重言式；有效验证必须依靠受控遮挡插值与人工合成异常注入实验~\cite{chatgpt2026,codex2026}。
+
+\subsection{实验验证与科学可视化分析}
+在全部 $27{,}816{,}683$ 个原生像素中（表~\ref{tab:q1_audit} 与附录图~\ref{fig:app_q1}），多尺度筛查标记候选点 $51{,}236$ 个（$0.184\%$），其中 $5{,}074$ 个（占候选点的 $9.90\%$，占总像素的 $0.0182\%$）通过式~\eqref{eq:q1_gate} 的双侧门控。饱和读数高度集中于 \texttt{6C} 族（$14{,}805$ 个上限点中占 $14{,}782$ 个）：其中 $14{,}373$ 个点具备干净邻域模板支撑（$11{,}352$ 个模板估值 $\ge 65{,}535$；$3{,}021$ 个估值 $<65{,}535$ 并按式~\eqref{eq:q1_ceiling} 截回 $65{,}535$），其余 $432$ 个持续饱和核心点保持未外推状态。
+
+\begin{table}[!htbp]
+\centering
+\caption{问题一原生网格重构总账（在 H1/H2 时钟下严格不变）与受控人工合成基准验证对比。}
+\label{tab:q1_audit}
+\scriptsize
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrlrrrr@{}}
+\toprule
+\multicolumn{8}{c}{\textbf{A. 原生网格逐炉统计总账（每帧 $2{,}047$ 个通道）}} & & \multicolumn{4}{c}{\textbf{B. 受控合成基准验证汇总}} \\
+\cmidrule(r){1-8}\cmidrule(l){10-13}
+炉次 & 帧数 & 筛查候选 & 批准修复 & 饱和点 & 模板$<$65k & 模板$\ge$65k & 未解核心 & & 基准实验 / 方法 & 精确率 & 召回率 & F1 / 修复 MAE \\
+\midrule
+6B03205 & 1,479 & 5,312 & 562 & 0 & 0 & 0 & 0 & & \multicolumn{4}{l}{\emph{正式局部块对照（$\Delta z=0.12/0.40$, $n_\pm=1{,}507/1{,}500$）：}} \\
+6B03206 & 1,311 & 5,565 & 518 & 13 & 0 & 13 & 0 & & \quad \texttt{proposed\_bilateral\_gate} & \textbf{0.998/1.000} & 0.386/0.193 & F1 0.556/0.324 (FP 1/0) \\
+6B03270 & 1,413 & 4,874 & 384 & 0 & 0 & 0 & 0 & & \quad \texttt{multiscale\_screen\_only} & 0.998/0.993 & 0.817/\textbf{1.000} & F1 0.898/0.997 (FP 3/10) \\
+6B03271 & 1,420 & 5,783 & 220 & 10 & 0 & 10 & 0 & & \quad 可分离 $3\times 5$ 中值滤波 & 1.000/1.000 & 0.073/0.272 & F1 0.136/0.428（削平窄线） \\
+6C02057 & 775 & 2,235 & 232 & 4,168 & 425 & 3,555 & 188 & & \multicolumn{4}{l}{\emph{历史峰分类研究筛查（$\Delta z=0.12/0.40$, $n_\pm=1{,}575/1{,}561$）：}} \\
+6C02058 & 1,343 & 5,515 & 548 & 5,805 & 1,749 & 4,015 & 41 & & \quad \texttt{archived\_joint}（时间筛查） & \textbf{1.000/1.000} & 0.822/0.979 & F1 0.902/0.989 (FP 0/0) \\
+6C02059 & 1,555 & 6,334 & 602 & 100 & 0 & 100 & 0 & & \quad \texttt{archived\_shape}（空间形状） & 0.996/0.998 & 0.989/0.998 & F1 0.992/0.998 (FP 7/3) \\
+6C02060 & 1,373 & 4,117 & 709 & 326 & 8 & 313 & 5 & & \multicolumn{4}{l}{\emph{十炉多像素扰动注入与 7 通道遮峰插值实验：}} \\
+6C02107 & 1,459 & 5,948 & 842 & 2,110 & 328 & 1,585 & 197 & & \quad 多尺度筛查 + 双侧门控 & -- & 0.882 & MAE：$1{,}713.1\to\mathbf{694.5}$ \\
+6C02108 & 1,461 & 5,553 & 457 & 2,273 & 511 & 1,761 & 1 & & \quad Hampel / 软先验滤波 & -- & 0.021 / 0.243 & 事件召回：5.4\% / 58.1\% \\
+\textbf{合计} & \textbf{13,589} & \textbf{51,236} & \textbf{5,074} & \textbf{14,805} & \textbf{3,021} & \textbf{11,352} & \textbf{432} & & \quad 同族 PCA-12 遮峰插值 & -- & -- & MAE \textbf{150.4}（混池 175.9） \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+图~\ref{fig:q1_diag} 从六个互补视角展示了重构物理特征与定量基准：
+\begin{enumerate}
+  \item \textbf{时空分布格局（图~\ref{fig:q1_diag}A--B）：}在 \texttt{6C02058} 中，探测器饱和（$65{,}535$）沿中吹剧烈脱碳期持续存在的碱金属发射脊线（$589\,\mathrm{nm}$、$766$--$770\,\mathrm{nm}$）成簇分布；而获批修复的异常点则表现为孤立瞬态短条纹，其原始减修复差值 $\Delta I(t,\lambda)$ 在受影响帧之外严格为零。
+  \item \textbf{孤立尖峰去除与窄发射谱线保护（图~\ref{fig:q1_diag}C--D）：}在 \texttt{6B03205}（$512.66\,\mathrm{nm}$）处，缺乏 $t\pm 0.5\,\mathrm{s}$ 邻帧支撑的单帧毛刺被干净替换；而在 \texttt{6C02058} 的真实持续重现窄原子谱线处，朴素 $3\times 5$ 中值滤波严重削顶，本文双侧门控则原样保留谱峰（十炉持续重现窄峰完整保留率达 $95.3\%$--$99.0\%$）。
+  \item \textbf{饱和平台局部放大与严格区分的两套合成基准（图~\ref{fig:q1_diag}E--F）：}在饱和平台附近，$\max(\widehat{I}^{\mathrm{tmpl}}, 65{,}535)$ 兼顾肩部连续性与截顶观测下界（人工 $50\%/75\%$ 截顶对照的中位相对峰高误差为 $19.6\%$，证实未截顶真实峰顶不可直接恢复）。尤为重要的是，表~\ref{tab:q1_audit}B 与图~\ref{fig:q1_diag}F 严格分开报告两套不同的合成基准而绝不混为一谈：（1）在正式流水线局部块对照（$\Delta z=0.12$ 时 $n_\pm=1{,}507$；$\Delta z=0.40$ 时 $n_\pm=1{,}500$）中，仅靠 \texttt{multiscale\_screen\_only} 可检出 $0.817/1.000$ 的注入尖峰，而正式门控 \texttt{proposed\_bilateral\_gate} 因强制执行式~\eqref{eq:q1_gate} 的 $D>2|p_--p_+|$，以保守的单点召回率（$0.386/0.193$）换取了 $\mathbf{0.998/1.000}$ 的极高精确率（误检仅 $1$ 次与 $0$ 次）——这直接解释了生产数据中当肩部剧烈起伏时为何仅有 $5{,}074/51{,}236$（$9.90\%$）的候选点被批准修改；（2）在另一组独立的历史峰分类样本（$n_\pm=1{,}575/1{,}561$）上，\texttt{archived\_joint} 度量的是施加双侧偏移门控前单凭时间非重现性的理论判别上限（精确率 $1.000$，召回率 $0.822/0.979$）。图~\ref{fig:surf1} 与图~\ref{fig:surf2} 绘制了全部十炉连续三维光谱曲面，其中第五炉 \texttt{6C02057} 严格绘制于其真实 $[1,775]$ 原生帧域上~\cite{chatgpt2026,codex2026,antigravity2026}。
+\end{enumerate}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.97\linewidth,height=0.44\textheight,keepaspectratio]{Figures/fig03_q1_spectral_diagnostics.pdf}
+  \caption{问题一科学诊断与定量验证图。（A）\texttt{6C02058} 时间—波长二维光强热力图及饱和上限（$65{,}535$）与获批修复点分布。（B）强瞬态扰动附近的原始减修复局部差值热力图 $\Delta I(t,\lambda)$。（C）\texttt{6B03205} 单帧孤立尖峰修复局部对照。（D）\texttt{6C02058} 真实持续重现窄发射峰的完整保留与 $3\times 5$ 中值滤波削峰对比。（E）探测器饱和平台局部放大：原始硬截顶、无约束邻域模板与条件重构 $\max(\text{template},65{,}535)$。（F）分开列示的正式修复门控（$n_\pm=1{,}507/1{,}500$）与历史时间筛查（$n_\pm=1{,}575/1{,}561$）合成尖峰对照基准。}
+  \label{fig:q1_diag}
+\end{figure}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.94\linewidth,height=0.40\textheight,keepaspectratio]{Figures/fig04_q1_surfaces_plate1.pdf}
+  \caption{附件 1--5 原生网格连续三维光谱曲面 $F_h(t,\lambda)$（\texttt{6C02057} 严格按真实 $[1,775]$ 观测帧索引绘制；其余炉次按 $0.5\,\mathrm{s}$/帧绘制）。红色标记为探测器量程上限读数（$65{,}535$）。}
+  \label{fig:surf1}
+\end{figure}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.94\linewidth,height=0.40\textheight,keepaspectratio]{Figures/fig05_q1_surfaces_plate2.pdf}
+  \caption{附件 6--10 原生网格连续三维光谱曲面 $F_h(t,\lambda)$（$0.5\,\mathrm{s}$/帧原生采集网格；展示满足硬截顶约束的条件重构曲面 $Z_{i,j}=\max(\widehat{I}^{\mathrm{tmpl}}_{i,j},65{,}535)$）。}
+  \label{fig:surf2}
+\end{figure}
+
+\section{问题二(a)：六条连续工艺过程曲线重构}
+\subsection{氧枪供氧曲线的非负积分三次 B 样条重构}
+由于工业累计氧气流量计在 $31.4\%$--$52.7\%$ 的时间步上保持读数停滞，随后发生量化阶跃跳变（原始有限差分 $\Delta O/\Delta t$ 高达 $60.44\,\mathrm{m^3/s}$），直接差分或对累计量做 PCHIP 插值后求导（产生 $58.3\%$--$97.2\%$ 的零流量步）均会引入严重的量化伪影（图~\ref{fig:q2_1}A--B）；反之，无约束 Savitzky--Golay 平滑求导则会产生负流量下冲与局部累计非单调违背。为此，本文直接在夹持三次 B 样条基函数 $B_j(t)\ge 0$ 与非负系数 $c_j\ge 0$ 下参数化瞬时供氧流量：
+\begin{equation}
+  \hat{q}_h(t) = \sum_{j=1}^{M_h} c_j B_j(t) \ge 0, \qquad
+  \widehat{O}_h(t) = O_h(t_0) + \int_{t_0}^{t} \hat{q}_h(s)\,ds = O_h(t_0) + \sum_{j=1}^{M_h} c_j \int_{t_0}^{t} B_j(s)\,ds.
+  \label{eq:q2_bspline}
+\end{equation}
+令 $A_{i,j}=\int_{t_0}^{t_i} B_j(s)\,ds$ 为精确解析原函数矩阵，$y_i=O_h(t_i)-O_h(t_0)$ 为净累计读数，$D_2$ 为二阶差分粗糙度矩阵，$w_i=\min(1,\,1.345\hat{s}/|r_i-\tilde{r}|)$（$\hat{s}=\max(1.4826\,\mathrm{MAD},0.1)$）为两步 Huber 迭代重加权最小二乘（IRLS）权重，求解凸非负最小二乘规划：
+\begin{equation}
+  \hat{\bm{c}} = \arg\min_{\bm{c}\ge \bm{0}} \sum_{i=1}^{N_h} w_i \bigl(y_i - (\bm{A}\bm{c})_i\bigr)^2 + \eta_h \|\bm{D}_2\bm{c}\|_2^2.
+  \label{eq:q2_nnls}
+\end{equation}
+每炉的节点间距（$5,10,20\,\mathrm{s}$）与平滑惩罚系数 $\eta_h\in[0.1,100]$ 通过四折连续分块留出验证（每折遮挡连续 $16$ 行）自动选定。由构造可知，式~\eqref{eq:q2_bspline} 同时满足三条严格的数学性质：（1）全域非负性 $\hat{q}_h(t)\ge 0$；（2）累计曲线 $\widehat{O}_h(t)$ 严格单调递增；（3）$\hat{q}_h$ 与 $\widehat{O}_h$ 之间的\textbf{精确解析数值积分闭合一致性}（在 H1 与全部 H2 下 $\max_h|\widehat{O}_h(t_{\mathrm{end}})-O_h(t_0)-\int_{t_0}^{t_{\mathrm{end}}}\hat{q}_h(s)\,ds|\le 1.82\times 10^{-12}\,\mathrm{m^3}$）。相比之下，若在离散观测时刻网格上用梯形法则求积并与 $\widehat{O}_h(t_{\mathrm{end}})-O_h(t_0)$ 比较，H1 下离散差 $\le 0.0773\,\mathrm{m^3}$，H2 不规则缺帧网格下为 $0.503$--$1.371\,\mathrm{m^3}$（加密到 $0.01\,\mathrm{s}$ 网格后即降至 $<9.5\times 10^{-6}\,\mathrm{m^3}$）。本文强调两点科学区分：与流量计读数的数值积分闭合不等同于转炉冶金质量守恒；较低的留块验证累计误差（H1 十炉平均 MAE $2.397\,\mathrm{m^3}$，优于 Savitzky--Golay 的 $2.780\,\mathrm{m^3}$ 与 PCHIP 的 $5.278\,\mathrm{m^3}$）验证的是累计体积插值能力，而非对未直接测量的亚秒级阀门瞬态脉动的逐点真值恢复。
+
+\subsection{烟气通道重构、异常事件审查与测量单位语义}
+对每路烟气通道，在 $2\,\mathrm{s}$ 均匀节点网格（精确保留首尾端点）两侧 $\pm 1\,\mathrm{s}$ 窗口内计算非负局部均值，拟合保形分段三次 Hermite 插值多项式（PCHIP~\cite{fritsch1980}）$\widehat{G}_{h,g}(t)$，并对每个三次多项式分片做精确解析积分得到累计曲线 $E_{h,g}(t)=\int_{t_0}^t \widehat{G}_{h,g}(s)\,ds$。在 H1 口径下，$2\,\mathrm{s}$ 网格分块留出验证 MAE 仅为 $0.032$（$\CD$）与 $0.070$（$\CO$）通道单位（跨历史网格变体为 $0.047/0.132$），解析终值积分 $E_{h,g}(t_{\mathrm{end}})$ 与原始梯形求和的相对差异不超过 $0.021\%$（表~\ref{tab:q2_1}）。离线异常筛查共标记 $51$ 处局部烟气剧变事件（$3$ 个孤立尖峰、$10$ 处短簇波动、$38$ 处快速阶跃）；剔除 $3$ 个孤立点后留块验证误差在小数点后六位保持不变，而末期骤降（如 \texttt{6C02059} 第 1436 行、\texttt{6C02057} 第 753 行）属于真实的停吹物理过渡，予以完整保留。
+
+\textbf{烟气单位的化学计量闭合审计。}工作簿原始列标题将烟气标注为浓度，而题面叙述写为 $\mathrm{m^3/s}$。若按同一基准体积流量（$\mathrm{m^3/s}$）执行氧平衡检验，烟气排出的折算氧气量 $\int(G_{\CD}+\tfrac{1}{2}G_{\CO})\,dt$ 高达氧枪吹入总 $\OT$ 量的 $5.46$--$6.53$ 倍（H1 中位数 $5.83$ 倍；原始网格 $2.93$--$6.53$ 倍），且尚未扣除 $\mathrm{Si/Mn/Fe/P}$ 氧化耗氧。鉴于炉口吸入空气及烟罩稀释总流量 $q_{\mathrm{tot}}(t)$ 未被测量，本文将 $\widehat{G}_{h,g}$ 严谨表述为记录通道单位（channel units），将 $E_{h,g}$ 表述为“通道单位$\times\mathrm{s}$”（仅在题面名义流量约定下数值等价于 $\mathrm{m^3}$）~\cite{chatgpt2026,codex2026}。
+
+\begin{table}[!htbp]
+\centering
+\caption{问题二(a) H1（全部十炉）与四条 H2 条件时基（\texttt{6C02057}）下的过程曲线重构汇总。}
+\label{tab:q2_1}
+\scriptsize
+\renewcommand{\arraystretch}{1.06}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrrrrlrrrrr@{}}
+\toprule
+炉次 & 时基 & 时长\,(s) & 留块MAE & 中位$\hat{q}$ & 网格求积差 & $E_{\CD}$ & $E_{\CO}$ & 炉次 / 情景 & 时基 & 时长\,(s) & 留块MAE & 中位$\hat{q}$ & $E_{\CD}$ / $E_{\CO}$ \\
+\midrule
+6B03205 & H1 & 739.0 & 1.867 & 4.808 & 0.0000 & 9,351 & 24,869 & 6C02060 & H1 & 686.0 & 2.200 & 4.911 & 9,035 / 21,374 \\
+6B03206 & H1 & 655.0 & 2.878 & 4.989 & 0.0113 & 9,634 & 16,980 & 6C02107 & H1 & 729.0 & 1.979 & 4.859 & 10,989 / 21,411 \\
+6B03270 & H1 & 706.0 & 2.312 & 4.789 & 0.0044 & 10,033 & 23,387 & 6C02108 & H1 & 730.0 & 1.768 & 4.845 & 10,354 / 19,304 \\
+6B03271 & H1 & 709.5 & 2.358 & 4.836 & 0.0042 & 10,539 & 18,607 & 6C02057 & H1 & 774.0 & 4.002 & 4.581 & 9,688 / 22,063 \\
+6C02058 & H1 & 671.0 & 2.621 & 5.034 & 0.0121 & 8,385 & 20,442 & 6C02057 & H2 R711 & 711.0 & 6.369 & 5.022 & 8,927 / 20,305 \\
+6C02059 & H1 & 777.0 & 1.988 & 4.881 & 0.0007 & 9,860 & 20,244 & 6C02057 & H2 R740 & 740.0 & 3.487 & 4.905 & 9,392 / 20,982 \\
+\multicolumn{8}{@{}l}{\emph{十炉 H1 平均留块 MAE：}\textbf{2.397\,$\mathrm{m^3}$}（解析积分闭合差 $\le 1.82\times 10^{-12}\,\mathrm{m^3}$）} & 6C02057 & H2 R763 / C740 & 763 / 740 & 5.656 / 7.376 & 4.758 / 5.178 & 9,433 / 9,141 ($\CD$) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.97\linewidth,height=0.49\textheight,keepaspectratio]{Figures/fig06_q2_1_flow_and_six_curves.pdf}
+  \caption{问题二(a) 局部供氧流量重构方法对比与十炉六通道连续过程曲线。（A,B）\texttt{6B03206} 与 \texttt{6C02057} 流量计停滞—跳变局部窗口对比：原始差分 $\Delta O/\Delta t$、PCHIP 求导、Savitzky--Golay 平滑求导与非负积分三次 B 样条（含 $\pm 1\,\mathrm{SE}$ 不确定性带）。（C--H）H1 口径下十炉全部六条连续重构曲线及 \texttt{6C02057} 的 H2 条件包络带。}
+  \label{fig:q2_1}
+\end{figure}
+
+\section{问题二(b)：累计氧剂量与烟气信号及积分的耦合关系}
+\subsection{连续净氧剂量坐标与四等分阶段评价指标}
+直接在时间轴上比较两条严格递增的累计曲线（$Q_h(t)$ 与 $E_{h,g}(t)$）必然得到恒等于 $1$ 的秩相关系数（Spearman $\rho=1$）；尽管其皮尔逊线性相关系数 $r$ 取决于相对曲率而未必恒为 $1$，共同单调累积仍会大幅虚增水平相关性并掩盖局部反应化学计量变化。利用吹炼期 $\widehat{O}_h(t)$ 的严格单调递增性，本文将 $x=Q_h(t)=\widehat{O}_h(t)-\widehat{O}_h(t_0)$ 反演映射至十炉共同净氧剂量支撑区间 $[0,Q^\star]$（H1 下 $Q^\star=\min_h Q_h(t_{\mathrm{end}})=3{,}164.6\,\mathrm{m^3}$），并将 $[0,Q^\star]$ 四等分为 $x_s = s\,Q^\star/4$（$s=0,\dots,4$），记各炉穿越时刻为 $t_{h,s}=Q_h^{-1}(x_s)$。在每个等氧剂量阶段 $s\in\{1,2,3,4\}$ 上，定义时间加权阶段平均烟气强度 $\bar{G}_{h,g,s}$ 与单位耗氧边际烟气积分产率 $\rho_{h,g,s}$：
+\begin{equation}
+  \bar{G}_{h,g,s} = \frac{E_{h,g}(t_{h,s}) - E_{h,g}(t_{h,s-1})}{t_{h,s} - t_{h,s-1}}, \qquad
+  \rho_{h,g,s} = \frac{E_{h,g}(t_{h,s}) - E_{h,g}(t_{h,s-1})}{Q^\star / 4}.
+  \label{eq:q2_dose}
+\end{equation}
+
+\subsection{连续氧剂量轨迹与分阶段冶金规律}
+图~\ref{fig:q2_2}A--D 绘制了十个炉次在连续氧剂量横轴下的完整轨迹 $G_{h,g}(x)$ 与 $E_{h,g}(x)$，并与四阶段统计指标（图~\ref{fig:q2_2}E--F 及表~\ref{tab:q2_2}）相互印证：
+\begin{itemize}
+  \item \textbf{$\CO$ 与 $\CD$ 截然不同的分阶段反应演化格局：}在硅锰氧化与点火初期（阶段 1，$0$--$791\,\mathrm{m^3}$），$\CO$ 处于低位（$3.43$ 单位），而受炉口高二次燃烧比驱动，$\CD$ 已达 $11.36$ 单位；随熔池升温进入主脱碳期（阶段 2--4），$\CO$ 迅速攀升并维持高位平台（$31.32\to 44.02\to 44.21$），其边际产率 $\rho_{\CO}$ 增长逾十倍（$0.828\to 8.812\,\text{ch.}\times\mathrm{s/m^3}$），而 $\CD$ 在阶段 2 达到峰值（$17.68$ 单位，$\rho_{\CD}=3.507$）后因强 $\CO$ 气流冲刷炉口而回落至 $12.50$。
+  \item \textbf{$Q^\star$ 之后的普适吹炼末期反转：}在各炉记录的最后 $60\,\mathrm{s}$ 内（约始于中位 $89.0\%$ 总氧进度处），\textbf{全部 $10/10$ 个炉次}一致出现 $\CO$ 骤降（中位降幅 $-11.72$ 单位）伴随 $\CD$ 回升（中位升幅 $+2.30$ 单位），使表观比值 $\CD/(\CO+\CD)$ 中位抬升 $+9.42$ 个百分点，对应熔池碳贫化后主脱碳减弱而二次燃烧占比相对上升的物理过程~\cite{dering2020}。
+  \item \textbf{跨时基宏观稳健性与短窗口波动的对比：}将 H1 替换为任意一条 H2 条件轴，十炉四阶段均值变化幅度 $<1.5\%$（表~\ref{tab:q2_2}）；而炉内 $30\,\mathrm{s}$ 短窗口 $\Delta\widehat{O}$ 与烟气均值的 Spearman 相关系数在炉次间剧烈波动（$-0.385$ 至 $+0.660$，中位数仅 $0.266$ 与 $0.243$），证实累计氧剂量主导的是宏观反应阶段演进，而非固定瞬时比例~\cite{chatgpt2026,codex2026}。
+\end{itemize}
+
+\begin{table}[!htbp]
+\centering
+\caption{十炉等氧剂量四阶段响应汇总：H1 十炉均值及四条 H2 条件轴下的 $[\min,\max]$ 范围。}
+\label{tab:q2_2}
+\scriptsize
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+评价指标 & 气体通道 & 阶段 1（$0$--$25\%\,Q^\star$） & 阶段 2（$25$--$50\%\,Q^\star$） & 阶段 3（$50$--$75\%\,Q^\star$） & 阶段 4（$75$--$100\%\,Q^\star$） \\
+\midrule
+\multirow{2}{*}{$\bar{G}_{g,s}$（通道单位）} & $\CO$ & $3.43\; [3.39,\,3.48]$ & $31.32\; [31.29,\,31.35]$ & $44.02\; [44.02,\,44.03]$ & $44.21\; [44.20,\,44.24]$ \\
+ & $\CD$ & $11.36\; [11.31,\,11.41]$ & $\mathbf{17.68}\; [17.68,\,17.70]$ & $14.04\; [14.03,\,14.04]$ & $12.50\; [12.49,\,12.51]$ \\
+\midrule
+\multirow{2}{*}{$\rho_{g,s}$（$\text{ch.}\times\mathrm{s/m^3\;\OT}$）} & $\CO$ & $0.828\; [0.816,\,0.835]$ & $6.205\; [6.126,\,6.214]$ & $8.734\; [8.643,\,8.735]$ & $\mathbf{8.812}\; [8.739,\,8.817]$ \\
+ & $\CD$ & $2.755\; [2.731,\,2.757]$ & $\mathbf{3.507}\; [3.474,\,3.515]$ & $2.789\; [2.761,\,2.787]$ & $2.507\; [2.480,\,2.508]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.97\linewidth,height=0.44\textheight,keepaspectratio]{Figures/fig07_q2_2_continuous_dose_and_stages.pdf}
+  \caption{问题二(b) 连续净氧剂量耦合规律。（A--D）H1 口径下十炉 $\CO$、$\CD$、$E_{\CO}$ 与 $E_{\CD}$ 随净氧剂量 $x$ 变化的连续单炉轨迹、十炉均值（黑线）、四分位带（阴影）与共同支撑上限 $Q^\star=3{,}164.6\,\mathrm{m^3}$。（E,F）四等分氧剂量阶段均值 $\bar{G}$ 与边际产率 $\rho$（含 H2 $[\min,\max]$ 误差棒）。}
+  \label{fig:q2_2}
+\end{figure}
+
+\section{问题二(c)：烟气表观响应时滞估计与物理不可识别性证明}
+\subsection{纯粹物理输运时滞的结构不可识别性证明}
+对于有效容积为 $V_{\mathrm{duct}}$、总烟气流量为 $F_{\mathrm{duct}}$ 的活塞流烟道，纯气体输运驻留时间 $\tau_{\mathrm{tr}}\approx V_{\mathrm{duct}}/F_{\mathrm{duct}}$ 随 $F_{\mathrm{duct}}$ 增大而缩短。然而，本数据集既未记录总烟气流量 $F_{\mathrm{duct}}(t)$，亦缺乏上游炉口原位烟气成分锚点 $x_g(t)$，仅提供氧枪供氧流量 $\hat{q}_h(t)$ 与下游分析仪输出 $G_{h,g}(t)$。
+
+\begin{proposition}[纯物理输运时滞的平移混叠不可识别性]
+设下游分析仪观测在 $[t_0+\tau_{\max},T]$ 上满足 $G_g(t) = x_g(t-\tau)$，其中上游真实气体生成函数 $x_g(\cdot)$ 与物理输运时滞 $\tau\in[0,\tau_{\max}]$ 均未知。对任意满足 $\tilde{\tau}=\tau+c\in[0,\tau_{\max}]$ 的常数平移量 $c$，定义平移后的生成函数 $\tilde{x}_g(s)=x_g(s+c)$，则对任意时刻 $t$ 恒有：
+\begin{equation}
+  \tilde{x}_g(t-\tilde{\tau}) = x_g\bigl((t-\tau-c)+c\bigr) = x_g(t-\tau) = G_g(t).
+  \label{eq:shift_aliasing}
+\end{equation}
+更一般地，若 $G_g(t)=(K_\theta * x_g)(t-\tau)$ 含混合与分析仪响应核 $K_\theta$，令 $\tau\mapsto\tau+c$ 并同步平移 $x_g$（或延迟 $K_\theta$），观测轨迹 $G_g(t)$ 完全不变。因此，在不具备外部示踪剂或炉口气体时钟的条件下，仅凭 $(O_h,G_{h,g})$ 无法将纯物理管道输运延迟 $\tau$ 从熔池反应及烟罩混合动力学中唯一分离识别。
+\end{proposition}
+
+由此可知，对 $\hat{q}_h$ 与 $G_{h,g}$ 的波动做互相关估计得到的是串联融合了乳化相驻留、二次燃烧、烟道输运与分析仪响应的\textbf{供氧—分析仪表观有效响应时滞} $\hat{\tau}$~\cite{kattenbelt2008,cai2024,sandlobes2011}。
+
+\subsection{V2 滑动去趋势长窗口、炉内直接工况配对与动态惯性模型}
+在 $2\,\mathrm{s}$ 分块均值网格上，对 $\hat{q}_h$ 与 $G_{h,g}$ 分别减去居中 $60\,\mathrm{s}$ 滑动均值（得去趋势序列 $\tilde{q},\tilde{G}_g$），并在滑移步长 $90\,\mathrm{s}$、长度 $180\,\mathrm{s}$ 的输入窗口 $W=[a,a+180)\,\mathrm{s}$ 上遍历候选延迟 $k\in\{0,2,\dots,90\}\,\mathrm{s}$：
+\begin{equation}
+  \hat{\tau}_{W,g} = \arg\max_{k\in\{0,2,\dots,90\}} \operatorname{corr}_{t\in W}\bigl(\tilde{q}_h(t),\,\tilde{G}_{h,g}(t+k)\bigr),
+  \label{eq:v2_ccf}
+\end{equation}
+其中响应窗口随 $k$ 等长顺延以保证所有候选延迟拥有完全相同的样本长度，随后按窗口中位供氧流量划分为低/中/高三分位组。第二，采用带惩罚变点分割识别炉内重现的两类稳态流量平台——开吹低流量（约 $2.41\,\mathrm{m^3/s}$）与主吹高流量（约 $4.84\,\mathrm{m^3/s}$），在 $60\,\mathrm{s}$ 局部窗口上构造炉内配对差 $\Delta_h = \operatorname{med}\hat{\tau}_{h,\mathrm{low}} - \operatorname{med}\hat{\tau}_{h,\mathrm{high}}$（$\Delta_h>0$ 表示高流量下时滞更短），并通过 $10{,}000$ 次整炉重抽样 Bootstrap 构建 $95\%$ 置信区间。第三，拟合整炉动态工况时滞 + 指数惯性卷积模型 $\widehat{G}_{h,g,j}=s_g(t_j)+a_g(K_b * v)_j$（其中 $v_j=\sum_i q_i\mathbb{I}\{j=i+d_{r_i}/2\}$）。
+
+\begin{table}[!htbp]
+\centering
+\caption{问题二(c) 表观响应时滞（单位：s）：V2 流量三分位中位数与炉内配对工况差值及 $10{,}000$ 次炉次级 Bootstrap $95\%$ 置信区间（$\Delta_h>0$ 代表高流量时滞更短）。}
+\label{tab:q2_3}
+\scriptsize
+\renewcommand{\arraystretch}{1.06}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lccccclcccc@{}}
+\toprule
+\multicolumn{5}{c}{\textbf{A. V2 长窗口流量三分位中位数（未注明时 $W=180\,\mathrm{s}$）}} & & \multicolumn{5}{c}{\textbf{B. 炉内直接匹配平台配对（$\approx 2.41$ vs.\ $4.84\,\mathrm{m^3/s}$）}} \\
+\cmidrule(r){1-5}\cmidrule(l){7-11}
+时基情景 / 窗口 & 炉数(窗口数) & $\CO$ (低/中/高) & $\CD$ (低/中/高) & 单调递减? & & 时基情景 ($n$) & $\CO$ 低/高 & $\CO$ 中位$\Delta$ [95\% CI] & $\CD$ 低/高 & $\CD$ 中位$\Delta$ [95\% CI] \\
+\midrule
+9 炉主样本 $180\,\mathrm{s}$ & 9 (49) & 28 / 47 / 38 & 46 / 59 / 39 & 否 / 否 & & 9 个无争议炉 (9) & 42 / 43 & $-1.0$ & 42 / 58 & $-16.0$ \\
+窗口敏感性 $120\,\mathrm{s}$ & 9 (79) & 42 / 52 / 35 & 36 / 42 / 46 & 否 / 否 & & H1 均匀时基 (10) & 42 / 44.5 & $-5.5\;[-32,+9]$ & 44 / 59 & $-15.0\;[-42,-2]$ \\
+窗口敏感性 $240\,\mathrm{s}$ & 9 (33) & 40 / 52 / 42 & 46 / 30 / 38 & 否 / 否 & & H2 R711 (10) & 42 / 43 & $+3.0\;[-23,+10]$ & 44 / 59 & $-15.0\;[-42,+4]$ \\
+H1 十炉 $180\,\mathrm{s}$ & 10 (55) & 34 / 47 / 40 & 46 / 61 / 39 & 否 / 否 & & H2 R740 (10) & 42 / 44.5 & $-5.5\;[-36,+9]$ & 44 / 59 & $-17.0\;[-42,-5]$ \\
+H2 R711 / R740 & 10 (54/55) & 31/51/40; 28/47/40 & 43/73/39; 40/61/37 & 否 / 否 & & H2 R763 (9) & 42 / 43 & $-1.0\;[-36,+10]$ & 42 / 58 & $-16.0\;[-52,+4]$ \\
+H2 R763 / C740 & 10 (55/55) & 36/46/39; 36/46/40 & 40/50/42; 46/50/37 & 否 / 否 & & H2 C740 (10) & 42 / 44.5 & $-5.5\;[-36,+9]$ & 44 / 59 & $-15.0\;[-42,-5]$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{理论预期与实证非单调结果的机制调和}
+表~\ref{tab:q2_3} 与图~\ref{fig:q2_3} 表明，表观响应时滞集中于 $30$--$50\,\mathrm{s}$（$\CO$）与 $40$--$60\,\mathrm{s}$（$\CD$），但\textbf{没有任何一组}三分位序列呈现单调递减，且炉内配对差 $\Delta_h$ 为负值或跨越零点。我们不强行拟合虚假的单调递减曲线，而是从以下三层机制严谨解释题面预期与实证结果的差异~\cite{chatgpt2026,codex2026}：
+\begin{enumerate}
+  \item \textbf{物理串联过程机制：}开吹低流量阶段氧气主要氧化凹坑表层硅与裸露碳，响应较快；进入高流量主吹阶段后，尽管烟道气速加快，但深层渣—金乳化相传质驻留与烟罩二次燃烧缓冲拉长了整体有效反应—检测延迟。与此一致，整炉动态惯性模型在留一炉测试上未能稳定优于平滑阶段背景（H1 $\CO$ RMSE $6.083$ vs.\ $6.087$，在全部四个 H2 时基与全部五个 $\CD$ 时基上均变差；共享固定时滞 $72\,\mathrm{s}$ 模型同样使 LOHO RMSE 恶化至 $6.458$ vs.\ $6.221$）。
+  \item \textbf{遗漏吹炼阶段变量的统计混杂偏误：}在九个常规炉中，氧枪流量与吹炼进度 $Z$ 呈正相关（$r\in[0.18,0.85]$）。设真实有效时滞满足 $\tau^\star = \alpha + \beta q + \bm{\gamma}^\top\bm{Z} + u$（即使纯输运效应 $\beta<0$）且估计误差为 $e$，则单变量边际回归斜率为：
+  \begin{equation}
+    b_{\mathrm{marg}} = \beta + \bm{\gamma}^\top\frac{\operatorname{Cov}(\bm{Z},q)}{\operatorname{Var}(q)} + \frac{\operatorname{Cov}(u+e,q)}{\operatorname{Var}(q)}.
+    \label{eq:ovb}
+  \end{equation}
+  当中后期脱碳阶段拉长混合/反应滞后（$\bm{\gamma}^\top\operatorname{Cov}(\bm{Z},q)>0$）时，正混杂项足以抵消甚至反转负向输运效应 $\beta<0$。控制阶段协变量的炉次聚类稳健回归显示置信区间宽阔且跨零（H1 下 $\CO$ 为 $-0.09\,\mathrm{s/SD}$，$95\%$ CI $[-3.25,+3.07]$；$\CD$ 为 $+0.45\,\mathrm{s/SD}$，$[-3.67,+4.56]$；最小可检出效应 $\mathrm{MDE}\approx -4$ 至 $-12\,\mathrm{s/SD}$）。
+  \item \textbf{局部信噪比（SNR）与平坦互相关峰：}主吹阶段氧枪流量近似恒定（H1 三分位边界仅差 $4.819$--$4.925\,\mathrm{m^3/s}$），导致局部互相关曲线 $r_W(k)$ 呈现宽平多峰形态（图~\ref{fig:q2_3}A）。在 $2{,}400$ 组半合成已知时滞注入实验中，$\pm 6\,\mathrm{s}$ 命中率从 $\mathrm{SNR}=1$ 时的 $69.5\%$--$80.6\%$（MAE $11.93/10.25\,\mathrm{s}$）骤降至 $\mathrm{SNR}=0.15$ 时的 $23.1\%$--$33.9\%$（MAE $28.23/26.83\,\mathrm{s}$）；而 $4{,}200$ 组破坏真实耦合的循环移位零分布检验仍有 $12.3\%$--$19.7\%$ 的概率偶然出现非递增三分位序列（图~\ref{fig:q2_3}F）。因此，我们绝不将 $\hat{\tau}$ 当作刚性物理常数硬搬至问题三，而是在每个训练折内部独立标定算法预测提前量 $d_g$。
+\end{enumerate}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.97\linewidth,height=0.43\textheight,keepaspectratio]{Figures/fig08_q2_3_lag_identifiability.pdf}
+  \caption{问题二(c) 表观时滞估计与可识别性诊断。（A）代表性 $60\,\mathrm{s}$ 去趋势互相关曲线 $r_W(k)$，展示宽平相关峰结构。（B）九炉窗口长度敏感性（$120/180/240\,\mathrm{s}$）。（C）H1 与四条 H2 时基下的 $180\,\mathrm{s}$ 流量三分位时滞。（D）H1 逐炉配对差 $\Delta_h=\hat{\tau}_{h,\mathrm{low}}-\hat{\tau}_{h,\mathrm{high}}$。（E）五种时基下的 $10{,}000$ 次炉次级 Bootstrap $95\%$ 置信区间。（F）不同信噪比下的半合成时滞恢复命中率（$\pm 6\,\mathrm{s}$）与循环移位零检验伪单调率。}
+  \label{fig:q2_3}
+\end{figure}
+
+\section{问题三：基于非预见多模态融合与跨炉先验迁移的实时烟气预测}
+\subsection{单侧非预见在线预测形式化与跨炉函数先验架构}
+\textbf{目标时间对齐与严格因果截断。}对留出测试炉 $h$、气体通道 $g\in\{\CD,\CO\}$ 及原始检测时刻 $\tau_{\mathrm{det}}\in\mathcal{T}_h=\{\,t_{h,r}\ge 60\,\mathrm{s}\,\}$，在线预测任务是在发布时刻 $t_{\mathrm{pub}}=\tau_{\mathrm{det}}-d_g$ 仅利用历史可用信息集 $\mathcal{I}_h(t_{\mathrm{pub}})$ 预测未来的原始分析仪读数 $G_{h,g}(\tau_{\mathrm{det}})$（图~\ref{fig:q3_arch}）。必须严格区分\textbf{算法预测提前量} $d_g$ 与\textbf{物理输运时滞} $\tau$：在每个由其余九炉组成的外层训练集 $\mathcal{H}_{\mathrm{tr}}$ 内部，$d_g=\lfloor \operatorname{median}_{j\in\mathcal{H}_{\mathrm{tr}}}\ell^{(90)}_{j,g}+0.5\rfloor$ 完全由训练炉的 $90\,\mathrm{s}$ 预白化滞后窗口中位数标定而绝不窥探测试炉 $h$（H1 下 $\CO$ 在全部 $10$ 折均为 $d_{\CO}=14\,\mathrm{s}$，$\CD$ 在 $9$ 折为 $14\,\mathrm{s}$、\texttt{6B03206} 折为 $13\,\mathrm{s}$；当 \texttt{6C02057} 进入 H2 训练集时，跨折标定提前量为 $12$--$15\,\mathrm{s}$）。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.98\linewidth]{Figures/fig09_q3_information_boundary.pdf}
+  \caption{问题三嵌套留一炉（Nested LOHO）训练与非预见在线发布协议：清晰界定训练折内部超参数标定、在线因果截断时刻 $t_{\mathrm{pub}}=\tau_{\mathrm{det}}-d_g$、可选定时稀疏分析仪反馈时刻 $s_h(\tau_{\mathrm{det}})\le t_{\mathrm{pub}}$ 与回顾性原始目标评分。}
+  \label{fig:q3_arch}
+\end{figure}
+
+\textbf{经代码逐项核验的单侧在线特征映射。}记 $i_h(\tau_{\mathrm{det}},d_g)=\max\{\,r : t_{h,r}\le \tau_{\mathrm{det}}-d_g\,\}$ 为不晚于 $t_{\mathrm{pub}}$ 的最新已观测帧索引（已核验对所有 $\tau_{\mathrm{det}}\ge 60\,\mathrm{s}$ 及 $d_g\le 60\,\mathrm{s}$ 恒有 $i_h\ge 0$），记 $t_{\mathrm{feat}}=t_{h,i_h}$：
+\begin{enumerate}
+  \item \emph{单侧光谱特征：}仅向后对比过去 $\{1,3,5\}$ 帧的单侧肩部筛查在十炉中仅修正 $4$ 个极端孤立点，并将饱和上限保留为观测下界。在 $345$--$1015\,\mathrm{nm}$ 的 $32$ 个等宽物理波长子带（及 $8$ 个聚合粗子带）上积分对数光强与 $95\%$ 减 $50\%$ 分位谱带对比度，施加单侧滑动均值（$3,15,60\,\mathrm{s}$）与 $10\,\mathrm{s}$ 后向差分，生成实时光谱向量 $\bm{S}_h(t_{\mathrm{feat}})\in\mathbb{R}^{64}$ 与 $\bm{S}^{(32)}_h(t_{\mathrm{feat}})\in\mathbb{R}^{160}$，同时在首帧 $t_{h,0}=0$ 提取 $8$ 维开吹初始光学/流量描述符 $\bm{p}^{\mathrm{init}}_h$。
+  \item \emph{尾随在线供氧样条与单调外推氧剂量：}在每个当前时刻 $t_r$，仅在尾随 $30\,\mathrm{s}$ 历史窗口上拟合非负积分样条（$5\,\mathrm{s}$ 节点，惩罚系数 $10$）得到在线端点累计氧 $\widehat{O}^{\mathrm{online}}_h(t_r)$ 与流量 $\hat{q}^{\mathrm{online}}_h(t_r)$，经历史运行极大值算子 $\widetilde{O}_h(t_r)=\max_{0\le m\le r}\max\{\widehat{O}^{\mathrm{online}}_h(t_m)-\widehat{O}^{\mathrm{online}}_h(t_0),\,0\}$ 保单调后，构造含零安全分母的目标时刻单调外推氧剂量：
+  \begin{equation}
+    u_h(\tau_{\mathrm{det}},d_g) = \max_{\tau'\le\tau_{\mathrm{det}},\,\tau'\in\mathcal{T}_h} \left[\widetilde{O}_h\bigl(t_{h,i_h(\tau',d_g)}\bigr) + 1.25\,d_g\,\frac{\widetilde{O}_h\bigl(t_{h,i_h(\tau',d_g)}\bigr)}{\max\bigl(t_{h,i_h(\tau',d_g)},\,1\bigr)}\right].
+    \label{eq:q3_dose}
+  \end{equation}
+  令 $p=u_h/1000$，$16$ 维过程特征向量 $\bm{P}_h(\tau_{\mathrm{det}},d_g)$ 拼接 $p,p^2,p^3$、七个二次截断幂铰链基 $\max(p-\kappa_m,0)^2$（$\kappa_m\in\{0.5,1.0,\dots,3.5\}$）、$\hat{q}^{\mathrm{online}}_h$、$60\,\mathrm{s}$ 尾随供氧速率 $q^{(60)}_h$、平均速率 $\widetilde{O}_h/\max(t_{\mathrm{feat}},1)$、$t_{\mathrm{feat}}/100$ 及交互项 $\hat{q}^{\mathrm{online}}_h p$、$q^{(60)}_h p$。全融合模型拼接 $[\bm{P}_h,\bm{S}_h \text{ 或 }\bm{S}^{(32)}_h,\bm{S}_{h,1:16}(\operatorname{clip}(u_h/3000,0,1.5)-0.5)]$。
+\end{enumerate}
+
+\textbf{跨炉函数先验迁移、等炉权岭回归汇集与稀疏反馈校正。}将训练炉烟气模板插值到 $[0,5000]\,\mathrm{m^3}$ 上的 $201$ 个氧剂量网格点 $\mathcal{G}$，得到均值模板 $\bm{\mu}_g$ 与中位模板 $m^{\mathrm{med}}_{\mathcal{H}_{\mathrm{tr}},g}(u)$。在 $\mathcal{H}_{\mathrm{tr}}$ 内标准化 $\bm{p}^{\mathrm{init}}_j$（测试炉截断至 $[-3,3]$），用岭回归（$\alpha_0=10$）从首帧描述符预测仿射相似变换参数（\texttt{prior\_sim}）或中心化训练曲线前两阶奇异值函数主成分 $\bm{\Phi}_{g,1:2}$ 的得分（\texttt{prior\_fpcr}），从而在不读取后续实时火焰光谱的条件下构建\textbf{初始光谱函数先验（Initial Spectrum Prior）} $m^{\mathrm{prior}}_{\mathcal{H}_{\mathrm{tr}},g}(u)$。对回归候选模型，训练炉样本行 $\mathcal{R}_j$（$1\,\text{行/s}$ 子采样，$n_j=|\mathcal{R}_j|$）按等炉权均值 $\bm{\mu}_X=\frac{1}{|\mathcal{H}_{\mathrm{tr}}|}\sum_j \bar{\bm{x}}_j$ 与合并方差标准化并截断至 $[-5,5]$，首列补常数 $1$ 得 $\tilde{\bm{X}}_j\in\mathbb{R}^{n_j\times(p+1)}$。记 $\bm{r}_j$ 为原始目标 $\bm{y}_{j,g}$ 或内层留一交叉拟合残差 $\bm{y}_{j,g}-m_{\mathcal{H}_{\mathrm{tr}}\setminus\{j\},g}(\bm{u}_j)$，$\bm{R}=\operatorname{diag}(10^{-8},1,\dots,1)$，构造等炉权合并正规方程解与九炉独立专家均值解（$\alpha\in\{0.03,0.3,3.0\}$）：
+\begin{equation}
+  \hat{\bm{\beta}}^{\mathrm{pool}}_g = \left(\frac{1}{|\mathcal{H}_{\mathrm{tr}}|}\sum_{j\in\mathcal{H}_{\mathrm{tr}}}\frac{\tilde{\bm{X}}_j^\top\tilde{\bm{X}}_j}{n_j} + \alpha\bm{R}\right)^{-1}\!\left(\frac{1}{|\mathcal{H}_{\mathrm{tr}}|}\sum_{j\in\mathcal{H}_{\mathrm{tr}}}\frac{\tilde{\bm{X}}_j^\top\bm{r}_j}{n_j}\right), \quad
+  \hat{\bm{\beta}}^{\mathrm{exp}}_g = \frac{1}{|\mathcal{H}_{\mathrm{tr}}|}\sum_{j\in\mathcal{H}_{\mathrm{tr}}}\left(\frac{\tilde{\bm{X}}_j^\top\tilde{\bm{X}}_j}{n_j} + \alpha\bm{R}\right)^{-1}\!\frac{\tilde{\bm{X}}_j^\top\bm{r}_j}{n_j}.
+  \label{eq:q3_ridge}
+\end{equation}
+引入残差收缩因子 $s\in\{0.25,0.5,1.0\}$（直接回归时 $m\equiv 0,s=1$），目标时刻 $\tau_{\mathrm{det}}$ 的非负基础预测为 $\hat{v}_{h,g}(\tau_{\mathrm{det}})=\max\{0,\,m_{\mathcal{H}_{\mathrm{tr}},g}(u_h(\tau_{\mathrm{det}},d_g))+s\,\tilde{\bm{x}}_h(\tau_{\mathrm{det}},d_g)^\top\hat{\bm{\beta}}_g\}$。当开启采样周期为 $\Delta>0$ 的定时稀疏反馈时，设 $s_h(\tau_{\mathrm{det}})\le \tau_{\mathrm{det}}-d_g$（且 $s_h\ge 60\,\mathrm{s}$）为最近一次已到达的分析仪采样时刻，最终发布的在线预测值为：
+\begin{equation}
+  \widehat{G}_{h,g}(\tau_{\mathrm{det}}) = \max\Bigl\{0,\;\hat{v}_{h,g}(\tau_{\mathrm{det}}) + \gamma\,\bigl[G_{h,g}(s_h(\tau_{\mathrm{det}})) - \hat{v}_{h,g}(s_h(\tau_{\mathrm{det}}))\bigr]\Bigr\}, \qquad \gamma\in\{0.0,0.1,\dots,1.5\},
+  \label{eq:q3_feedback}
+\end{equation}
+当无反馈（$\Delta=0$）或尚未产生满足 $s_h\ge 60\,\mathrm{s}$ 的历史读数时自动退化为开环预测 $\hat{v}_{h,g}(\tau_{\mathrm{det}})$。所有模型变体与增益 $\gamma$ 均严格在九炉内层 LOHO 循环中选定，既支持按特征族（\texttt{spectral}、\texttt{process}、\texttt{prior}、\texttt{fusion}）独立评估，也支持通过零事后择优的\textbf{嵌套内层交叉验证选择器（Nested Inner-CV Selector）}在全体模型并集上自动选择内层最优模型~\cite{chatgpt2026,codex2026}。
+
+\subsection{十炉留一泛化预测轨迹与多模型边际增益对比}
+图~\ref{fig:loho_co} 与图~\ref{fig:loho_co2} 完整展示了\textbf{全部十个留出测试炉次}（含最困难的第五炉 \texttt{6C02057}）严格对齐在真实目标时刻 $\tau_{\mathrm{det}}$ 下的样本外预测曲线（零事后平移美化）。表~\ref{tab:q3_models} 与图~\ref{fig:q3_matrix} 在严格分离无反馈与稀疏反馈信息集的条件下，系统对比了各信息子集消融、未修复原始特征基线（\texttt{raw\_90\_H1}）、持续性基线与嵌套内层选择器~\cite{codex2026,antigravity2026}：
+\begin{itemize}
+  \item \textbf{无分析仪反馈（开环）下的真实跨炉迁移能力：}单靠实时火焰光谱预测滞后烟气精度较低（$\CO$ $\Rsq=0.3023$，$\CD$ $0.0425$），而在线氧剂量特征已达 $0.8307 / 0.5622$；融合首帧光谱自适应曲线形态后（初始光谱先验），开环 $\Rsq$ 提升至 $0.8577$（$\CO$）与 $\mathbf{0.6966}$（$\CD$，RMSE $2.103$）；继续加入实时光谱特征（全融合）使 $\CO$ 进一步升至 $\mathbf{0.8690}$（RMSE $5.923$）。
+  \item \textbf{为何 $\CD$ 的初始光谱先验在全部五种时钟情景下均优于全融合：}在 $5\,\mathrm{s}$ 稀疏反馈（仅占原生 $2\,\mathrm{Hz}$ 采样率的 $10\%$）下，全融合达到 $\mathbf{0.9750}$（$\CO$，RMSE $2.392$）与 $\mathbf{0.9115}$（$\CD$，RMSE $1.084$），而初始光谱先验在 $\CO$ 上达 $0.9749$、在 $\CD$ 上高达 $\mathbf{0.9313}$（RMSE $\mathbf{0.973}$；最差第五炉 \texttt{6C02057} 从 $0.6194$ 大幅跃升至 $\mathbf{0.7389}$），在\textbf{全部五种时钟情景}下一致击败全融合（H2 $[0.9280,0.9364]$ vs.\ $[0.9107,0.9177]$）。从统计机理看，在仅有 $H=9$ 个训练炉的小样本跨炉回归中，对受烟罩二次燃烧强烈干扰的 $\CD$ 拟合 $80$--$192$ 维实时光谱/阶段斜率极易过拟合炉口局部湍流噪声；相反，\texttt{prior\_fpcr} 仅根据开吹初始状态调节两条平滑全局主成分曲线模态，方差显著更低。尤为关键的是，\textbf{嵌套内层交叉验证选择器}在五种时基全部 $50/50$ 个外层折上均自动选中 \texttt{prior} 预测 $5\,\mathrm{s}$ $\CD$（$\Rsq=\mathbf{0.9313}$），并在 H1 全部 $10/10$ 折选中 \texttt{fusion} 预测 $5\,\mathrm{s}$ $\CO$（$\mathbf{0.9750}$），完全无需事后人工挑优。
+  \item \textbf{相对于持续性基线与未修复原始特征的显著优势：}在完全相同的 H1 目标集与提前量下，本文模型较 $5\,\mathrm{s}$ 持续性基线在 $\CO$ 上提升 $+0.100$ $\Rsq$（$0.9750$ vs.\ $0.8748$，RMSE 从 $5.839$ 减半至 $2.392$），在 $\CD$ 上提升 $+0.200$ $\Rsq$（$0.9313$ vs.\ $0.7314$，RMSE 从 $2.036$ 降至 $0.973$）；同时在最困难第五炉 \texttt{6C02057} 上较未修复原始特征显著改善稳定性（$\CO$ $0.9230$ vs.\ $0.9189$；$\CD$ $0.7389$ vs.\ $0.6261$）。
+\end{itemize}
+
+\input{tables/table_q3_unified_models_zh.tex}
+
+\begin{figure}[p]
+  \centering
+  \includegraphics[width=\linewidth,height=0.89\textheight,keepaspectratio]{Figures/fig10_q3_loho_trajectories_co.pdf}
+  \caption{H1 口径下\textbf{全部十个转炉炉次}的 $\CO$ 留一炉（LOHO）样本外预测轨迹对照（$N=12{,}449$ 个 $\tau_{\mathrm{det}}\ge 60\,\mathrm{s}$ 原始目标点；严格按目标时间对齐，零视觉平移）。每幅子图的预测模型、提前量 $d_{\CO}=14\,\mathrm{s}$、标准化参数与反馈增益 $\gamma$ 均完全由其余九炉训练得到，同时展示无反馈开环（\texttt{Feedback Off}）与 $5\,\mathrm{s}$ 稀疏反馈曲线。}
+  \label{fig:loho_co}
+\end{figure}
+
+\begin{figure}[p]
+  \centering
+  \includegraphics[width=\linewidth,height=0.89\textheight,keepaspectratio]{Figures/fig11_q3_loho_trajectories_co2.pdf}
+  \caption{H1 口径下\textbf{全部十个转炉炉次}的 $\CD$ 留一炉（LOHO）样本外预测轨迹对照（$N=12{,}449$ 个原始目标点；训练折标定提前量 $13$--$14\,\mathrm{s}$）。同时对比开环初始光谱先验、$5\,\mathrm{s}$ 全融合与内层 $10/10$ 折自动选中的 $5\,\mathrm{s}$ 初始光谱先验，直观展现稀疏反馈对末期阴影区最后 $60\,\mathrm{s}$ $\CD$ 反转的跟踪能力及在第五炉 \texttt{6C02057} 上的泛化优势。}
+  \label{fig:loho_co2}
+\end{figure}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.98\linewidth,height=0.44\textheight,keepaspectratio]{Figures/fig12_q3_model_comparison_matrix.pdf}
+  \caption{重构的问题三多模型预测能力对比图：在匹配的 H1 目标集与训练折提前量下，严格分离无反馈开环（上图）与 $5\,\mathrm{s}$ 稀疏分析仪反馈（$10\%$ 读取率，下图）两套信息条件，同时标注十炉均 $\Rsq$、RMSE 及 H2 四轴 $[\min,\max]$ 范围线。}
+  \label{fig:q3_matrix}
+\end{figure}
+
+\subsection{样本外真值—预测一致性、残差失效诊断与二维运行边界}
+\textbf{样本外散点一致性与分阶段/快速跃迁残差剖析。}图~\ref{fig:q3_parity} 绘制了每种气体全部 $12{,}449$ 个 H1 样本外预测点的真值—预测值密度散点图，图~\ref{fig:q3_resid} 与表~\ref{tab:q3_resid} 进一步拆解了模型在何处奏效、在何种物理工况下失效~\cite{chatgpt2026,antigravity2026}：
+\begin{enumerate}
+  \item \emph{高低浓度四分位表现与开环温和均值回归：}开环模式下，向跨炉平均模板的正则化收缩导致最低四分位开吹/尾段读数存在轻微高估（$\CO$ Q1 偏置 $+2.29$，$\CD$ Q1 偏置 $+1.49$），最高四分位峰值存在轻微低估（$\CO$ Q4 偏置 $-4.45$，$\CD$ Q4 偏置 $-0.88$）。引入 $5\,\mathrm{s}$ 稀疏反馈后，全局平均偏置迅速收敛至 $+0.14$（$\CO$ 全融合）与 $+0.02$（$\CD$ 初始先验），$95\%$ 的平稳吹炼点紧密落在 $y=x$ 两侧 $\pm 3.47$（$\CO$）与 $\pm 1.36$（$\CD$）通道单位以内（图~\ref{fig:q3_parity}B,D）。
+  \item \emph{主吹炼高精度与末期反转及突发阶跃失效边界：}在主脱碳平台期（$9{,}019$ 个点），$5\,\mathrm{s}$ 反馈的合并 RMSE 低至 $\mathbf{1.856}$（$\CO$，$\Rsq=0.978$）和 $\mathbf{0.570}$（$\CD$ 初始先验，$\Rsq=0.974$）。残差主要集中在两类可解释的物理边界（图~\ref{fig:q3_resid}C--F）：（1）\textbf{最后 $60\,\mathrm{s}$ 吹炼末期尾段}（$1{,}150$ 个点），由于各炉拉枪停吹时刻不一，开环 $\CD$ RMSE 升至 $4.16$--$4.36$（$\Rsq=0.13$--$0.20$），开启 $5\,\mathrm{s}$ 反馈后大幅压降至 $\mathbf{2.309}$（$\Rsq=0.755$）；（2）\textbf{前 $5\%$ 剧烈快速信号跃迁}（$|\Delta_{14\mathrm{s}}G|\ge 5.08$ $\CO$ 或 $3.38$ $\CD$，如 \texttt{6C02059} 第 1436 行与 \texttt{6C02057} 第 753 行），当熔池或氧枪阶跃发生在预测发布时刻 $t_{\mathrm{pub}}$ \emph{之后}时，任何严格非预见模型都必须在下一个定时反馈采样点到达后才能完成纠偏（快速跃迁区 $\CO$ RMSE 为 $8.20$，平稳 $95\%$ 区仅为 $1.85$）。
+\end{enumerate}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.95\linewidth,height=0.43\textheight,keepaspectratio]{Figures/fig13_q3_parity_scatter.pdf}
+  \caption{样本外真实观测值—留一炉预测值散点密度对比图（H1 每种气体 $N=12{,}449$ 点；六边形密度展示 9 个常规炉，珊瑚色散点叠加标示第五炉 \texttt{6C02057}），对比无反馈开环与 $5\,\mathrm{s}$ 稀疏反馈相对于 $y=x$ 参考线及 $\pm 1$ 炉均 RMSE 带的一致性。}
+  \label{fig:q3_parity}
+\end{figure}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.97\linewidth,height=0.44\textheight,keepaspectratio]{Figures/fig14_q3_residual_diagnostics.pdf}
+  \caption{问题三样本外预测残差与失效机理诊断。（A,B）归一化氧剂量十分位下的残差 RMSE 与均值偏置。（C,D）开吹期（$[60,180)\,\mathrm{s}$）、主吹期、末期最后 $60\,\mathrm{s}$、平稳区（$95\%$）与快速跃迁区（前 $5\%\;|\Delta_{14\mathrm{s}}G|$）的分阶段 RMSE。（E）最困难第五炉 \texttt{6C02057} 在五种时钟情景下的 $\CD$ $\Rsq$。（F）\texttt{6C02059} 发布后突发阶跃滞后纠偏局部放大。}
+  \label{fig:q3_resid}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{H1 样本外预测残差（$e=\hat{y}-y$，通道单位）按吹炼阶段与信号变化速率的分层统计。}
+\label{tab:q3_resid}
+\scriptsize
+\renewcommand{\arraystretch}{1.06}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{开吹期 $[60,180)\,\mathrm{s}$} & \multicolumn{2}{c}{主吹炼平台期} & \multicolumn{2}{c}{末期尾段（最后 $60\,\mathrm{s}$）} & \multicolumn{2}{c}{平稳区 $95\%$ 样本} & \multicolumn{2}{c}{快速跃迁前 $5\%$ $|\Delta G|$} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}\cmidrule(l){11-12}
+气体 & 模型与反馈机制 & RMSE & 偏置 & RMSE & 偏置 & RMSE & 偏置 & RMSE & $\Rsq_{\mathrm{pool}}$ & RMSE & $\Rsq_{\mathrm{pool}}$ \\
+\midrule
+$\CO$ & 全融合（无反馈开环） & 3.709 & $+0.323$ & 5.771 & $-0.092$ & 11.492 & $+2.721$ & 5.864 & 0.892 & 11.095 & 0.338 \\
+$\CO$ & 全融合（$5\,\mathrm{s}$ 反馈） & \textbf{1.229} & $+0.043$ & \textbf{1.856} & $-0.052$ & \textbf{6.461} & $+1.656$ & \textbf{1.849} & \textbf{0.989} & \textbf{8.196} & \textbf{0.639} \\
+$\CD$ & 全融合（无反馈开环） & 2.193 & $+0.022$ & 1.933 & $-0.111$ & 4.161 & $+0.807$ & 2.169 & 0.736 & 3.781 & 0.567 \\
+$\CD$ & 初始光谱先验（无反馈开环） & 1.674 & $+0.099$ & 1.885 & $+0.104$ & 4.362 & $+0.861$ & 2.123 & 0.747 & 3.350 & 0.660 \\
+$\CD$ & 全融合（$5\,\mathrm{s}$ 反馈） & 1.389 & $-0.016$ & 0.589 & $-0.022$ & 2.704 & $+0.260$ & 0.811 & 0.963 & 3.618 & 0.603 \\
+$\CD$ & 初始光谱先验（$5\,\mathrm{s}$ 反馈$^\dagger$） & \textbf{1.306} & $-0.012$ & \textbf{0.570} & $-0.004$ & \textbf{2.309} & $+0.228$ & \textbf{0.750} & \textbf{0.968} & \textbf{3.180} & \textbf{0.693} \\
+\bottomrule
+\end{tabular}%
+}
+\par\vspace{2pt}{\footnotesize\noindent $^\dagger$在 $5\,\mathrm{s}$ $\CD$ 上与嵌套内层交叉验证选择器逐点完全一致（$10/10$ 折均选中 \texttt{prior}）。各阶段样本量：开吹期 $2{,}280$，主吹期 $9{,}019$，末期尾段 $1{,}150$。}
+\end{table}
+
+\textbf{预测提前量 $d$ 与反馈间隔 $\Delta$ 的二维灵敏度分析。}为在不做任何事后提前量挑优的前提下刻画工程适用边界，我们在相同的 H1 目标集（$N=12{,}449$）上对\textbf{固定}提前量 $d\in\{5,10,14,20,30,45,60\}\,\mathrm{s}$ 与反馈间隔 $\Delta\in\{\mathrm{Off},60,30,15,10,5\}\,\mathrm{s}$ 组成的全部 $42$ 个网格单元执行了完整嵌套 LOHO 实验（图~\ref{fig:q3_2d}）。该网格仅绘制 H1 固定提前量结果：因归档的 H2 实验在训练折内自动选择 $d$，故不在固定提前量曲线上混叠折选协议误差棒（折选协议下的 H2 稳健性已完整展示于图~\ref{fig:q3_matrix} 与表~\ref{tab:q3_models}）。实验揭示出两项鲜明的物理规律：（1）\textbf{无反馈开环精度对预测提前量几乎不敏感}：当 $d$ 从 $5\,\mathrm{s}$ 拉长至 $60\,\mathrm{s}$ 时，$\CO$ 全融合仅从 $0.865$ 微降至 $0.860$，$\CD$ 初始先验从 $0.700$ 缓降至 $0.650$，原因在于单调外推氧剂量 $u_h(\tau_{\mathrm{det}},d)$ 平滑锚定了宏观脱碳进程；反之，即便开启 $\Delta=5\,\mathrm{s}$ 读取，持续性基线仍从 $0.957$ 崩塌至 $0.367$（$\CO$）及从 $0.907$ 跌至 $-0.259$（$\CD$）；（2）\textbf{极低分析仪读取频率即可获得显著边际收益}：在 $d=14\,\mathrm{s}$ 下，每 $15\,\mathrm{s}$ 读取一次分析仪（仅占 $2\,\mathrm{Hz}$ 数据的 $3.3\%$）即可取得 $0.9678 / 0.9077$，甚至每 $60\,\mathrm{s}$ 读取一次（$0.83\%$ 读取率）仍达 $0.9435 / 0.8310$。本文严谨指出：降低 $\Delta^{-1}$ 直接减少的是\textbf{预测算法对分析仪高频数据读取的依赖}；若要主张降低探头物理抽气磨损或延长硬件寿命，还需间歇抽气阀硬件与现场耐久性试验支撑，超出本数据集可验证范围~\cite{codex2026,antigravity2026}。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.97\linewidth,height=0.44\textheight,keepaspectratio]{Figures/fig15_q3_lead_feedback_sensitivity_2d.pdf}
+  \caption{H1 固定预测提前量 $d\in[5,60]\,\mathrm{s}$ 与定时反馈间隔 $\Delta\in\{\mathrm{Off},60,30,15,10,5\}\,\mathrm{s}$ 二维运行灵敏度。（A,B）十炉均 $\Rsq$（及括号内 RMSE）热力图，其中 $\CD$ 初始光谱先验在全部 $42/42$ 个网格单元中均优于全融合。（C,D）固定提前量下的预测精度—分析仪数据读取频率权衡曲线及 $d=14\,\mathrm{s}$ 持续性基线。}
+  \label{fig:q3_2d}
+\end{figure}
+
+\FloatBarrier
+\section{敏感性综合、模型评价与结论}
+\subsection{零泄漏确定性核验总账、模型优势与科学局限性}
+\textbf{确定性零泄漏回放验证。}独立复核程序（\texttt{verify\_runs.py}）直接从原始工作簿重算了 H1 与全部四条 H2 情景下的 $1{,}400$ 行折级指标与 $1{,}742{,}412$ 个逐点预测值：核验确认\textbf{零}时钟违规（全域满足 $s_h\le t_{\mathrm{pub}}$ 与 $t_{\mathrm{feat}}\le t_{\mathrm{pub}}$）、\textbf{零}目标值错配、顺序状态机反馈回放最大绝对差为 $0.0$、指标复算差 $\le 3.55\times 10^{-15}$，且对测试序列做首段、中段、倒数第二行截断的 $300$ 次前缀重跑最大浮点偏差 $\le 3.55\times 10^{-14}$，严格证明不存在任何未来信息泄漏~\cite{codex2026}。
+
+\textbf{主要模型优势。}（1）原生网格光谱修复完整保留 $95.3\%$--$99.0\%$ 的持续重现窄原子谱线（正式未扰动对照精确率 $0.998$--$1.000$），并以右删失不等式严谨处理 $65{,}535$ 截顶读数而非凭空捏造峰顶。（2）非负积分三次 B 样条在严重流量计停滞下同时保证 $\hat{q}_h\ge 0$ 与 $\le 1.82\times 10^{-12}\,\mathrm{m^3}$ 的精确原函数闭合。（3）第五炉时基争议透明传播至五套显式条件时钟而不插造观测行。（4）表观时滞的非单调实证结果通过平移混叠定理（命题 1）、阶段遗漏变量偏误（式~\ref{eq:ovb}）与信噪比对照予以数学阐明，绝不强行迎合题面预期。（5）嵌套留一炉跨炉预测在开环与 $1.7\%$--$10\%$ 稀疏反馈下均取得高精度，并如实揭示简单函数先验在 $\CD$ 上全面优于全融合的现象。
+
+\textbf{科学局限性与前瞻性工业现场验证方案。}（1）模型架构在现有十炉研究过程中迭代完善，因此外层 LOHO 度量的是同一生产批次内的回顾性跨炉迁移性能，不等同于新炉次盲测部署。（2）烟气列的绝对物理单位（体积分数 vs.\ 流量）、烟道总烟气流量 $F_{\mathrm{duct}}$ 以及超过 $65{,}535$ 的真实未截顶峰高在缺乏辅助传感器的条件下不可识别。（3）开环 $\CD$ 预测在末期最后 $60\,\mathrm{s}$ 二次燃烧反转与发布后突变阶跃处仍存在固有误差。未来工业现场验证应在开吹前冻结全部特征定义、内层选择规则与 $\Delta$ 采样表，记录硬件数据包到达时间戳，并配置双曝光光谱仪与副枪/示踪计时锚点~\cite{chatgpt2026}。
+
+\subsection{核心结论汇总}
+\begin{enumerate}
+  \item \textbf{问题一：}在 $13{,}589\times 2{,}047$ 个原生光谱网格点上，双侧肩部对齐门控（\texttt{proposed\_\allowbreak bilateral\_\allowbreak gate}）以保守策略批准修复 $5{,}074$ 个瞬态伪影（占 $51{,}236$ 个筛查候选点的 $9.90\%$，在 $n_\pm=1{,}507/1{,}500$ 正式局部块对照上精确率 $0.998/1.000$、召回率 $0.386/0.193$），对全部 $14{,}805$ 个量程上限点（$65{,}535$）执行满足硬截顶约束的条件重构，生成十张无振荡的 $C^0$ 连续光谱曲面 $F_h(t,\lambda)$。
+  \item \textbf{问题二：}非负积分三次 B 样条与 $2\,\mathrm{s}$ PCHIP 分段三次曲线重构出每炉六条连续过程曲线（H1 留块验证累计氧 MAE $2.397\,\mathrm{m^3}$；烟气解析积分相对差 $\le 0.021\%$）。在共同净氧剂量 $[0,3{,}164.6]\,\mathrm{m^3}$ 上，$\CO$ 边际产率增长十倍后维持 $44.2$ 单位平台，而 $\CD$ 在阶段 2 达峰（$17.68$ 单位）并在 $10/10$ 炉末期发生协同反转。供氧—烟气表观响应时滞集中于 $30$--$50\,\mathrm{s}$（$\CO$）和 $40$--$60\,\mathrm{s}$（$\CD$）（H1 三分位 $34/47/40\,\mathrm{s}$ 与 $46/61/39\,\mathrm{s}$；炉内配对中位差 $-5.5\,\mathrm{s}$ 与 $-15.0\,\mathrm{s}$）；平移混叠不可识别性与吹炼阶段混杂解释了为何普遍单调递减的流量—时滞定律未获实证支持。
+  \item \textbf{问题三：}在训练折标定提前量（H1 下 $13$--$14\,\mathrm{s}$）下，非预见跨炉预测模型在无反馈开环下取得炉均 $\Rsq=\mathbf{0.8690}$（$\CO$，全融合）与 $\mathbf{0.6966}$（$\CD$，初始光谱先验）；在 $5\,\mathrm{s}$ 稀疏反馈（$10\%$ 分析仪读取率）下，全融合在 $\CO$ 上达 $\mathbf{0.9750}$（H2 $[0.9738,0.9768]$），初始光谱先验在 $\CD$ 上达 $\mathbf{0.9313}$（H2 $[0.9280,0.9364]$，在全部五种时钟及二维灵敏度网格全部 $42/42$ 格中均优于全融合的 $0.9115$），零窥探嵌套内层交叉验证选择器自动实现 $\mathbf{0.9750} / \mathbf{0.9313}$。
+\end{enumerate}
+
+\phantomsection
+\addcontentsline{toc}{section}{参考文献}
+\begin{thebibliography}{13}\footnotesize\setlength{\itemsep}{1.5pt}\setlength{\parindent}{0pt}
+\bibitem{problem2026} APMCM Organizing Committee, 2026 APMCM Problem B: Dual-modal temporal information fusion modeling for converter steelmaking process, and corrected Attachments 1--10, \url{https://www.saikr.com/vse/apmcm26}, visited 2026-11-28.
+\bibitem{wu2026} X. Wu, H. Zhao, Y. Xiao, J. Zhang, K. Wang, Y. Han, A. Yang, An improved flue gas analysis model based on the correction of the converter mouth flame spectrum[J], \emph{Ironmaking \& Steelmaking: Processes, Products and Applications}, 2026, published online, doi:10.1177/03019233251382772.
+\bibitem{an2026} J. An, Y. Tan, Y. Zhao, X. Wu, Y. Han, A. Yang, A physics-aware and interpretable framework for predicting cumulative decarburization in basic oxygen furnace (BOF) steelmaking[J], \emph{Applied Sciences}, 2026, 16(6): 3059, doi:10.3390/app16063059.
+\bibitem{fritsch1980} F. N. Fritsch, R. E. Carlson, Monotone piecewise cubic interpolation[J], \emph{SIAM Journal on Numerical Analysis}, 1980, 17(2): 238--246, doi:10.1137/0717021.
+\bibitem{kattenbelt2008} C. Kattenbelt, B. Roffel, Dynamic modeling of the main blow in basic oxygen steelmaking using measured step responses[J], \emph{Metallurgical and Materials Transactions B}, 2008, 39(5): 764--769, doi:10.1007/s11663-008-9184-0.
+\bibitem{dering2020} D. Dering, C. L. E. Swartz, N. Dogan, Dynamic modeling and simulation of basic oxygen furnace (BOF) operation[J], \emph{Processes}, 2020, 8(4): 483, doi:10.3390/pr8040483.
+\bibitem{cai2024} X. Y. Cai, H. J. Duan, D. H. Li, A. J. Xu, L. F. Zhang, Water modeling on fluid flow and mixing phenomena in a BOF steelmaking converter[J], \emph{Journal of Iron and Steel Research International}, 2024, 31(3): 595--607, doi:10.1007/s42243-023-01072-7.
+\bibitem{li2011} S. Li, X. L. Wei, L. X. Yu, Numerical simulation of off-gas formation during top-blown oxygen converter steelmaking[J], \emph{Fuel}, 2011, 90(4): 1350--1360, doi:10.1016/j.fuel.2011.01.022.
+\bibitem{sandlobes2011} S. Sandl\"{o}bes, D. Senk, L. Sancho, A. Diaz, In-situ measurement of CO- and CO$_2$-concentrations in BOF off-gas[J], \emph{Steel Research International}, 2011, 82(6): 632--637, doi:10.1002/srin.201000223.
+\bibitem{mitas2024} B. Mitas, J. Schenk, Oxygen distribution at the hot spot in BOF steelmaking[J], \emph{Metallurgical and Materials Transactions B}, 2024, 55(3): 1680--1689, doi:10.1007/s11663-024-03058-6.
+\bibitem{chatgpt2026} ChatGPT, GPT-6.2, OpenAI, 2026-11-26 to 2026-11-29.
+\bibitem{codex2026} OpenAI Codex, GPT-6.2 Astra, OpenAI, 2026-11-26 to 2026-11-29.
+\bibitem{antigravity2026} Google Antigravity (Gemini), Gemini 4 Carbon, Google / Google DeepMind, 2026-11-29.
+\end{thebibliography}
+
+% ==================== 附录 A--D（不含百页原始代码清单） ====================
+\clearpage
+\appendix
+\ctexset{
+  section = {
+    name = {附录\ ,},
+    number = \Alph{section}
+  },
+  subsection = {
+    number = \Alph{section}.\arabic{subsection}
+  }
+}
+\addtocontents{toc}{\protect\vspace{2pt}\protect\noindent\protect\textbf{附\quad 录}\protect\par}
+\renewcommand{\thefigure}{\Alph{section}.\arabic{figure}}
+\renewcommand{\thetable}{\Alph{section}.\arabic{table}}
+
+\setcounter{figure}{0}\setcounter{table}{0}
+\section{逐炉留一预测性能详表、问题一筛查总账与历史探索记录}
+\subsection{十炉外层留一（LOHO）逐炉预测指标详表}
+表~\ref{tab:app_co} 与表~\ref{tab:app_co2} 给出了全部十个转炉炉次在 H1 口径下的逐炉样本外预测指标（每种气体共 $N=12{,}449$ 个原始目标点），对比无反馈开环（\texttt{Feedback Off}）、$5\,\mathrm{s}$ 全融合与 $5\,\mathrm{s}$ 初始光谱先验，并附四条 H2 条件时基（\texttt{R711}、\texttt{R740}、\texttt{R763}、\texttt{C740}）下的 $5\,\mathrm{s}$ $\Rsq$ $[\min,\max]$ 波动范围。
+
+\begin{table}[!htbp]
+\centering
+\caption{H1 与四条 H2 条件时基下 $\CO$ 外层留一逐炉泛化性能（$^*$代表存在时基争议的第五炉）。}
+\label{tab:app_co}
+\scriptsize
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\linewidth}{!}{\input{tables/appendix_folds_co_zh.tex}}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{$\CD$ 外层留一逐炉泛化性能：全融合与初始光谱先验对比（$^\dagger$在全部五种时钟情景下的 $10/10$ 个外层折中均被嵌套内层交叉验证自动选中）。}
+\label{tab:app_co2}
+\scriptsize
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\linewidth}{!}{\input{tables/appendix_folds_co2_zh.tex}}
+\end{table}
+
+\subsection{问题一原生网格逐炉筛查与量程上限分类图}
+图~\ref{fig:app_q1} 展示了各炉次多尺度筛查候选点（合计 $51{,}236$）、双侧门控批准修复点（合计 $5{,}074$，单炉批准率 $3.8\%$--$17.2\%$，总体 $9.90\%$）及探测器饱和上限像素（合计 $14{,}805$，细分为邻域模板估值 $\ge 65{,}535$ 的 $11{,}352$ 点、模板估值 $<65{,}535$ 的 $3{,}021$ 点以及持续饱和未解核心 $432$ 点）。由于问题一在赋予物理时钟前的原生 $(\text{frame},\lambda)$ 网格上执行，所有计数在 H1 与 H2 之间严格不变。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.98\linewidth]{Figures/figA1_q1_audit_counts.pdf}
+  \caption{问题一原生网格逐炉异常筛查、获批修复与探测器量程上限（$65{,}535$）分类统计图。}
+  \label{fig:app_q1}
+\end{figure}
+
+\subsection{历史 H0 时基探索性候选模型的归档说明}
+在淘汰异常的第五炉 $0.5\,\mathrm{s}$ 时基（H0）并确立统一的 H1/H2 嵌套留一验证协议之前，早期探索阶段曾在 $t\ge 120\,\mathrm{s}$ 目标域、无实时反馈条件下测试过谱峰形状岭回归集成、偏最小二乘（PLS）、阶段专家软/硬混合模型以及 $30\,\mathrm{s}$ 提前量曲线迁移模型（\texttt{ExtraTrees}、\texttt{MLP(16,8)}、\texttt{HistGradientBoosting}；其中历史 H0 开环 $\CD$ $\Rsq\approx 0.23$--$0.57$，阶段路由分类器仅在 $1/10$ 个炉次中识别出末期 $\CD$ 反转）。由于上述早期探索使用了不同的时基（H0）、目标时间域（$t\ge 120\,\mathrm{s}$）及预测提前量（固定 $30\,\mathrm{s}$ 或由 $180\,\mathrm{s}$ 窗口标定的 $32$--$40\,\mathrm{s}$，当时 H0 口径 $5\,\mathrm{s}$ 反馈融合得分为 $0.908/0.786$），其指标与表~\ref{tab:q3_models} \emph{不具备直接可比性}，仅作为建模演进脉络归档备查。为此，本文严格在统一 H1 协议（$\tau_{\mathrm{det}}\ge 60\,\mathrm{s}$，相同内层 LOHO 选择规则）下重新运行了未修复原始特征基线（\texttt{raw\_90\_H1}）及 $42$ 格二维提前量（$5$--$60\,\mathrm{s}$）$\times$ 反馈间隔（$\mathrm{Off}$--$60\,\mathrm{s}$）灵敏度网格，即表~\ref{tab:q3_models} 与图~\ref{fig:q3_matrix}、图~\ref{fig:q3_2d} 所报告的可比结果~\cite{chatgpt2026,codex2026}。
+
+\FloatBarrier
+\setcounter{figure}{0}\setcounter{table}{0}
+\section{遗漏变量混杂偏误推导与确定性零泄漏验证协议}
+\subsection{吹炼阶段遗漏变量偏误证明与聚类稳健回归审计}
+记 $q_{h,w}$ 为窗口中位供氧流量，$\bm{Z}_{h,w}$ 为吹炼阶段协变量向量（累计耗氧进度分数、熔池碳耗竭程度、乳化相体积及烟罩温度等）。设潜在有效响应时滞满足线性生成结构 $\tau^\star_{h,w}=\alpha+\beta q_{h,w}+\bm{\gamma}^\top\bm{Z}_{h,w}+u_{h,w}$，窗口互相关估计量为 $\hat{\tau}_{h,w}=\tau^\star_{h,w}+e_{h,w}$。将 $\hat{\tau}_{h,w}$ 向 $(1,q_{h,w})$ 做总体线性投影，可得边际斜率：
+\[
+  b_{\mathrm{marg}} = \frac{\operatorname{Cov}(q,\hat{\tau})}{\operatorname{Var}(q)} = \beta + \bm{\gamma}^\top\frac{\operatorname{Cov}(\bm{Z},q)}{\operatorname{Var}(q)} + \frac{\operatorname{Cov}(u+e,q)}{\operatorname{Var}(q)}.
+\]
+在九个常规炉次中，因开吹段运行于约 $2.41\,\mathrm{m^3/s}$ 而主吹段阶跃升至约 $4.84\,\mathrm{m^3/s}$，$q_{h,w}$ 与归一化吹炼进度呈显著炉内正相关（$r\in[0.18,0.85]$）。引入线性进度控制或阶段固定效应并采用炉次聚类稳健标准误后，H1 下估计斜率为 $\hat{\beta}_{\CO}=-0.09\,\mathrm{s/SD}$（$95\%$ CI $[-3.25,+3.07]$）与 $\hat{\beta}_{\CD}=+0.45\,\mathrm{s/SD}$（$[-3.67,+4.56]$），证实相对于主导性的反应阶段方差，现有样本统计检验功效不足以检出温和的负向纯输运效应（最小可检出效应 $\mathrm{MDE}\approx -4$ 至 $-12\,\mathrm{s/SD}$）。
+
+\subsection{确定性重算与非预见性（零未来泄漏）验证摘要}
+\begin{enumerate}
+  \item \textbf{逐点目标与评价指标精确重算：}在全部五种时钟情景（\texttt{H1}、\texttt{R711}、\texttt{R740}、\texttt{R763}、\texttt{C740}）下，直接对照原始工作簿 $\tau_{\mathrm{det}}\ge 60\,\mathrm{s}$ 的烟气列重算了 $5\times 280 = 1{,}400$ 行折级指标与 $1{,}742{,}412$ 个逐点预测值：实现 $0$ 目标错配、$0$ 时钟违规，最大指标浮点差 $\le 3.55\times 10^{-15}$。
+  \item \textbf{事件驱动状态机反馈与前缀截断检验：}按时间顺序逐帧推进的定时分析仪反馈状态机与向量化评估实现 $0.0$ 最大绝对误差；将测试炉原始输入数组在开吹初段、吹炼中段与倒数第二行分别硬截断后重新运行 $300$ 次模型预测，截断时刻之前的全部预测值最大偏差 $\le 3.55\times 10^{-14}$，从程序执行层面严格证明零未来信息泄漏~\cite{codex2026}。
+\end{enumerate}
+
+\setcounter{figure}{0}\setcounter{table}{0}
+\section{人工智能（AI）工具使用说明}
+依据 2026 年 APMCM 人工智能工具使用规定（通知 50212），本参赛队在人工主导、审查与核验下如实披露三款 AI 工具在各研究环节中的具体分工：
+\begin{itemize}
+  \item \textbf{ChatGPT（模型 \texttt{GPT-6.2}，OpenAI，2026-11-26 至 2026-11-29）}~\cite{chatgpt2026}：辅助赛题任务拆解、数学建模形式化与能力边界讨论（包括问题一 $65{,}535$ 右删失饱和语义、问题二(a) 重构曲线族对比、问题二(b) 关系研究与预测目标区分、问题二(c) 表观时滞盲审与多因素机制解释、第五炉 H1/H2 传感器缺帧时基情景以及问题三物理化学状态与启动/峰值过渡阶段评价）、候选文献线索检索、结果解释及论文结构与文字表达辅助。
+  \item \textbf{OpenAI Codex（模型 \texttt{GPT-6.2 Astra}，OpenAI，2026-11-26 至 2026-11-29）}~\cite{codex2026}：辅助 Python 程序编写与修改、原始工作簿与化学计量审计、问题一至问题三核心实验及 H1/H2 确定性回放脚本运行与调试、自动化单元测试验证，以及仓库目录与可复现支撑材料整理。
+  \item \textbf{Google Antigravity / Gemini（模型 \texttt{Gemini 4 Carbon}，Google / Google DeepMind，2026-11-29）}~\cite{antigravity2026}：辅助论文版本修订、中英文学术表达润色、\LaTeX{} 数学与图表排版、补充诊断与科学可视化渲染、正文数值与归档证据表交叉核对以及交付材料合规审阅。
+  \item \textbf{人工审查与责任边界：}参赛队员负责确定全部研究目标、数据与单位口径、模型取舍和验证标准，并对程序输出、原始数据哈希、期刊文献原始出处及统计可识别性边界进行独立核验（完整保留包括最困难炉次 \texttt{6C02057} 在内的全部十炉结果与负面发现，绝不伪造预测曲线或真实时间戳）。代表性原始对话节选与采纳核验记录详见独立《AI工具使用详情》文档。
+\end{itemize}
+
+\setcounter{figure}{0}\setcounter{table}{0}
+\section{软件环境与核心源码模块索引}
+全部数值实验与矢量图件均在 Python~3.12 环境下基于 \texttt{NumPy}、\texttt{SciPy}、\texttt{pandas}、\texttt{scikit-learn}、\texttt{statsmodels}、\texttt{pyxlsb}、\texttt{Matplotlib}、\texttt{ReportLab} 与 \texttt{PyMuPDF} 运行生成，并由 \texttt{TeX~Live}（英文正式提交版采用 \texttt{pdflatex}，本中文阅读版采用 \texttt{xelatex} + \texttt{ctex}）编译排版。表~\ref{tab:code_index} 列出了研究、验证与可视化流水线中的核心可执行 Python 模块索引；本中文阅读版按要求省略百页级原始代码清单以便紧凑阅读，完整可运行脚本与匿名源码附录分别归档于支撑材料包 \texttt{Bapmcm26314736fj.zip} 与英文正式论文 \texttt{Bapmcm26314736.pdf}。
+
+\begin{table}[!htbp]
+\centering
+\caption{研究、验证与科学可视化流水线核心可执行 Python 模块索引。}
+\label{tab:code_index}
+\scriptsize
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\linewidth}{!}{\input{tables/listing_index_zh.tex}}
+\end{table}
+
+\end{document}
